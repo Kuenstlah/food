@@ -40,6 +40,9 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
 - ARRAYFORMULA around LET/MAKEARRAY broke column counts → use MAP/LAMBDA instead.
 - Avoid LET names equal to tab names (`off` vs tab `OFF`); use prefixed names (`dOff`, `pB`).
 - FILTER without hits errors → wrap in IFNA.
+- One IMPORTDATA per cell: OFF part i at OFF!A{2+(i-1)*1000} as DROP(…,1); row 1 = German headers
+  (same as edit tabs); marker "Ende Importbereich" below forces grid size. Old single-cell
+  VSTACK(IMPORTDATA×6) with IFERROR showed only part 1 (762 rows) – cause not confirmed.
 - Claude cannot test Google formulas here; LibreOffice lacks IMPORTDATA/MAKEARRAY/MAP.
 
 ## Open (as of 2026-11-29)
@@ -48,7 +51,8 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   whether tabs OFF / Repo-Eigene show data (import problem?).
 - Testing: user considers Google Sheets connector with a separate Google account (connector has no
   per-file scope), or a GitHub Action with a service account.
-- Default filter "Länder contains DE" not set yet.
+- Country filter: Kriterien `Land` (default DE, empty = all; rows without country always shown).
+- Phase for OFF products: open – options per type default / keyword rule / manual.
 - `include_codes` in criteria.json (always import given barcodes) – proposed, not built.
 - 12 OFF tags without hits (see `data/type_report.csv`), e.g. flavoured waters – fix mapping.
 - Usage estimate (% of Claude limits for import/updates) still owed.

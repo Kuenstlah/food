@@ -16,6 +16,7 @@ SRC = ROOT / "data" / "openfoodfacts.csv"
 OUT = ROOT / "data" / "sheet"
 PARTS = 6
 MAX_BYTES = 700_000
+MAX_ROWS = 999          # sheet places part i at row 2 + (i-1)*1000 (build_sheet_template BLOCK)
 
 
 def encode(header, rows):
@@ -48,6 +49,8 @@ def main():
         data = encode(header, p)
         if len(data) > MAX_BYTES:
             sys.exit(f"part {i} has {len(data)} bytes > {MAX_BYTES}: raise PARTS")
+        if len(p) > MAX_ROWS:
+            sys.exit(f"part {i} has {len(p)} rows > {MAX_ROWS}: raise PARTS / BLOCK")
         (OUT / f"openfoodfacts_{i}.csv").write_bytes(data)
         print(f"openfoodfacts_{i}.csv  rows {len(p):>5}  {len(data) // 1024} KB")
 
