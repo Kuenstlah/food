@@ -38,7 +38,7 @@ VIEW = [  # (header, expression over dRes columns)
     ("Fett g", c("fat")),
     ("Eiweiß g", c("proteins")),
     ("Hinweis", c("note")),
-    ("Märkte", f'IF({c("stores")}<>"",{c("stores")},{c("available_at")})'),
+    ("Märkte", f'MAP({c("stores")},{c("available_at")},LAMBDA(pS,pA,IF(pS<>"",pS,pA)))'),
     ("Preis", c("price")),
     ("Phase", c("phase")),
     ("Typ", c("type")),
@@ -52,7 +52,7 @@ VIEW = [  # (header, expression over dRes columns)
     ("Zuckeralk.", c("sugar_alcohols")),
     ("Laktosefrei", c("lactose_free")),
     ("Weglassen → OK", c("omit_ok")),
-    ("Portion", f'IF({c("portion_g")}<>"",{c("portion_g")}&" g",{c("serving_size")})'),
+    ("Portion", f'MAP({c("portion_g")},{c("serving_size")},LAMBDA(pG,pT,IF(pG<>"",pG&" g",pT)))'),
     ("Allergene", c("allergens")),
     ("Spuren", c("traces")),
     ("Labels", c("labels")),
@@ -68,21 +68,18 @@ VIEW = [  # (header, expression over dRes columns)
 COLNO = {h: i + 1 for i, (h, _) in enumerate(VIEW)}
 
 STATUS = (
-    f'IF({c("status_manual")}<>"",{c("status_manual")},'
-    f'IF(({c("sugars")}="")+({c("fat")}=""),"Prüfen",'
-    f'IF(({c("sugars")}<IF({c("category")}="Getränke",ZMaxG,ZMax))*'
-    f'({c("fat")}<IF({c("category")}="Getränke",FMaxG,FMax)),'
-    f'IF({c("sugar_alcohols")}="Ja","Grenzfall","OK"),'
-    f'IF({c("omit_ok")}<>"","Grenzfall","Raus"))))'
+    f'MAP({c("status_manual")},{c("sugars")},{c("fat")},{c("category")},{c("omit_ok")},{c("sugar_alcohols")},'
+    'LAMBDA(pM,pZ,pF,pK,pW,pP,IF(pM<>"",pM,IF(OR(pZ="",pF=""),"Prüfen",'
+    'IF(AND(pZ<IF(pK="Getränke",ZMaxG,ZMax),pF<IF(pK="Getränke",FMaxG,FMax)),'
+    'IF(pP="Ja","Grenzfall","OK"),IF(pW<>"","Grenzfall","Raus"))))))'
 )
-CODE = c("code")
 LINK = (
-    f'IF({CODE}="","",IF(LEFT({CODE},2)="M-",{CODE},'
-    f'HYPERLINK("https://world.openfoodfacts.org/product/"&'
-    f'IF(ISNUMBER({CODE})*(LEN({CODE})>8)*(LEN({CODE})<13),TEXT({CODE},"0000000000000"),{CODE}),{CODE})))'
+    f'MAP({c("code")},LAMBDA(pB,IF(pB="","",IF(LEFT(pB,2)="M-",pB,'
+    'HYPERLINK("https://world.openfoodfacts.org/product/"&'
+    'IF(AND(ISNUMBER(pB),LEN(pB)>8,LEN(pB)<13),TEXT(pB,"0000000000000"),pB),pB)))))'
 )
 OVERVIEW = (
-    "=ARRAYFORMULA(LET("
+    "=LET("
     f'dOff,FILTER(OFF!A2:{L(NOFF)}{ROWS_OFF},OFF!A2:A{ROWS_OFF}<>""),'
     f'dOffP,HSTACK(dOff,MAKEARRAY(ROWS(dOff),{NOWN - NOFF},LAMBDA(rr,cc,""))),'
     f"dOwn,VSTACK(Eigene!A2:{LAST_OWN}{ROWS_OWN},'Repo-Eigene'!A2:{LAST_OWN}{ROWS_OWN}),"
@@ -96,11 +93,11 @@ OVERVIEW = (
     f"dRes,HSTACK(ARRAY_CONSTRAIN(dProd,ROWS(dProd),{NOFF}),dMerged),"
     f"dStatus,{STATUS},"
     f"dLink,{LINK},"
-    "HSTACK(" + ",".join(e for _, e in VIEW) + ")))"
+    "HSTACK(" + ",".join(e for _, e in VIEW) + "))"
 )
 RECIPES = (
-    f"=ARRAYFORMULA(LET(dAll,VSTACK('Rezepte eigene'!A2:H{ROWS_REC},'Rezepte Repo'!A2:H{ROWS_REC}),"
-    'IFNA(FILTER(dAll,INDEX(dAll,0,2)<>""),"")))'
+    f"=LET(dAll,VSTACK('Rezepte eigene'!A2:H{ROWS_REC},'Rezepte Repo'!A2:H{ROWS_REC}),"
+    'IFNA(FILTER(dAll,INDEX(dAll,0,2)<>""),""))'
 )
 part = lambda i: f'IMPORTDATA("{BASE}sheet/openfoodfacts_{i}.csv",",","en_US")'
 OFF_IMPORT = "=VSTACK(" + part(1) + "".join(f',IFERROR(DROP({part(i)},1),"")' for i in range(2, 7)) + ")"
