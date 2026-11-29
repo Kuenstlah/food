@@ -2,6 +2,7 @@
 
 Low-sugar product database for a strict diet (sugar < 4.5 g/100 g, fat < 20 g/100 g).
 Talk to the user in German, telegram style; code, comments, commits in English.
+Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `Claude-Session:`).
 
 ## Architecture (decided 2026-11-29)
 
