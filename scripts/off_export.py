@@ -22,7 +22,7 @@ import duckdb
 ROOT = Path(__file__).resolve().parent.parent
 CFG = ROOT / "config"
 DATA = ROOT / "data"
-UA = "KuenstlahFood/1.0 (+https://github.com/Kuenstlah/food)"
+UA = "KFood/1.0"
 
 OFF_COLS = [
     "code", "product_name", "brands", "stores", "countries_tags", "quantity",
