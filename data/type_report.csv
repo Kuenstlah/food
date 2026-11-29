@@ -1,0 +1,125 @@
+type,tag,products
+Pflanzendrinks,en:plant-based-milk-alternatives,1562
+Pflanzendrinks,*selected*,100
+Milch laktosefrei / mager,en:lactose-free-milks,0
+Milch laktosefrei / mager,en:skimmed-milks,67
+Milch laktosefrei / mager,*selected*,59
+Kefir & Buttermilch,en:kefirs,0
+Kefir & Buttermilch,en:buttermilks,166
+Kefir & Buttermilch,*selected*,100
+Protein-Drinks,en:protein-drinks,2
+Protein-Drinks,en:milkshakes,29
+Protein-Drinks,*selected*,27
+Wasser mit Geschmack,en:flavoured-waters,0
+Wasser mit Geschmack,*selected*,0
+Eistee,en:iced-teas,662
+Eistee,*selected*,100
+Alkoholfreies Bier,en:non-alcoholic-beers,496
+Alkoholfreies Bier,*selected*,100
+Suppen,en:soups,2104
+Suppen,*selected*,100
+Brühen & Fonds,en:broths,882
+Brühen & Fonds,*selected*,100
+Babynahrung,en:baby-foods,845
+Babynahrung,*selected*,100
+Skyr,en:skyrs,318
+Skyr,*selected*,100
+Naturjoghurt,en:plain-yogurts,168
+Naturjoghurt,*selected*,100
+Griechischer Joghurt,en:greek-style-yogurts,317
+Griechischer Joghurt,*selected*,100
+Joghurtalternativen,en:non-dairy-yogurts,432
+Joghurtalternativen,*selected*,100
+Quark,en:quarks,822
+Quark,*selected*,100
+Hüttenkäse,en:cottage-cheeses,158
+Hüttenkäse,*selected*,100
+Frischkäse,en:cream-cheeses,1315
+Frischkäse,*selected*,100
+Mozzarella,en:mozzarella,554
+Mozzarella,*selected*,100
+Schnittkäse,en:goudas,0
+Schnittkäse,en:sliced-cheeses,615
+Schnittkäse,*selected*,100
+Mousse,en:sweet-mousses,131
+Mousse,*selected*,37
+Pudding & Milchdesserts,en:puddings,852
+Pudding & Milchdesserts,en:dairy-desserts,5990
+Pudding & Milchdesserts,*selected*,100
+Kochschinken & Geflügelaufschnitt,en:cooked-hams,0
+Kochschinken & Geflügelaufschnitt,en:poultry-hams,253
+Kochschinken & Geflügelaufschnitt,en:turkey-breasts,14
+Kochschinken & Geflügelaufschnitt,en:cold-cuts,0
+Kochschinken & Geflügelaufschnitt,*selected*,100
+Wurstaufschnitt,en:sausages,3311
+Wurstaufschnitt,en:liver-sausages,8
+Wurstaufschnitt,en:liverwursts,0
+Wurstaufschnitt,*selected*,100
+Thunfisch & Fischkonserven,en:tunas,794
+Thunfisch & Fischkonserven,en:canned-fishes,1196
+Thunfisch & Fischkonserven,*selected*,100
+Hackfleisch & Fleisch frisch,en:minced-meats,0
+Hackfleisch & Fleisch frisch,en:ground-meats,61
+Hackfleisch & Fleisch frisch,en:minced-beef,0
+Hackfleisch & Fleisch frisch,en:poultries,2078
+Hackfleisch & Fleisch frisch,*selected*,100
+Tofu,en:tofu,71
+Tofu,*selected*,71
+Fleischersatz,en:meat-analogues,2367
+Fleischersatz,*selected*,100
+Proteinpulver,en:protein-powders,1029
+Proteinpulver,*selected*,100
+Passierte Tomaten,en:sieved-tomatoes,0
+Passierte Tomaten,en:tomato-passata,2
+Passierte Tomaten,en:tomato-purees,134
+Passierte Tomaten,*selected*,95
+Brot,en:breads,5785
+Brot,*selected*,100
+Brötchen,en:bread-rolls,645
+Brötchen,*selected*,100
+Pasta,en:pastas,5724
+Pasta,*selected*,100
+Kartoffelprodukte,en:mashed-potatoes,171
+Kartoffelprodukte,en:croquettes,1
+Kartoffelprodukte,*selected*,100
+Kuchen & Gebäck,en:cakes,1934
+Kuchen & Gebäck,en:viennoiseries,487
+Kuchen & Gebäck,*selected*,100
+TK-Fertiggerichte,en:frozen-ready-made-meals,324
+TK-Fertiggerichte,*selected*,100
+Fruchtaufstriche,en:jams,1806
+Fruchtaufstriche,*selected*,100
+Schokolade,en:dark-chocolates,1306
+Schokolade,*selected*,100
+Nussmus & Aufstriche,en:peanut-butters,655
+Nussmus & Aufstriche,en:spreads,10967
+Nussmus & Aufstriche,*selected*,100
+Proteinriegel,en:protein-bars,953
+Proteinriegel,*selected*,100
+Hummus,en:hummus,575
+Hummus,*selected*,100
+Reiswaffeln & Salzgebäck,en:puffed-rice-cakes,348
+Reiswaffeln & Salzgebäck,en:pretzels,0
+Reiswaffeln & Salzgebäck,*selected*,100
+Pizza,en:pizzas,1213
+Pizza,*selected*,100
+Ketchup,en:ketchup,883
+Ketchup,en:tomato-ketchup,100
+Ketchup,*selected*,100
+Speiseeis,en:ice-creams,2326
+Speiseeis,en:ice-creams-and-sorbets,2847
+Speiseeis,*selected*,100
+Kaffee,en:coffees,2113
+Kaffee,en:coffee-drinks,463
+Kaffee,en:coffee-beans,347
+Kaffee,en:ground-coffees,123
+Kaffee,*selected*,100
+Tee,en:teas,2303
+Tee,en:tea-bags,216
+Tee,en:herbal-teas,1373
+Tee,*selected*,100
+Dressings,en:salad-dressings,574
+Dressings,en:dressings,0
+Dressings,*selected*,100
+Bier,en:beers,1932
+Bier,*selected*,100
