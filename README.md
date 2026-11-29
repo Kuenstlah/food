@@ -10,6 +10,7 @@ Low-sugar product list (sugar < 4.5 g / 100 g, fat < 20 g) built from Open Food 
 | `data/ownproducts.csv` | own products and annotation rows for OFF barcodes | manual / chat |
 | `data/recipes.csv` | recipes, ingredients as `code:grams` or `type:grams`, separated by `;` | manual / chat |
 | `data/type_report.csv` | hits per type and OFF category tag | Action |
+| `data/duplicates.md` / `.csv` | near-duplicate products (same brand/type, close nutrients, similar name), report only | Action |
 | `data/problems.md` | duplicate barcodes, schema errors | Action (also opened as issue) |
 | `config/types.json` | product type → OFF category tags | manual |
 | `config/criteria.json` | countries, import limits, status thresholds | manual |
@@ -27,6 +28,7 @@ Low-sugar product list (sugar < 4.5 g / 100 g, fat < 20 g) built from Open Food 
 ```
 pip install duckdb
 python scripts/off_export.py              # downloads ~1 GB export to .cache/
+python scripts/dedupe.py
 python scripts/validate.py
 ```
 
