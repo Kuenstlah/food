@@ -69,7 +69,7 @@ u["AN2"]=("=ARRAYFORMULA(MAP(A2:A,LAMBDA(c,IF(OR(c=\"\",LEFT(c,2)=\"M-\"),\"\","
 
 ru=ws["Rezepte Übersicht"]
 header(ru,de_rec)
-ru["A2"]="=ARRAYFORMULA(LET(all,VSTACK('Rezepte eigene'!A2:H,'Rezepte Repo'!A2:H),FILTER(all,CHOOSECOLS(all,2)<>\"\")))"
+ru["A2"]="=ARRAYFORMULA(LET(all,VSTACK('Rezepte eigene'!A2:H,'Rezepte Repo'!A2:H),IFNA(FILTER(all,CHOOSECOLS(all,2)<>\"\"),\"\")))"
 
 # Anleitung incl. fallback formula texts
 a=ws["Anleitung"]

@@ -125,7 +125,7 @@ Filter: *Data → Create filter view* on `Übersicht`, e.g. status = OK, countri
 ```
 `Rezepte Übersicht!A2`
 ```
-=LET(all; VSTACK('Rezepte eigene'!A2:H; 'Rezepte Repo'!A2:H); FILTER(all; CHOOSECOLS(all; 2)<>""))
+=ARRAYFORMULA(LET(all; VSTACK('Rezepte eigene'!A2:H; 'Rezepte Repo'!A2:H); IFNA(FILTER(all; CHOOSECOLS(all; 2)<>""); "")))
 ```
 
 ## Known limits
