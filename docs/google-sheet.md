@@ -29,9 +29,14 @@ AI omit_ok · AJ available_at · AK portion_g · AL sugar_alcohols
 
 ## 1. Import tabs
 
-`OFF!A1`
+`OFF!A1` – IMPORTDATA rejects the full file (too large), so the Action writes 6 parts to `data/sheet/`:
 ```
-=IMPORTDATA("https://raw.githubusercontent.com/Kuenstlah/food/main/data/openfoodfacts.csv"; ","; "en_US")
+=VSTACK(IMPORTDATA("https://raw.githubusercontent.com/Kuenstlah/food/main/data/sheet/openfoodfacts_1.csv"; ","; "en_US");
+ IFERROR(DROP(IMPORTDATA("https://raw.githubusercontent.com/Kuenstlah/food/main/data/sheet/openfoodfacts_2.csv"; ","; "en_US"); 1); "");
+ IFERROR(DROP(IMPORTDATA("https://raw.githubusercontent.com/Kuenstlah/food/main/data/sheet/openfoodfacts_3.csv"; ","; "en_US"); 1); "");
+ IFERROR(DROP(IMPORTDATA("https://raw.githubusercontent.com/Kuenstlah/food/main/data/sheet/openfoodfacts_4.csv"; ","; "en_US"); 1); "");
+ IFERROR(DROP(IMPORTDATA("https://raw.githubusercontent.com/Kuenstlah/food/main/data/sheet/openfoodfacts_5.csv"; ","; "en_US"); 1); "");
+ IFERROR(DROP(IMPORTDATA("https://raw.githubusercontent.com/Kuenstlah/food/main/data/sheet/openfoodfacts_6.csv"; ","; "en_US"); 1); ""))
 ```
 
 `Repo-Eigene!A1`

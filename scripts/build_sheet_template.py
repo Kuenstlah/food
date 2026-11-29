@@ -22,9 +22,13 @@ def header(sh,cols,fill=HF):
     sh.freeze_panes="B2"
 
 # import tabs (raw, English keys come from CSV header)
-for n,f in (("OFF","openfoodfacts.csv"),("Repo-Eigene","ownproducts.csv"),("Rezepte Repo","recipes.csv")):
+for n,f in (("Repo-Eigene","ownproducts.csv"),("Rezepte Repo","recipes.csv")):
     ws[n]["A1"]=f'=IMPORTDATA("{BASE}{f}",",","en_US")'
     ws[n].freeze_panes="B2"
+PARTS=6
+part=lambda i: f'IMPORTDATA("{BASE}sheet/openfoodfacts_{i}.csv",",","en_US")'
+ws["OFF"]["A1"]="=VSTACK("+part(1)+"".join(f",IFERROR(DROP({part(i)},1),\"\")" for i in range(2,PARTS+1))+")"
+ws["OFF"].freeze_panes="B2"
 
 # editable tabs
 header(ws["Eigene"],de_prod,IN)
