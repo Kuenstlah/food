@@ -1,6 +1,6 @@
 # Google Sheet setup
 
-1. Import `templates/Zuckerarme_Produktliste.xlsx` into Google Drive → *Open with Google Sheets*.
+1. Import `templates/Food.xlsx` into Google Drive → *Open with Google Sheets*.
 2. Allow access for IMPORTDATA if Google asks. Data refreshes about hourly.
 3. A formula broken after import → paste it again from [`sheet-formulas.md`](sheet-formulas.md)
    (German locale, `;` separators).

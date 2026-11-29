@@ -23,7 +23,7 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
 - `scripts/validate.py`: duplicate barcodes → `data/problems.md` + GitHub issue, run fails.
 - `config/types.json` (48 product types → OFF category tags), `criteria.json`, `schema.json`
   (column keys, German `short` labels). Changing schema shifts sheet columns → regenerate template.
-- `scripts/build_sheet_template.py` → `templates/Zuckerarme_Produktliste.xlsx` + `docs/sheet-formulas.md`
+- `scripts/build_sheet_template.py` → `templates/Food.xlsx` + `docs/sheet-formulas.md`
   (German `;` syntax). Edit the generator, never the outputs.
 
 ## Decisions
@@ -40,9 +40,10 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
 - ARRAYFORMULA around LET/MAKEARRAY broke column counts → use MAP/LAMBDA instead.
 - Avoid LET names equal to tab names (`off` vs tab `OFF`); use prefixed names (`dOff`, `pB`).
 - FILTER without hits errors → wrap in IFNA.
-- One IMPORTDATA per cell: OFF part i at OFF!A{2+(i-1)*1000} as DROP(…,1); row 1 = German headers
-  (same as edit tabs); marker "Ende Importbereich" below forces grid size. Old single-cell
-  VSTACK(IMPORTDATA×6) with IFERROR showed only part 1 (762 rows) – cause not confirmed.
+- Google Sheets has NO DROP/TAKE (Excel-only) → skip header via LET(dI,IMPORTDATA(…),FILTER(dI,SEQUENCE(ROWS(dI))>1)).
+  This was why only OFF part 1 showed (762 rows): IFERROR swallowed #NAME of DROP for parts 2–6.
+- One IMPORTDATA per cell: OFF part i at OFF!A{2+(i-1)*1000}; row 1 = German headers (same as edit
+  tabs); marker "Ende Importbereich" below forces grid size.
 - Claude cannot test Google formulas here; LibreOffice lacks IMPORTDATA/MAKEARRAY/MAP.
 
 ## Open (as of 2026-11-29)
@@ -52,7 +53,8 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
 - Testing: user considers Google Sheets connector with a separate Google account (connector has no
   per-file scope), or a GitHub Action with a service account.
 - Country filter: Kriterien `Land` (default DE, empty = all; rows without country always shown).
-- Phase for OFF products: open – options per type default / keyword rule / manual.
+- Phase: own value wins, else default per type (`phase` in config/types.json, proposed by Claude
+  2026-11-30, user to correct) via hidden tab Listen F:G.
 - `include_codes` in criteria.json (always import given barcodes) – proposed, not built.
 - 12 OFF tags without hits (see `data/type_report.csv`), e.g. flavoured waters – fix mapping.
 - Usage estimate (% of Claude limits for import/updates) still owed.

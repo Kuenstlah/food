@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build templates/Zuckerarme_Produktliste.xlsx (Google Sheets import) and
+"""Build templates/Food.xlsx (Google Sheets import) and
 docs/sheet-formulas.md (same formulas in German-locale syntax for pasting).
 
 Formulas use bounded ranges only (A2:A6000): open ranges like A2:A do not
@@ -22,6 +22,8 @@ IDX = {c["key"]: i + 1 for i, c in enumerate(OWN_COLS)}       # key -> column nu
 NOWN = len(OWN_COLS)
 NOFF = len(S["products"])                                     # 30
 REC = S["recipes"]
+TYPES = json.loads((ROOT / "config" / "types.json").read_text(encoding="utf-8"))
+NTYP = len(TYPES)
 BASE = "https://raw.githubusercontent.com/Kuenstlah/food/main/data/"
 ROWS_OFF, ROWS_OWN, ROWS_REC = 6000, 2000, 2000
 LAST_OWN = L(NOWN)
@@ -41,7 +43,9 @@ VIEW = [  # (header, expression over dRes columns)
     ("Märkte", f'MAP({c("stores")},{c("available_at")},LAMBDA(pS,pA,IF(pS<>"",pS,pA)))'),
     ("Hinweis", c("note")),
     ("Preis", c("price")),
-    ("Phase", c("phase")),
+    # own phase wins, else default phase of the type (config/types.json -> hidden tab Listen F:G)
+    ("Phase", f'MAP({c("phase")},{c("type")},LAMBDA(pP,pT,IF(pP<>"",pP,'
+              f'IFERROR(XLOOKUP(pT,Listen!$F$1:$F${NTYP},Listen!$G$1:$G${NTYP}),""))))'),
     ("KH g", c("carbohydrates")),
     ("Ballast. g", c("fiber")),
     ("ges. FS g", c("saturated_fat")),
@@ -104,7 +108,9 @@ RECIPES = (
 # One IMPORTDATA per cell (errors stay visible per part), header row dropped:
 # row 1 of every import tab carries the same German headers as the edit tabs.
 PARTS, BLOCK = 6, 1000          # OFF part i lands in row 2 + (i-1)*BLOCK; split_for_sheet caps rows
-imp = lambda f: f'=DROP(IMPORTDATA("{BASE}{f}",",","en_US"),1)'
+# Google Sheets has no DROP -> skip the CSV header with FILTER/SEQUENCE (header-only file -> empty)
+imp = lambda f: (f'=LET(dI,IMPORTDATA("{BASE}{f}",",","en_US"),'
+                 'IFNA(FILTER(dI,SEQUENCE(ROWS(dI))>1),""))')
 OFF_CELLS = {f"A{2 + (i - 1) * BLOCK}": imp(f"sheet/openfoodfacts_{i}.csv") for i in range(1, PARTS + 1)}
 IMPORTS = {  # tab -> ({cell: formula}, headers, last data row)
     "OFF": (OFF_CELLS, [c["short"] for c in S["products"]], ROWS_OFF),
@@ -217,7 +223,8 @@ CATS = ["Getränke", "Suppen & Brühen", "Gläschen & Quetschies", "Milchprodukt
         "Protein & Tofu", "Gemüse", "Obst", "Brot & Beilagen", "Gebäck & Kuchen", "Fertiggerichte (TK)",
         "Süßes & Aufstriche", "Snacks", "Saucen & Dressings", "Restaurant & Fast Food", "Pizza"]
 PHASES = ["Flüssig", "Brei", "Alltag", "Brei, Alltag", "Flüssig, Brei, Alltag", "Ab Brei, in Maßen", "prüfen"]
-for col, vals in enumerate([CATS, ["OK", "Grenzfall", "Raus"], ["Ja", "Nein", "Prüfen"], PHASES], 1):
+for col, vals in enumerate([CATS, ["OK", "Grenzfall", "Raus"], ["Ja", "Nein", "Prüfen"], PHASES, [],
+                            [t["typ"] for t in TYPES], [t.get("phase", "") for t in TYPES]], 1):
     for r, v in enumerate(vals, 1):
         lists.cell(r, col, v)
 lists.sheet_state = "hidden"
@@ -244,6 +251,7 @@ notes = [
     "Daten: github.com/Kuenstlah/food – OFF monatlich per GitHub Action, IMPORTDATA aktualisiert ca. stündlich.",
     "Eigene: Produkt ohne Barcode → ID M-xxx in Spalte A. Notiz zu OFF-Produkt → nur Barcode + eigene Spalten (Hinweis … Zuckeralk.).",
     "Gleicher Barcode in Eigene und Repo-Eigene → Eigene gewinnt; bitte vermeiden.",
+    "Phase leer → Standard-Phase des Typs (Repo config/types.json). Eigene Phase in Eigene hat Vorrang.",
     "Kriterien → Land: Übersicht zeigt nur Produkte mit diesem Land (leer = alle).",
     "Formel kaputt nach Import? Text aus docs/sheet-formulas.md (Repo) neu einfügen – dort in deutscher ;-Syntax.",
 ]
@@ -257,7 +265,7 @@ for sh in wb.worksheets:
             if not cell.font or cell.font.name != "Arial":
                 cell.font = Font(name="Arial", size=10, bold=bool(cell.font and cell.font.b))
 
-out = ROOT / "templates" / "Zuckerarme_Produktliste.xlsx"
+out = ROOT / "templates" / "Food.xlsx"
 out.parent.mkdir(exist_ok=True)
 wb.save(out)
 

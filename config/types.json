@@ -4,7 +4,8 @@
   "kat": "Getränke",
   "off": [
    "en:plant-based-milk-alternatives"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Milch laktosefrei / mager",
@@ -12,7 +13,8 @@
   "off": [
    "en:lactose-free-milks",
    "en:skimmed-milks"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Kefir & Buttermilch",
@@ -20,7 +22,8 @@
   "off": [
    "en:kefirs",
    "en:buttermilks"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Protein-Drinks",
@@ -28,105 +31,120 @@
   "off": [
    "en:protein-drinks",
    "en:milkshakes"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Wasser mit Geschmack",
   "kat": "Getränke",
   "off": [
    "en:flavoured-waters"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Eistee",
   "kat": "Getränke",
   "off": [
    "en:iced-teas"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Alkoholfreies Bier",
   "kat": "Getränke",
   "off": [
    "en:non-alcoholic-beers"
-  ]
+  ],
+  "phase": "prüfen"
  },
  {
   "typ": "Suppen",
   "kat": "Suppen & Brühen",
   "off": [
    "en:soups"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Brühen & Fonds",
   "kat": "Suppen & Brühen",
   "off": [
    "en:broths"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Babynahrung",
   "kat": "Gläschen & Quetschies",
   "off": [
    "en:baby-foods"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Skyr",
   "kat": "Milchprodukte",
   "off": [
    "en:skyrs"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Naturjoghurt",
   "kat": "Milchprodukte",
   "off": [
    "en:plain-yogurts"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Griechischer Joghurt",
   "kat": "Milchprodukte",
   "off": [
    "en:greek-style-yogurts"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Joghurtalternativen",
   "kat": "Milchprodukte",
   "off": [
    "en:non-dairy-yogurts"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Quark",
   "kat": "Milchprodukte",
   "off": [
    "en:quarks"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Hüttenkäse",
   "kat": "Milchprodukte",
   "off": [
    "en:cottage-cheeses"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Frischkäse",
   "kat": "Milchprodukte",
   "off": [
    "en:cream-cheeses"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Mozzarella",
   "kat": "Milchprodukte",
   "off": [
    "en:mozzarella"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Schnittkäse",
@@ -134,14 +152,16 @@
   "off": [
    "en:goudas",
    "en:sliced-cheeses"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Mousse",
   "kat": "Milchprodukte",
   "off": [
    "en:sweet-mousses"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Pudding & Milchdesserts",
@@ -149,7 +169,8 @@
   "off": [
    "en:puddings",
    "en:dairy-desserts"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Kochschinken & Geflügelaufschnitt",
@@ -159,7 +180,8 @@
    "en:poultry-hams",
    "en:turkey-breasts",
    "en:cold-cuts"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Wurstaufschnitt",
@@ -168,7 +190,8 @@
    "en:sausages",
    "en:liver-sausages",
    "en:liverwursts"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Thunfisch & Fischkonserven",
@@ -176,7 +199,8 @@
   "off": [
    "en:tunas",
    "en:canned-fishes"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Hackfleisch & Fleisch frisch",
@@ -186,28 +210,32 @@
    "en:ground-meats",
    "en:minced-beef",
    "en:poultries"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Tofu",
   "kat": "Protein & Tofu",
   "off": [
    "en:tofu"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Fleischersatz",
   "kat": "Protein & Tofu",
   "off": [
    "en:meat-analogues"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Proteinpulver",
   "kat": "Protein & Tofu",
   "off": [
    "en:protein-powders"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Passierte Tomaten",
@@ -216,28 +244,32 @@
    "en:sieved-tomatoes",
    "en:tomato-passata",
    "en:tomato-purees"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Brot",
   "kat": "Brot & Beilagen",
   "off": [
    "en:breads"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Brötchen",
   "kat": "Brot & Beilagen",
   "off": [
    "en:bread-rolls"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Pasta",
   "kat": "Brot & Beilagen",
   "off": [
    "en:pastas"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Kartoffelprodukte",
@@ -245,7 +277,8 @@
   "off": [
    "en:mashed-potatoes",
    "en:croquettes"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Kuchen & Gebäck",
@@ -253,28 +286,32 @@
   "off": [
    "en:cakes",
    "en:viennoiseries"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "TK-Fertiggerichte",
   "kat": "Fertiggerichte (TK)",
   "off": [
    "en:frozen-ready-made-meals"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Fruchtaufstriche",
   "kat": "Süßes & Aufstriche",
   "off": [
    "en:jams"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Schokolade",
   "kat": "Süßes & Aufstriche",
   "off": [
    "en:dark-chocolates"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Nussmus & Aufstriche",
@@ -282,21 +319,24 @@
   "off": [
    "en:peanut-butters",
    "en:spreads"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Proteinriegel",
   "kat": "Snacks",
   "off": [
    "en:protein-bars"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Hummus",
   "kat": "Snacks",
   "off": [
    "en:hummus"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Reiswaffeln & Salzgebäck",
@@ -304,14 +344,16 @@
   "off": [
    "en:puffed-rice-cakes",
    "en:pretzels"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Pizza",
   "kat": "Pizza",
   "off": [
    "en:pizzas"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Ketchup",
@@ -319,7 +361,8 @@
   "off": [
    "en:ketchup",
    "en:tomato-ketchup"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Speiseeis",
@@ -327,7 +370,8 @@
   "off": [
    "en:ice-creams",
    "en:ice-creams-and-sorbets"
-  ]
+  ],
+  "phase": "Brei, Alltag"
  },
  {
   "typ": "Kaffee",
@@ -337,7 +381,8 @@
    "en:coffee-drinks",
    "en:coffee-beans",
    "en:ground-coffees"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Tee",
@@ -346,7 +391,8 @@
    "en:teas",
    "en:tea-bags",
    "en:herbal-teas"
-  ]
+  ],
+  "phase": "Flüssig, Brei, Alltag"
  },
  {
   "typ": "Dressings",
@@ -354,13 +400,15 @@
   "off": [
    "en:salad-dressings",
    "en:dressings"
-  ]
+  ],
+  "phase": "Alltag"
  },
  {
   "typ": "Bier",
   "kat": "Getränke",
   "off": [
    "en:beers"
-  ]
+  ],
+  "phase": "prüfen"
  }
 ]
