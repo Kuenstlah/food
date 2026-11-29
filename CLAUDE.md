@@ -1,0 +1,48 @@
+# Project memory – Kuenstlah/food
+
+Low-sugar product database for a strict diet (sugar < 4.5 g/100 g, fat < 20 g/100 g).
+Talk to the user in German, telegram style; code, comments, commits in English.
+
+## Architecture (decided 2026-11-29)
+
+- Source of truth = this repo. Google Sheet = view + manual notes. Old Claude Sheet artifact
+  "Zuckerarme Produktliste" (claude.ai/artifact/KAtHSwNCpV6jRnE8ckzujG) is legacy, migrated.
+- `data/openfoodfacts.csv`: extract from the OFF CSV export (DuckDB), DE + NL, per type max 100,
+  sugar ≤ 10 g, OK products ranked first. Built by `scripts/off_export.py` in the GitHub Action
+  (monthly, manual dispatch, on `config/` change). ~4.5k products, ~2 min run.
+- `data/sheet/openfoodfacts_1..6.csv`: same data split for Google IMPORTDATA (size limit ~2 MB fails).
+- `data/ownproducts.csv`: own products (`M-xxx` ids or barcodes) + annotation rows for OFF barcodes
+  (only own fields filled). 261 rows migrated from the old sheet: 11 annotations, 250 own products.
+- `data/recipes.csv`: empty so far.
+- `scripts/validate.py`: duplicate barcodes → `data/problems.md` + GitHub issue, run fails.
+- `config/types.json` (48 product types → OFF category tags), `criteria.json`, `schema.json`
+  (column keys, German `short` labels). Changing schema shifts sheet columns → regenerate template.
+- `scripts/build_sheet_template.py` → `templates/Zuckerarme_Produktliste.xlsx` + `docs/sheet-formulas.md`
+  (German `;` syntax). Edit the generator, never the outputs.
+
+## Decisions
+
+- Duplicate barcode = problem to report, no silent precedence (sheet `Eigene` wins only in the view).
+- Notes live in `ownproducts.csv` or sheet tab `Eigene`; user uploads `Eigene` as CSV when Claude needs it.
+- Alcohol % and raw OFF categories hidden in the overview; stores (OFF) and available_at merged into "Märkte".
+- Workspace cannot reach static.openfoodfacts.org or Google APIs (proxy) → heavy jobs run in the Action.
+- Data license: ODbL (OFF), attribution in README.
+
+## Google Sheet lessons (formulas imported from xlsx)
+
+- Open ranges (`A2:A`) break on import → always bounded (`A2:A6000`).
+- ARRAYFORMULA around LET/MAKEARRAY broke column counts → use MAP/LAMBDA instead.
+- Avoid LET names equal to tab names (`off` vs tab `OFF`); use prefixed names (`dOff`, `pB`).
+- FILTER without hits errors → wrap in IFNA.
+- Claude cannot test Google formulas here; LibreOffice lacks IMPORTDATA/MAKEARRAY/MAP.
+
+## Open (as of 2026-11-29)
+
+- Übersicht!A2 in the user's sheet: "FILTER keine Treffer" → IFNA version pushed; user must check
+  whether tabs OFF / Repo-Eigene show data (import problem?).
+- Testing: user considers Google Sheets connector with a separate Google account (connector has no
+  per-file scope), or a GitHub Action with a service account.
+- Default filter "Länder contains DE" not set yet.
+- `include_codes` in criteria.json (always import given barcodes) – proposed, not built.
+- 12 OFF tags without hits (see `data/type_report.csv`), e.g. flavoured waters – fix mapping.
+- Usage estimate (% of Claude limits for import/updates) still owed.
