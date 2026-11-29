@@ -36,9 +36,6 @@ jobs:
         if: github.event_name != 'push' || contains(join(github.event.head_commit.modified, ','), 'config/')
         run: python scripts/off_export.py
 
-      - name: Find duplicates (report only)
-        run: python scripts/dedupe.py
-
       - name: Split for Google Sheets
         run: python scripts/split_for_sheet.py
 

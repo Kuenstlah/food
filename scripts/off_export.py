@@ -4,6 +4,7 @@
 Reads config/types.json + config/criteria.json, writes:
   data/openfoodfacts.csv   products (schema.json "products" columns)
   data/type_report.csv     hits per type and per OFF category tag
+  data/duplicates.md/.csv  near-duplicates removed before the per-type limit
 Usage:
   python scripts/off_export.py [--src PATH_OR_URL] [--keep-download]
 """
@@ -18,6 +19,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import duckdb
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dedupe  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CFG = ROOT / "config"
@@ -107,6 +111,37 @@ def short_tags(v, mapping=None, limit=300):
     return ", ".join(dict.fromkeys(out))[:limit]
 
 
+def to_row(t, r):
+    """OFF export row -> schema "products" row."""
+    add = tags(r["additives_tags"])
+    lab = tags(r["labels_tags"])
+    lm = r["last_modified_t"]
+    return {
+        "code": r["code"], "product_name": clean(r["product_name"], 200),
+        "brands": clean(r["brands"], 120), "type": t["typ"], "category": t["kat"],
+        "sugars": fmt(r["_sugar"]), "fat": fmt(r["_fat"]), "proteins": fmt(r["_prot"]),
+        "carbohydrates": fmt(num(r["carbohydrates_100g"])),
+        "fiber": fmt(num(r["fiber_100g"])),
+        "saturated_fat": fmt(num(r["saturated-fat_100g"])),
+        "salt": fmt(num(r["salt_100g"])),
+        "energy_kcal": fmt(num(r["energy-kcal_100g"])),
+        "polyols": fmt(num(r["polyols_100g"])),
+        "alcohol": fmt(num(r["alcohol_100g"])),
+        "sweeteners": ", ".join(dict.fromkeys(SWEETENERS[a] for a in add if a in SWEETENERS)),
+        "lactose_free": "Ja" if LACTOSE_FREE & set(lab) else "",
+        "allergens": short_tags(r["allergens"], limit=200), "traces": short_tags(r["traces_tags"], limit=200),
+        "labels": short_tags(r["labels_tags"]),
+        "nutriscore": clean(r["nutriscore_grade"]).upper() if (r["nutriscore_grade"] or "") in "abcde" and r["nutriscore_grade"] else "",
+        "nova": clean(r["nova_group"]),
+        "quantity": clean(r["quantity"], 60), "serving_size": clean(r["serving_size"], 60),
+        "stores": clean(r["stores"], 150), "countries": short_tags(r["countries_tags"], COUNTRY, 200),
+        "off_categories": clean(r["categories_tags"], 400),
+        "ingredients": clean(r["ingredients_text"], 800),
+        "last_modified": datetime.fromtimestamp(int(lm), timezone.utc).strftime("%Y-%m-%d") if (lm or "").isdigit() else "",
+        "source": "OFF",
+    }
+
+
 def load_rows(src: Path, countries, all_tags):
     cols = ", ".join(f'"{c}"' for c in OFF_COLS)
     where = " OR ".join(f"countries_tags LIKE '%{c}%'" for c in countries)
@@ -175,6 +210,8 @@ def main():
         return (0 if ok else (2 if missing else 1), s if s is not None else 99,
                 f if f is not None else 99, -(r["_prot"] or 0))
 
+    keep, force = dedupe.load_overrides()
+    all_dups, by_code = {}, {}
     seen, out, report = set(), [], []
     for t in types:
         want = set(t["off"])
@@ -182,53 +219,38 @@ def main():
             report.append({"type": t["typ"], "tag": tag,
                            "products": sum(1 for r in rows if tag in r["_cats"])})
         cand = [r for r in rows if r["_cats"] & want and r["code"] not in seen and in_limits(r)]
-        cand.sort(key=lambda r: rank(r, t["kat"]))
-        pick = cand[: imp["max_per_type"]]
+        built = {r["code"]: to_row(t, r) for r in cand}
+        dups = dedupe.find(list(built.values()), keep, force)  # before the limit: duplicates take no slots
+        uniq = [r for r in cand if r["code"] not in dups]
+        uniq.sort(key=lambda r: rank(r, t["kat"]))
+        pick = uniq[: imp["max_per_type"]]
+        picked = {r["code"] for r in pick}
         report.append({"type": t["typ"], "tag": "*selected*", "products": len(pick)})
+        report.append({"type": t["typ"], "tag": "*duplicates*", "products": len(dups)})
         for r in pick:
             seen.add(r["code"])
-            out.append((t, r))
-        log(f"{t['typ']:<38} candidates {len(cand):>5}  selected {len(pick):>3}")
+            out.append(built[r["code"]])
+        seen.update(dups)
+        for c, (m, why) in dups.items():
+            if m in picked:  # report only duplicates of products that made it into the list
+                all_dups[c] = (m, why)
+                by_code[c], by_code[m] = built[c], built[m]
+        log(f"{t['typ']:<38} candidates {len(cand):>5}  duplicates {len(dups):>4}  selected {len(pick):>3}")
 
     keys = [c["key"] for c in schema["products"]]
     DATA.mkdir(exist_ok=True)
     with open(DATA / "openfoodfacts.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=keys)
+        w = csv.DictWriter(f, fieldnames=keys, extrasaction="ignore")  # dedupe adds _helper keys
         w.writeheader()
-        for t, r in out:
-            add = tags(r["additives_tags"])
-            lab = tags(r["labels_tags"])
-            lm = r["last_modified_t"]
-            w.writerow({
-                "code": r["code"], "product_name": clean(r["product_name"], 200),
-                "brands": clean(r["brands"], 120), "type": t["typ"], "category": t["kat"],
-                "sugars": fmt(r["_sugar"]), "fat": fmt(r["_fat"]), "proteins": fmt(r["_prot"]),
-                "carbohydrates": fmt(num(r["carbohydrates_100g"])),
-                "fiber": fmt(num(r["fiber_100g"])),
-                "saturated_fat": fmt(num(r["saturated-fat_100g"])),
-                "salt": fmt(num(r["salt_100g"])),
-                "energy_kcal": fmt(num(r["energy-kcal_100g"])),
-                "polyols": fmt(num(r["polyols_100g"])),
-                "alcohol": fmt(num(r["alcohol_100g"])),
-                "sweeteners": ", ".join(dict.fromkeys(SWEETENERS[a] for a in add if a in SWEETENERS)),
-                "lactose_free": "Ja" if LACTOSE_FREE & set(lab) else "",
-                "allergens": short_tags(r["allergens"], limit=200), "traces": short_tags(r["traces_tags"], limit=200),
-                "labels": short_tags(r["labels_tags"]),
-                "nutriscore": clean(r["nutriscore_grade"]).upper() if (r["nutriscore_grade"] or "") in "abcde" and r["nutriscore_grade"] else "",
-                "nova": clean(r["nova_group"]),
-                "quantity": clean(r["quantity"], 60), "serving_size": clean(r["serving_size"], 60),
-                "stores": clean(r["stores"], 150), "countries": short_tags(r["countries_tags"], COUNTRY, 200),
-                "off_categories": clean(r["categories_tags"], 400),
-                "ingredients": clean(r["ingredients_text"], 800),
-                "last_modified": datetime.fromtimestamp(int(lm), timezone.utc).strftime("%Y-%m-%d") if (lm or "").isdigit() else "",
-                "source": "OFF",
-            })
+        for row in out:
+            w.writerow(row)
     with open(DATA / "type_report.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["type", "tag", "products"])
         w.writeheader()
         w.writerows(report)
-    log(f"wrote {len(out)} products -> data/openfoodfacts.csv")
-    zero = [x for x in report if x["tag"] != "*selected*" and x["products"] == 0]
+    dedupe.write_report(all_dups, by_code, keep, len(out))
+    log(f"wrote {len(out)} products -> data/openfoodfacts.csv, {len(all_dups)} duplicates -> data/duplicates.md")
+    zero = [x for x in report if not x["tag"].startswith("*") and x["products"] == 0]
     if zero:
         log("tags without products:", ", ".join(x["tag"] for x in zero))
 

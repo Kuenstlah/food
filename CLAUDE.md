@@ -15,9 +15,11 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
 - `data/ownproducts.csv`: own products (`M-xxx` ids or barcodes) + annotation rows for OFF barcodes
   (only own fields filled). 261 rows migrated from the old sheet: 11 annotations, 250 own products.
 - `data/recipes.csv`: empty so far.
-- `scripts/dedupe.py`: near-duplicates (brand+type, nutrients ±0.5 g/±5 kcal, name ratio ≥ 0.75,
-  star clustering, main = DE > most complete > newest) → `data/duplicates.md` + `duplicates.csv`
-  (code → dup_of). Report only; hiding via `dup_of` column in the sheet = option A, under test.
+- `scripts/dedupe.py` (used by off_export, per type, before the max-100 limit): near-duplicates =
+  same brand+type, nutrients ±0.5 g/±5 kcal, name ratio ≥ 0.75, same variant words (synonyms,
+  compounds; natur/original/bio ignored); star clustering, kept = DE > most complete > newest.
+  Removed rows → `data/duplicates.md` + `.csv`. Overrides: `config/dup_overrides.csv`
+  (`code,,note` = keep, `code,main,note` = force). Decided 2026-11-29: remove, not just mark.
 - `scripts/validate.py`: duplicate barcodes → `data/problems.md` + GitHub issue, run fails.
 - `config/types.json` (48 product types → OFF category tags), `criteria.json`, `schema.json`
   (column keys, German `short` labels). Changing schema shifts sheet columns → regenerate template.
