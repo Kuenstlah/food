@@ -1,0 +1,366 @@
+[
+ {
+  "typ": "Pflanzendrinks",
+  "kat": "Getränke",
+  "off": [
+   "en:plant-based-milk-alternatives"
+  ]
+ },
+ {
+  "typ": "Milch laktosefrei / mager",
+  "kat": "Getränke",
+  "off": [
+   "en:lactose-free-milks",
+   "en:skimmed-milks"
+  ]
+ },
+ {
+  "typ": "Kefir & Buttermilch",
+  "kat": "Getränke",
+  "off": [
+   "en:kefirs",
+   "en:buttermilks"
+  ]
+ },
+ {
+  "typ": "Protein-Drinks",
+  "kat": "Getränke",
+  "off": [
+   "en:protein-drinks",
+   "en:milkshakes"
+  ]
+ },
+ {
+  "typ": "Wasser mit Geschmack",
+  "kat": "Getränke",
+  "off": [
+   "en:flavoured-waters"
+  ]
+ },
+ {
+  "typ": "Eistee",
+  "kat": "Getränke",
+  "off": [
+   "en:iced-teas"
+  ]
+ },
+ {
+  "typ": "Alkoholfreies Bier",
+  "kat": "Getränke",
+  "off": [
+   "en:non-alcoholic-beers"
+  ]
+ },
+ {
+  "typ": "Suppen",
+  "kat": "Suppen & Brühen",
+  "off": [
+   "en:soups"
+  ]
+ },
+ {
+  "typ": "Brühen & Fonds",
+  "kat": "Suppen & Brühen",
+  "off": [
+   "en:broths"
+  ]
+ },
+ {
+  "typ": "Babynahrung",
+  "kat": "Gläschen & Quetschies",
+  "off": [
+   "en:baby-foods"
+  ]
+ },
+ {
+  "typ": "Skyr",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:skyrs"
+  ]
+ },
+ {
+  "typ": "Naturjoghurt",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:plain-yogurts"
+  ]
+ },
+ {
+  "typ": "Griechischer Joghurt",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:greek-style-yogurts"
+  ]
+ },
+ {
+  "typ": "Joghurtalternativen",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:non-dairy-yogurts"
+  ]
+ },
+ {
+  "typ": "Quark",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:quarks"
+  ]
+ },
+ {
+  "typ": "Hüttenkäse",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:cottage-cheeses"
+  ]
+ },
+ {
+  "typ": "Frischkäse",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:cream-cheeses"
+  ]
+ },
+ {
+  "typ": "Mozzarella",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:mozzarella"
+  ]
+ },
+ {
+  "typ": "Schnittkäse",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:goudas",
+   "en:sliced-cheeses"
+  ]
+ },
+ {
+  "typ": "Mousse",
+  "kat": "Milchprodukte",
+  "off": [
+   "en:sweet-mousses"
+  ]
+ },
+ {
+  "typ": "Pudding & Milchdesserts",
+  "kat": "Süßes & Aufstriche",
+  "off": [
+   "en:puddings",
+   "en:dairy-desserts"
+  ]
+ },
+ {
+  "typ": "Kochschinken & Geflügelaufschnitt",
+  "kat": "Fleisch, Fisch, Ei",
+  "off": [
+   "en:cooked-hams",
+   "en:poultry-hams",
+   "en:turkey-breasts",
+   "en:cold-cuts"
+  ]
+ },
+ {
+  "typ": "Wurstaufschnitt",
+  "kat": "Fleisch, Fisch, Ei",
+  "off": [
+   "en:sausages",
+   "en:liver-sausages",
+   "en:liverwursts"
+  ]
+ },
+ {
+  "typ": "Thunfisch & Fischkonserven",
+  "kat": "Fleisch, Fisch, Ei",
+  "off": [
+   "en:tunas",
+   "en:canned-fishes"
+  ]
+ },
+ {
+  "typ": "Hackfleisch & Fleisch frisch",
+  "kat": "Fleisch, Fisch, Ei",
+  "off": [
+   "en:minced-meats",
+   "en:ground-meats",
+   "en:minced-beef",
+   "en:poultries"
+  ]
+ },
+ {
+  "typ": "Tofu",
+  "kat": "Protein & Tofu",
+  "off": [
+   "en:tofu"
+  ]
+ },
+ {
+  "typ": "Fleischersatz",
+  "kat": "Protein & Tofu",
+  "off": [
+   "en:meat-analogues"
+  ]
+ },
+ {
+  "typ": "Proteinpulver",
+  "kat": "Protein & Tofu",
+  "off": [
+   "en:protein-powders"
+  ]
+ },
+ {
+  "typ": "Passierte Tomaten",
+  "kat": "Gemüse",
+  "off": [
+   "en:sieved-tomatoes",
+   "en:tomato-passata",
+   "en:tomato-purees"
+  ]
+ },
+ {
+  "typ": "Brot",
+  "kat": "Brot & Beilagen",
+  "off": [
+   "en:breads"
+  ]
+ },
+ {
+  "typ": "Brötchen",
+  "kat": "Brot & Beilagen",
+  "off": [
+   "en:bread-rolls"
+  ]
+ },
+ {
+  "typ": "Pasta",
+  "kat": "Brot & Beilagen",
+  "off": [
+   "en:pastas"
+  ]
+ },
+ {
+  "typ": "Kartoffelprodukte",
+  "kat": "Brot & Beilagen",
+  "off": [
+   "en:mashed-potatoes",
+   "en:croquettes"
+  ]
+ },
+ {
+  "typ": "Kuchen & Gebäck",
+  "kat": "Gebäck & Kuchen",
+  "off": [
+   "en:cakes",
+   "en:viennoiseries"
+  ]
+ },
+ {
+  "typ": "TK-Fertiggerichte",
+  "kat": "Fertiggerichte (TK)",
+  "off": [
+   "en:frozen-ready-made-meals"
+  ]
+ },
+ {
+  "typ": "Fruchtaufstriche",
+  "kat": "Süßes & Aufstriche",
+  "off": [
+   "en:jams"
+  ]
+ },
+ {
+  "typ": "Schokolade",
+  "kat": "Süßes & Aufstriche",
+  "off": [
+   "en:dark-chocolates"
+  ]
+ },
+ {
+  "typ": "Nussmus & Aufstriche",
+  "kat": "Süßes & Aufstriche",
+  "off": [
+   "en:peanut-butters",
+   "en:spreads"
+  ]
+ },
+ {
+  "typ": "Proteinriegel",
+  "kat": "Snacks",
+  "off": [
+   "en:protein-bars"
+  ]
+ },
+ {
+  "typ": "Hummus",
+  "kat": "Snacks",
+  "off": [
+   "en:hummus"
+  ]
+ },
+ {
+  "typ": "Reiswaffeln & Salzgebäck",
+  "kat": "Snacks",
+  "off": [
+   "en:puffed-rice-cakes",
+   "en:pretzels"
+  ]
+ },
+ {
+  "typ": "Pizza",
+  "kat": "Pizza",
+  "off": [
+   "en:pizzas"
+  ]
+ },
+ {
+  "typ": "Ketchup",
+  "kat": "Saucen & Dressings",
+  "off": [
+   "en:ketchup",
+   "en:tomato-ketchup"
+  ]
+ },
+ {
+  "typ": "Speiseeis",
+  "kat": "Süßes & Aufstriche",
+  "off": [
+   "en:ice-creams",
+   "en:ice-creams-and-sorbets"
+  ]
+ },
+ {
+  "typ": "Kaffee",
+  "kat": "Getränke",
+  "off": [
+   "en:coffees",
+   "en:coffee-drinks",
+   "en:coffee-beans",
+   "en:ground-coffees"
+  ]
+ },
+ {
+  "typ": "Tee",
+  "kat": "Getränke",
+  "off": [
+   "en:teas",
+   "en:tea-bags",
+   "en:herbal-teas"
+  ]
+ },
+ {
+  "typ": "Dressings",
+  "kat": "Saucen & Dressings",
+  "off": [
+   "en:salad-dressings",
+   "en:dressings"
+  ]
+ },
+ {
+  "typ": "Bier",
+  "kat": "Getränke",
+  "off": [
+   "en:beers"
+  ]
+ }
+]

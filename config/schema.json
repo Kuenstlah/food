@@ -1,0 +1,53 @@
+{
+  "products": [
+    {"key": "code", "de": "Barcode", "off": "code"},
+    {"key": "product_name", "de": "Produkt", "off": "product_name"},
+    {"key": "brands", "de": "Marke", "off": "brands"},
+    {"key": "type", "de": "Typ", "off": null},
+    {"key": "category", "de": "Kategorie", "off": null},
+    {"key": "sugars", "de": "Zucker", "off": "sugars_100g"},
+    {"key": "fat", "de": "Fett", "off": "fat_100g"},
+    {"key": "proteins", "de": "Eiweiß", "off": "proteins_100g"},
+    {"key": "carbohydrates", "de": "Kohlenhydrate", "off": "carbohydrates_100g"},
+    {"key": "fiber", "de": "Ballaststoffe", "off": "fiber_100g"},
+    {"key": "saturated_fat", "de": "ges. Fettsäuren", "off": "saturated-fat_100g"},
+    {"key": "salt", "de": "Salz", "off": "salt_100g"},
+    {"key": "energy_kcal", "de": "kcal", "off": "energy-kcal_100g"},
+    {"key": "polyols", "de": "Polyole", "off": "polyols_100g"},
+    {"key": "alcohol", "de": "Alkohol % vol", "off": "alcohol_100g"},
+    {"key": "sweeteners", "de": "Süßungsmittel", "off": "additives_tags (derived)"},
+    {"key": "lactose_free", "de": "Laktosefrei", "off": "labels_tags (derived)"},
+    {"key": "allergens", "de": "Allergene", "off": "allergens"},
+    {"key": "traces", "de": "Spuren", "off": "traces_tags"},
+    {"key": "labels", "de": "Labels", "off": "labels_tags"},
+    {"key": "nutriscore", "de": "Nutri-Score", "off": "nutriscore_grade"},
+    {"key": "nova", "de": "NOVA", "off": "nova_group"},
+    {"key": "quantity", "de": "Packung", "off": "quantity"},
+    {"key": "serving_size", "de": "Portion", "off": "serving_size"},
+    {"key": "stores", "de": "Märkte", "off": "stores"},
+    {"key": "countries", "de": "Länder", "off": "countries_tags"},
+    {"key": "off_categories", "de": "Kategorien OFF", "off": "categories_tags"},
+    {"key": "ingredients", "de": "Zutaten", "off": "ingredients_text"},
+    {"key": "last_modified", "de": "Letzte Änderung OFF", "off": "last_modified_t"},
+    {"key": "source", "de": "Quelle", "off": null}
+  ],
+  "own_extra": [
+    {"key": "note", "de": "Hinweis"},
+    {"key": "phase", "de": "Phase"},
+    {"key": "price", "de": "Preis"},
+    {"key": "status_manual", "de": "Status manuell"},
+    {"key": "omit_ok", "de": "Weglassen → OK"},
+    {"key": "available_at", "de": "Erhältlich bei"},
+    {"key": "portion_g", "de": "Portion g"}
+  ],
+  "recipes": [
+    {"key": "id", "de": "ID"},
+    {"key": "name", "de": "Rezept"},
+    {"key": "phase", "de": "Phase"},
+    {"key": "servings", "de": "Portionen"},
+    {"key": "ingredients", "de": "Zutaten (code|typ:gramm; …)"},
+    {"key": "steps", "de": "Zubereitung"},
+    {"key": "note", "de": "Hinweis"},
+    {"key": "source", "de": "Quelle"}
+  ]
+}

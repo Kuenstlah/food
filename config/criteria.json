@@ -1,0 +1,17 @@
+{
+  "countries": ["en:germany", "en:netherlands"],
+  "import": {
+    "sugar_max_100g": 10,
+    "fat_max_100g": null,
+    "max_per_type": 100,
+    "keep_missing_nutrients": true
+  },
+  "status": {
+    "sugar_ok_below": 4.5,
+    "fat_ok_below": 20,
+    "drinks_category": "Getränke",
+    "drinks_sugar_ok_below": 4.5,
+    "drinks_fat_ok_below": 20
+  },
+  "source_url": "https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz"
+}

@@ -1,0 +1,38 @@
+# food
+
+Low-sugar product list (sugar < 4.5 g / 100 g, fat < 20 g) built from Open Food Facts plus own entries.
+
+## Files
+
+| Path | Content | Updated by |
+|---|---|---|
+| `data/openfoodfacts.csv` | extract from the OFF export (DE + NL, per type, max 100) | GitHub Action, monthly + manual |
+| `data/ownproducts.csv` | own products and annotation rows for OFF barcodes | manual / chat |
+| `data/recipes.csv` | recipes, ingredients as `code:grams` or `type:grams`, separated by `;` | manual / chat |
+| `data/type_report.csv` | hits per type and OFF category tag | Action |
+| `data/problems.md` | duplicate barcodes, schema errors | Action (also opened as issue) |
+| `config/types.json` | product type → OFF category tags | manual |
+| `config/criteria.json` | countries, import limits, status thresholds | manual |
+| `config/schema.json` | column schema for all CSVs | manual |
+
+## Rules
+
+- `ownproducts.csv`: a barcode that exists in `openfoodfacts.csv` may only carry own fields
+  (note, phase, price, status_manual, omit_ok, available_at, portion_g). Anything else = conflict.
+- Products without barcode get an own id: `M-001`, `M-002`, …
+- Do not edit `openfoodfacts.csv` by hand – it is overwritten on every run.
+
+## Run locally
+
+```
+pip install duckdb
+python scripts/off_export.py              # downloads ~1 GB export to .cache/
+python scripts/validate.py
+```
+
+## License
+
+Product data from [Open Food Facts](https://world.openfoodfacts.org), available under the
+[Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/).
+Individual contents under the Database Contents License. This derived database is
+published under the ODbL as well.

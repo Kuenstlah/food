@@ -1,0 +1,58 @@
+name: Update Open Food Facts data
+
+on:
+  schedule:
+    - cron: "17 3 1 * *"   # monthly, 1st at 03:17 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/ownproducts.csv"
+      - "data/recipes.csv"
+      - "config/**"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-off
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install duckdb==1.*
+
+      - name: Extract from OFF export
+        # only on schedule / manual run / config change; own CSV edits just validate
+        if: github.event_name != 'push' || contains(join(github.event.head_commit.modified, ','), 'config/')
+        run: python scripts/off_export.py
+
+      - name: Validate
+        id: validate
+        continue-on-error: true
+        run: python scripts/validate.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: OFF update $(date -u +%F)"
+          git push
+
+      - name: Report problems as issue
+        if: steps.validate.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Datenprobleme $(date -u +%F)" --body-file data/problems.md
+          exit 1

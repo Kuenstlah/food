@@ -1,0 +1,222 @@
+#!/usr/bin/env python3
+"""Extract a filtered product list from the Open Food Facts CSV export.
+
+Reads config/types.json + config/criteria.json, writes:
+  data/openfoodfacts.csv   products (schema.json "products" columns)
+  data/type_report.csv     hits per type and per OFF category tag
+Usage:
+  python scripts/off_export.py [--src PATH_OR_URL] [--keep-download]
+"""
+import argparse
+import csv
+import json
+import os
+import sys
+import time
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+import duckdb
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = ROOT / "config"
+DATA = ROOT / "data"
+UA = "KuenstlahFood/1.0 (+https://github.com/Kuenstlah/food)"
+
+OFF_COLS = [
+    "code", "product_name", "brands", "stores", "countries_tags", "quantity",
+    "serving_size", "energy-kcal_100g", "fat_100g", "saturated-fat_100g",
+    "carbohydrates_100g", "sugars_100g", "fiber_100g", "proteins_100g",
+    "salt_100g", "polyols_100g", "alcohol_100g", "additives_tags", "labels_tags",
+    "allergens", "traces_tags", "nutriscore_grade", "nova_group",
+    "categories_tags", "ingredients_text", "last_modified_t",
+]
+
+SWEETENERS = {
+    "en:e420": "Sorbit", "en:e421": "Mannit", "en:e950": "Acesulfam-K",
+    "en:e951": "Aspartam", "en:e952": "Cyclamat", "en:e953": "Isomalt",
+    "en:e954": "Saccharin", "en:e955": "Sucralose", "en:e957": "Thaumatin",
+    "en:e959": "Neohesperidin", "en:e960": "Steviolglycoside",
+    "en:e960a": "Steviolglycoside", "en:e961": "Neotam", "en:e962": "Aspartam-Acesulfam",
+    "en:e964": "Polyglycitol", "en:e965": "Maltit", "en:e966": "Lactit",
+    "en:e967": "Xylit", "en:e968": "Erythrit", "en:e969": "Advantam",
+}
+LACTOSE_FREE = {"en:no-lactose", "en:lactose-free", "de:laktosefrei"}
+
+
+def log(*a):
+    print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+
+def download(url: str, dest: Path) -> Path:
+    if dest.exists() and time.time() - dest.stat().st_mtime < 20 * 3600:
+        log("using cached", dest)
+        return dest
+    log("downloading", url)
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    tmp = dest.with_suffix(".part")
+    with urllib.request.urlopen(req, timeout=120) as r, open(tmp, "wb") as f:
+        total = int(r.headers.get("Content-Length") or 0)
+        done, last = 0, 0
+        while chunk := r.read(1 << 20):
+            f.write(chunk)
+            done += len(chunk)
+            if done - last > 100 << 20:
+                last = done
+                log(f"  {done >> 20} MB" + (f" / {total >> 20} MB" if total else ""))
+    tmp.replace(dest)
+    return dest
+
+
+def num(v):
+    if v in (None, ""):
+        return None
+    try:
+        x = float(str(v).replace(",", "."))
+    except ValueError:
+        return None
+    return x if x >= 0 else None
+
+
+def fmt(x):
+    return "" if x is None else (f"{x:.2f}".rstrip("0").rstrip("."))
+
+
+def tags(v):
+    return [t.strip() for t in (v or "").split(",") if t.strip()]
+
+
+def clean(v, limit=None):
+    s = " ".join(str(v or "").replace("\\n", " ").replace("\\t", " ").split())
+    return s[:limit] if limit else s
+
+
+def load_rows(src: Path, countries, all_tags):
+    cols = ", ".join(f'"{c}"' for c in OFF_COLS)
+    where = " OR ".join(f"countries_tags LIKE '%{c}%'" for c in countries)
+    cats = " OR ".join(f"list_contains(string_split(categories_tags, ','), '{t}')" for t in sorted(all_tags))
+    con = duckdb.connect()
+    con.execute("PRAGMA threads=4")
+    log("scanning export with DuckDB …")
+    q = f"""
+        SELECT {cols} FROM read_csv('{src.as_posix()}',
+            delim='\t', header=true, quote='', escape='', all_varchar=true,
+            ignore_errors=true, null_padding=true, strict_mode=false,
+            max_line_size=10000000)
+        WHERE ({where}) AND ({cats}) AND coalesce(product_name,'') <> ''
+    """
+    cur = con.execute(q)
+    names = [d[0] for d in cur.description]
+    rows = [dict(zip(names, r)) for r in cur.fetchall()]
+    log(f"{len(rows)} products in {countries} matching type tags")
+    return rows
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--src", help="local .csv/.csv.gz or URL (default: criteria.source_url)")
+    ap.add_argument("--cache", default=str(ROOT / ".cache"), help="download folder")
+    args = ap.parse_args()
+
+    types = json.loads((CFG / "types.json").read_text(encoding="utf-8"))
+    crit = json.loads((CFG / "criteria.json").read_text(encoding="utf-8"))
+    schema = json.loads((CFG / "schema.json").read_text(encoding="utf-8"))
+    imp, st = crit["import"], crit["status"]
+
+    src = args.src or crit["source_url"]
+    if src.startswith("http"):
+        cache = Path(args.cache)
+        cache.mkdir(parents=True, exist_ok=True)
+        src = download(src, cache / Path(src).name)
+    rows = load_rows(Path(src), crit["countries"], {t for x in types for t in x["off"]})
+
+    for r in rows:
+        r["_cats"] = set(tags(r["categories_tags"]))
+        r["_sugar"] = num(r["sugars_100g"])
+        r["_fat"] = num(r["fat_100g"])
+        r["_prot"] = num(r["proteins_100g"])
+
+    def in_limits(r):
+        s, f = r["_sugar"], r["_fat"]
+        if s is None or f is None:
+            if imp["keep_missing_nutrients"] and not (s is not None and s > imp["sugar_max_100g"]):
+                return True
+            if s is None:
+                return False
+        if imp["sugar_max_100g"] is not None and s is not None and s > imp["sugar_max_100g"]:
+            return False
+        if imp["fat_max_100g"] is not None and f is not None and f > imp["fat_max_100g"]:
+            return False
+        return True
+
+    def rank(r, cat):
+        drink = cat == st["drinks_category"]
+        smax = st["drinks_sugar_ok_below"] if drink else st["sugar_ok_below"]
+        fmax = st["drinks_fat_ok_below"] if drink else st["fat_ok_below"]
+        s, f = r["_sugar"], r["_fat"]
+        missing = s is None or f is None
+        ok = not missing and s < smax and f < fmax
+        return (0 if ok else (2 if missing else 1), s if s is not None else 99,
+                f if f is not None else 99, -(r["_prot"] or 0))
+
+    seen, out, report = set(), [], []
+    for t in types:
+        want = set(t["off"])
+        for tag in t["off"]:
+            report.append({"type": t["typ"], "tag": tag,
+                           "products": sum(1 for r in rows if tag in r["_cats"])})
+        cand = [r for r in rows if r["_cats"] & want and r["code"] not in seen and in_limits(r)]
+        cand.sort(key=lambda r: rank(r, t["kat"]))
+        pick = cand[: imp["max_per_type"]]
+        report.append({"type": t["typ"], "tag": "*selected*", "products": len(pick)})
+        for r in pick:
+            seen.add(r["code"])
+            out.append((t, r))
+        log(f"{t['typ']:<38} candidates {len(cand):>5}  selected {len(pick):>3}")
+
+    keys = [c["key"] for c in schema["products"]]
+    DATA.mkdir(exist_ok=True)
+    with open(DATA / "openfoodfacts.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=keys)
+        w.writeheader()
+        for t, r in out:
+            add = tags(r["additives_tags"])
+            lab = tags(r["labels_tags"])
+            lm = r["last_modified_t"]
+            w.writerow({
+                "code": r["code"], "product_name": clean(r["product_name"], 200),
+                "brands": clean(r["brands"], 120), "type": t["typ"], "category": t["kat"],
+                "sugars": fmt(r["_sugar"]), "fat": fmt(r["_fat"]), "proteins": fmt(r["_prot"]),
+                "carbohydrates": fmt(num(r["carbohydrates_100g"])),
+                "fiber": fmt(num(r["fiber_100g"])),
+                "saturated_fat": fmt(num(r["saturated-fat_100g"])),
+                "salt": fmt(num(r["salt_100g"])),
+                "energy_kcal": fmt(num(r["energy-kcal_100g"])),
+                "polyols": fmt(num(r["polyols_100g"])),
+                "alcohol": fmt(num(r["alcohol_100g"])),
+                "sweeteners": ", ".join(dict.fromkeys(SWEETENERS[a] for a in add if a in SWEETENERS)),
+                "lactose_free": "Ja" if LACTOSE_FREE & set(lab) else "",
+                "allergens": clean(r["allergens"], 200), "traces": clean(r["traces_tags"], 200),
+                "labels": clean(r["labels_tags"], 300),
+                "nutriscore": clean(r["nutriscore_grade"]).upper() if (r["nutriscore_grade"] or "") in "abcde" and r["nutriscore_grade"] else "",
+                "nova": clean(r["nova_group"]),
+                "quantity": clean(r["quantity"], 60), "serving_size": clean(r["serving_size"], 60),
+                "stores": clean(r["stores"], 150), "countries": clean(r["countries_tags"], 200),
+                "off_categories": clean(r["categories_tags"], 400),
+                "ingredients": clean(r["ingredients_text"], 800),
+                "last_modified": datetime.fromtimestamp(int(lm), timezone.utc).strftime("%Y-%m-%d") if (lm or "").isdigit() else "",
+                "source": "OFF",
+            })
+    with open(DATA / "type_report.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["type", "tag", "products"])
+        w.writeheader()
+        w.writerows(report)
+    log(f"wrote {len(out)} products -> data/openfoodfacts.csv")
+    zero = [x for x in report if x["tag"] != "*selected*" and x["products"] == 0]
+    if zero:
+        log("tags without products:", ", ".join(x["tag"] for x in zero))
+
+
+if __name__ == "__main__":
+    sys.exit(main())
