@@ -80,12 +80,12 @@ LINK = (
 )
 OVERVIEW = (
     "=LET("
-    f'dOff,FILTER(OFF!A2:{L(NOFF)}{ROWS_OFF},OFF!A2:A{ROWS_OFF}<>""),'
+    f'dOff,IFNA(FILTER(OFF!A2:{L(NOFF)}{ROWS_OFF},OFF!A2:A{ROWS_OFF}<>""),MAKEARRAY(1,{NOFF},LAMBDA(rr,cc,""))),'
     f'dOffP,HSTACK(dOff,MAKEARRAY(ROWS(dOff),{NOWN - NOFF},LAMBDA(rr,cc,""))),'
     f"dOwn,VSTACK(Eigene!A2:{LAST_OWN}{ROWS_OWN},'Repo-Eigene'!A2:{LAST_OWN}{ROWS_OWN}),"
     "dAll,VSTACK(dOffP,dOwn),"
-    'dProd,FILTER(dAll,INDEX(dAll,0,2)<>""),'
-    'dNotes,FILTER(dOwn,INDEX(dOwn,0,1)<>""),'
+    f'dProd,IFNA(FILTER(dAll,INDEX(dAll,0,2)<>""),MAKEARRAY(1,{NOWN},LAMBDA(rr,cc,""))),'
+    f'dNotes,IFNA(FILTER(dOwn,INDEX(dOwn,0,1)<>""),MAKEARRAY(1,{NOWN},LAMBDA(rr,cc,""))),'
     f"dMerged,MAKEARRAY(ROWS(dProd),{NOWN - NOFF},LAMBDA(rr,cc,LET("
     f"vOwn,INDEX(dProd,rr,{NOFF}+cc),"
     f'vNote,IFERROR(XLOOKUP(INDEX(dProd,rr,1),INDEX(dNotes,0,1),INDEX(dNotes,0,{NOFF}+cc)),""),'
