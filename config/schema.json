@@ -3,220 +3,266 @@
     {
       "key": "code",
       "de": "Barcode",
-      "off": "code"
+      "off": "code",
+      "short": "Barcode"
     },
     {
       "key": "product_name",
       "de": "Produkt",
-      "off": "product_name"
+      "off": "product_name",
+      "short": "Produkt"
     },
     {
       "key": "brands",
       "de": "Marke",
-      "off": "brands"
+      "off": "brands",
+      "short": "Marke"
     },
     {
       "key": "type",
       "de": "Typ",
-      "off": null
+      "off": null,
+      "short": "Typ"
     },
     {
       "key": "category",
       "de": "Kategorie",
-      "off": null
+      "off": null,
+      "short": "Kategorie"
     },
     {
       "key": "sugars",
       "de": "Zucker",
-      "off": "sugars_100g"
+      "off": "sugars_100g",
+      "short": "Zucker g"
     },
     {
       "key": "fat",
       "de": "Fett",
-      "off": "fat_100g"
+      "off": "fat_100g",
+      "short": "Fett g"
     },
     {
       "key": "proteins",
       "de": "Eiweiß",
-      "off": "proteins_100g"
+      "off": "proteins_100g",
+      "short": "Eiweiß g"
     },
     {
       "key": "carbohydrates",
       "de": "Kohlenhydrate",
-      "off": "carbohydrates_100g"
+      "off": "carbohydrates_100g",
+      "short": "KH g"
     },
     {
       "key": "fiber",
       "de": "Ballaststoffe",
-      "off": "fiber_100g"
+      "off": "fiber_100g",
+      "short": "Ballast. g"
     },
     {
       "key": "saturated_fat",
       "de": "ges. Fettsäuren",
-      "off": "saturated-fat_100g"
+      "off": "saturated-fat_100g",
+      "short": "ges. FS g"
     },
     {
       "key": "salt",
       "de": "Salz",
-      "off": "salt_100g"
+      "off": "salt_100g",
+      "short": "Salz g"
     },
     {
       "key": "energy_kcal",
       "de": "kcal",
-      "off": "energy-kcal_100g"
+      "off": "energy-kcal_100g",
+      "short": "kcal"
     },
     {
       "key": "polyols",
       "de": "Polyole",
-      "off": "polyols_100g"
+      "off": "polyols_100g",
+      "short": "Polyole g"
     },
     {
       "key": "alcohol",
       "de": "Alkohol % vol",
-      "off": "alcohol_100g"
+      "off": "alcohol_100g",
+      "short": "Alk. %"
     },
     {
       "key": "sweeteners",
       "de": "Süßungsmittel",
-      "off": "additives_tags (derived)"
+      "off": "additives_tags (derived)",
+      "short": "Süßstoffe"
     },
     {
       "key": "lactose_free",
       "de": "Laktosefrei",
-      "off": "labels_tags (derived)"
+      "off": "labels_tags (derived)",
+      "short": "Laktosefrei"
     },
     {
       "key": "allergens",
       "de": "Allergene",
-      "off": "allergens"
+      "off": "allergens",
+      "short": "Allergene"
     },
     {
       "key": "traces",
       "de": "Spuren",
-      "off": "traces_tags"
+      "off": "traces_tags",
+      "short": "Spuren"
     },
     {
       "key": "labels",
       "de": "Labels",
-      "off": "labels_tags"
+      "off": "labels_tags",
+      "short": "Labels"
     },
     {
       "key": "nutriscore",
       "de": "Nutri-Score",
-      "off": "nutriscore_grade"
+      "off": "nutriscore_grade",
+      "short": "Nutri"
     },
     {
       "key": "nova",
       "de": "NOVA",
-      "off": "nova_group"
+      "off": "nova_group",
+      "short": "NOVA"
     },
     {
       "key": "quantity",
       "de": "Packung",
-      "off": "quantity"
+      "off": "quantity",
+      "short": "Packung"
     },
     {
       "key": "serving_size",
       "de": "Portion",
-      "off": "serving_size"
+      "off": "serving_size",
+      "short": "Portion"
     },
     {
       "key": "stores",
       "de": "Märkte",
-      "off": "stores"
+      "off": "stores",
+      "short": "Märkte"
     },
     {
       "key": "countries",
       "de": "Länder",
-      "off": "countries_tags"
+      "off": "countries_tags",
+      "short": "Länder"
     },
     {
       "key": "off_categories",
       "de": "Kategorien OFF",
-      "off": "categories_tags"
+      "off": "categories_tags",
+      "short": "Kat. OFF"
     },
     {
       "key": "ingredients",
       "de": "Zutaten",
-      "off": "ingredients_text"
+      "off": "ingredients_text",
+      "short": "Zutaten"
     },
     {
       "key": "last_modified",
       "de": "Letzte Änderung OFF",
-      "off": "last_modified_t"
+      "off": "last_modified_t",
+      "short": "Stand OFF"
     },
     {
       "key": "source",
       "de": "Quelle",
-      "off": null
+      "off": null,
+      "short": "Quelle"
     }
   ],
   "own_extra": [
     {
       "key": "note",
-      "de": "Hinweis"
+      "de": "Hinweis",
+      "short": "Hinweis"
     },
     {
       "key": "phase",
-      "de": "Phase"
+      "de": "Phase",
+      "short": "Phase"
     },
     {
       "key": "price",
-      "de": "Preis"
+      "de": "Preis",
+      "short": "Preis"
     },
     {
       "key": "status_manual",
-      "de": "Status manuell"
+      "de": "Status manuell",
+      "short": "Status man."
     },
     {
       "key": "omit_ok",
-      "de": "Weglassen → OK"
+      "de": "Weglassen → OK",
+      "short": "Weglassen → OK"
     },
     {
       "key": "available_at",
-      "de": "Erhältlich bei"
+      "de": "Erhältlich bei",
+      "short": "Erhältlich"
     },
     {
       "key": "portion_g",
-      "de": "Portion g"
+      "de": "Portion g",
+      "short": "Portion g"
     },
     {
       "key": "sugar_alcohols",
-      "de": "Zuckeralkohole (Ja/Nein)"
+      "de": "Zuckeralkohole (Ja/Nein)",
+      "short": "Zuckeralk."
     }
   ],
   "recipes": [
     {
       "key": "id",
-      "de": "ID"
+      "de": "ID",
+      "short": "ID"
     },
     {
       "key": "name",
-      "de": "Rezept"
+      "de": "Rezept",
+      "short": "Rezept"
     },
     {
       "key": "phase",
-      "de": "Phase"
+      "de": "Phase",
+      "short": "Phase"
     },
     {
       "key": "servings",
-      "de": "Portionen"
+      "de": "Portionen",
+      "short": "Portionen"
     },
     {
       "key": "ingredients",
-      "de": "Zutaten (code|typ:gramm; …)"
+      "de": "Zutaten (code|typ:gramm; …)",
+      "short": "Zutaten (code|typ:g; …)"
     },
     {
       "key": "steps",
-      "de": "Zubereitung"
+      "de": "Zubereitung",
+      "short": "Zubereitung"
     },
     {
       "key": "note",
-      "de": "Hinweis"
+      "de": "Hinweis",
+      "short": "Hinweis"
     },
     {
       "key": "source",
-      "de": "Quelle"
+      "de": "Quelle",
+      "short": "Quelle"
     }
   ]
 }

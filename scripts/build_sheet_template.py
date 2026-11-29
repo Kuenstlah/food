@@ -3,11 +3,13 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.workbook.defined_name import DefinedName
 from openpyxl.utils import get_column_letter as L
+from openpyxl.formatting.rule import FormulaRule
+from openpyxl.worksheet.datavalidation import DataValidation
 
 S=json.load(open('config/schema.json',encoding='utf-8'))
 P=S["products"]; O=S["own_extra"]; R=S["recipes"]
-de_prod=[c["de"] for c in P]+[c["de"] for c in O]          # 38 columns A..AL
-de_rec=[c["de"] for c in R]                                 # 8 columns A..H
+de_prod=[c["short"] for c in P]+[c["short"] for c in O]          # 38 columns A..AL
+de_rec=[c["short"] for c in R]                                 # 8 columns A..H
 BASE="https://raw.githubusercontent.com/Kuenstlah/food/main/data/"
 F=Font(name="Arial",size=10); B=Font(name="Arial",size=10,bold=True)
 HF=PatternFill("solid",fgColor="DDE7F0"); IN=PatternFill("solid",fgColor="FFF6CC")
@@ -100,6 +102,50 @@ for sh in wb.worksheets:
 ws["Kriterien"].column_dimensions["A"].width=45; ws["Kriterien"].column_dimensions["D"].width=50
 for n,col in (("Übersicht","FFFFFF"),):
     pass
+
+# ---- formatting: widths, filter, status colours, dropdowns ----
+COLW={"A":15,"B":38,"C":18,"D":18,"E":18,"AB":40,"AE":40,"AF":16,"AJ":22,"AM":11,"AN":7}
+NARROW=[L(i) for i in range(6,23)]+["AK","AL","AH","AI"]
+for n in ("Übersicht","Eigene"):
+    sh=ws[n]
+    for col in NARROW: sh.column_dimensions[col].width=9
+    for col,w in COLW.items(): sh.column_dimensions[col].width=w
+    sh.column_dimensions["AA"].hidden=True      # raw OFF category tags
+    sh.freeze_panes="C2"
+u.auto_filter.ref="A1:AN6000"
+ws["Rezepte Übersicht"].auto_filter.ref="A1:H2000"
+for col,w in {"B":30,"E":45,"F":60,"G":30}.items(): ws["Rezepte Übersicht"].column_dimensions[col].width=w; ws["Rezepte eigene"].column_dimensions[col].width=w
+
+COL={"OK":("C6EFCE","006100"),"Grenzfall":("FFEB9C","9C5700"),"Raus":("FFC7CE","9C0006"),"Prüfen":("E7E6E6","3A3A3A")}
+for val,(bg,fg) in COL.items():
+    rule=FormulaRule(formula=[f'$AM2="{val}"'],fill=PatternFill("solid",fgColor=bg),font=Font(name="Arial",color=fg,bold=True))
+    u.conditional_formatting.add("AM2:AM6000",rule)
+    u.conditional_formatting.add("B2:B6000",FormulaRule(formula=[f'$AM2="{val}"'],font=Font(name="Arial",color=fg)))
+# own rows (no OFF data) in italics
+u.conditional_formatting.add("A2:AD6000",FormulaRule(formula=['$AD2<>"OFF"'],font=Font(name="Arial",italic=True)))
+
+CATS=["Getränke","Suppen & Brühen","Gläschen & Quetschies","Milchprodukte","Fleisch, Fisch, Ei","Protein & Tofu",
+      "Gemüse","Obst","Brot & Beilagen","Gebäck & Kuchen","Fertiggerichte (TK)","Süßes & Aufstriche","Snacks",
+      "Saucen & Dressings","Restaurant & Fast Food","Pizza"]
+lists=wb.create_sheet("Listen")
+for i,cname in enumerate(CATS,1): lists.cell(i,1,cname)
+for i,v in enumerate(["OK","Grenzfall","Raus"],1): lists.cell(i,2,v)
+for i,v in enumerate(["Ja","Nein","Prüfen"],1): lists.cell(i,3,v)
+PH=["Flüssig","Brei","Alltag","Brei, Alltag","Flüssig, Brei, Alltag","Ab Brei, in Maßen","prüfen"]
+for i,v in enumerate(PH,1): lists.cell(i,4,v)
+for c,h in zip("ABCD",["Kategorie","Status","Ja/Nein","Phase"]): pass
+lists.sheet_state="hidden"
+def dv(sh,rng,src,strict=True):
+    d=DataValidation(type="list",formula1=src,allow_blank=True,showErrorMessage=strict,errorStyle="warning")
+    sh.add_data_validation(d); d.add(rng)
+e=ws["Eigene"]
+dv(e,"E2:E2000",f"=Listen!$A$1:$A${len(CATS)}")
+dv(e,"AH2:AH2000","=Listen!$B$1:$B$3")
+dv(e,"Q2:Q2000","=Listen!$C$1:$C$2")
+dv(e,"AL2:AL2000","=Listen!$C$1:$C$3")
+dv(e,"AF2:AF2000",f"=Listen!$D$1:$D${len(PH)}",strict=False)   # free text allowed
+dv(ws["Rezepte eigene"],"C2:C2000",f"=Listen!$D$1:$D${len(PH)}",strict=False)
+
 ws["Eigene"].sheet_properties.tabColor="F2C94C"; ws["Rezepte eigene"].sheet_properties.tabColor="F2C94C"; ws["Kriterien"].sheet_properties.tabColor="F2C94C"
 wb.save("templates/Zuckerarme_Produktliste.xlsx")
 print("ok")

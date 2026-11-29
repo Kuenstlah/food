@@ -91,6 +91,21 @@ def clean(v, limit=None):
     s = " ".join(str(v or "").replace("\\n", " ").replace("\\t", " ").split())
     return s[:limit] if limit else s
 
+COUNTRY = {"en:germany": "DE", "en:netherlands": "NL", "en:austria": "AT", "en:switzerland": "CH",
+           "en:belgium": "BE", "en:france": "FR", "en:luxembourg": "LU", "en:denmark": "DK",
+           "en:poland": "PL", "en:italy": "IT", "en:spain": "ES", "en:united-kingdom": "UK"}
+
+
+def short_tags(v, mapping=None, limit=300):
+    """'en:no-lactose,de:bio' -> 'no lactose, bio' (country tags -> ISO codes)."""
+    out = []
+    for t in tags(v):
+        if mapping and t in mapping:
+            out.append(mapping[t])
+        else:
+            out.append(t.split(":", 1)[-1].replace("-", " "))
+    return ", ".join(dict.fromkeys(out))[:limit]
+
 
 def load_rows(src: Path, countries, all_tags):
     cols = ", ".join(f'"{c}"' for c in OFF_COLS)
@@ -197,12 +212,12 @@ def main():
                 "alcohol": fmt(num(r["alcohol_100g"])),
                 "sweeteners": ", ".join(dict.fromkeys(SWEETENERS[a] for a in add if a in SWEETENERS)),
                 "lactose_free": "Ja" if LACTOSE_FREE & set(lab) else "",
-                "allergens": clean(r["allergens"], 200), "traces": clean(r["traces_tags"], 200),
-                "labels": clean(r["labels_tags"], 300),
+                "allergens": short_tags(r["allergens"], limit=200), "traces": short_tags(r["traces_tags"], limit=200),
+                "labels": short_tags(r["labels_tags"]),
                 "nutriscore": clean(r["nutriscore_grade"]).upper() if (r["nutriscore_grade"] or "") in "abcde" and r["nutriscore_grade"] else "",
                 "nova": clean(r["nova_group"]),
                 "quantity": clean(r["quantity"], 60), "serving_size": clean(r["serving_size"], 60),
-                "stores": clean(r["stores"], 150), "countries": clean(r["countries_tags"], 200),
+                "stores": clean(r["stores"], 150), "countries": short_tags(r["countries_tags"], COUNTRY, 200),
                 "off_categories": clean(r["categories_tags"], 400),
                 "ingredients": clean(r["ingredients_text"], 800),
                 "last_modified": datetime.fromtimestamp(int(lm), timezone.utc).strftime("%Y-%m-%d") if (lm or "").isdigit() else "",
