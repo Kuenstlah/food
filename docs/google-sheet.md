@@ -72,6 +72,9 @@ Rules (same as repo):
 
 ## 4. Übersicht
 
+> Imported from `.xlsx`, Google may evaluate formulas in single-cell mode (error like
+> "CHOOSECOLS … valid values -1 to 1"). Wrap the formula: `=ARRAYFORMULA(<formula without =>)`.
+
 `Übersicht!A1` (header)
 ```
 =HSTACK('Repo-Eigene'!A1:AL1; "status"; "off")
