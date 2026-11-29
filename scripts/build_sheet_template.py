@@ -50,17 +50,7 @@ for i,(lab,nm,v) in enumerate(rows,2):
 # Übersicht
 u=ws["Übersicht"]
 header(u,de_prod+["Status","OFF"])
-u["A2"]=("=ARRAYFORMULA(LET("
- "off,FILTER(OFF!A2:AD,OFF!A2:A<>\"\"),"
- "offp,HSTACK(off,MAKEARRAY(ROWS(off),8,LAMBDA(r,c,\"\"))),"
- "own,VSTACK(Eigene!A2:AL,'Repo-Eigene'!A2:AL),"
- "all,VSTACK(offp,own),"
- "prod,FILTER(all,CHOOSECOLS(all,2)<>\"\"),"
- "notes,FILTER(own,CHOOSECOLS(own,1)<>\"\"),"
- "codes,CHOOSECOLS(prod,1),"
- "merged,MAKEARRAY(ROWS(prod),8,LAMBDA(r,c,LET(v,INDEX(prod,r,30+c),"
-   "n,IFERROR(XLOOKUP(INDEX(codes,r),CHOOSECOLS(notes,1),CHOOSECOLS(notes,30+c)),\"\"),IF(n<>\"\",n,v)))),"
- "HSTACK(CHOOSECOLS(prod,SEQUENCE(1,30)),merged)))")
+u["A2"]='=ARRAYFORMULA(LET( dOff, FILTER(OFF!A2:AD, OFF!A2:A<>""), dOffP, HSTACK(dOff, MAKEARRAY(ROWS(dOff), 8, LAMBDA(rr, cc, ""))), dOwn, VSTACK(Eigene!A2:AL, \'Repo-Eigene\'!A2:AL), dAll, VSTACK(dOffP, dOwn), dProd, FILTER(dAll, INDEX(dAll, 0, 2)<>""), dNotes, FILTER(dOwn, INDEX(dOwn, 0, 1)<>""), dCodes, INDEX(dProd, 0, 1), dMerged, MAKEARRAY(ROWS(dProd), 8, LAMBDA(rr, cc, LET(vOwn, INDEX(dProd, rr, 30+cc), vNote, IFERROR(XLOOKUP(INDEX(dCodes, rr), INDEX(dNotes, 0, 1), INDEX(dNotes, 0, 30+cc)), ""), IF(vNote<>"", vNote, vOwn)))), HSTACK(ARRAY_CONSTRAIN(dProd, ROWS(dProd), 30), dMerged) ))'
 u["AM2"]=("=ARRAYFORMULA(MAP(A2:A,E2:E,F2:F,G2:G,AH2:AH,AI2:AI,AL2:AL,LAMBDA(c,k,z,f,m,w,p,"
  "IF(c=\"\",\"\",IF(m<>\"\",m,IF(OR(z=\"\",f=\"\"),\"Prüfen\","
  "IF(AND(z<IF(k=\"Getränke\",ZMaxG,ZMax),f<IF(k=\"Getränke\",FMaxG,FMax)),IF(p=\"Ja\",\"Grenzfall\",\"OK\"),"
