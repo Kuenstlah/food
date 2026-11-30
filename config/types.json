@@ -89,7 +89,8 @@
   "off": [
    "en:skyrs"
   ],
-  "phase": "Brei, Alltag"
+  "phase": "Brei, Alltag",
+  "max": 200
  },
  {
   "typ": "Naturjoghurt",
@@ -105,7 +106,8 @@
   "off": [
    "en:greek-style-yogurts"
   ],
-  "phase": "Brei, Alltag"
+  "phase": "Brei, Alltag",
+  "max": 200
  },
  {
   "typ": "Joghurtalternativen",
@@ -121,7 +123,8 @@
   "off": [
    "en:quarks"
   ],
-  "phase": "Brei, Alltag"
+  "phase": "Brei, Alltag",
+  "max": 200
  },
  {
   "typ": "Hüttenkäse",
@@ -129,7 +132,8 @@
   "off": [
    "en:cottage-cheeses"
   ],
-  "phase": "Brei, Alltag"
+  "phase": "Brei, Alltag",
+  "max": 200
  },
  {
   "typ": "Frischkäse",
@@ -137,7 +141,8 @@
   "off": [
    "en:cream-cheeses"
   ],
-  "phase": "Brei, Alltag"
+  "phase": "Brei, Alltag",
+  "max": 200
  },
  {
   "typ": "Mozzarella",
@@ -145,7 +150,8 @@
   "off": [
    "en:mozzarella"
   ],
-  "phase": "Alltag"
+  "phase": "Alltag",
+  "max": 200
  },
  {
   "typ": "Schnittkäse",
@@ -181,7 +187,8 @@
    "en:poultry-hams",
    "en:turkey-breasts"
   ],
-  "phase": "Alltag"
+  "phase": "Alltag",
+  "max": 200
  },
  {
   "typ": "Wurstaufschnitt",
@@ -191,7 +198,8 @@
    "en:liver-sausages",
    "en:liverwurst"
   ],
-  "phase": "Alltag"
+  "phase": "Alltag",
+  "max": 200
  },
  {
   "typ": "Thunfisch & Fischkonserven",

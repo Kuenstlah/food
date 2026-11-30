@@ -13,7 +13,8 @@ Low-sugar product list (sugar < 4.5 g / 100 g, fat < 20 g) built from Open Food 
 | `data/duplicates.md` / `.csv` | near-duplicates removed from the export (same brand/type, close nutrients, similar name, same variant) | Action |
 | `config/dup_overrides.csv` | manual fixes: `code,,note` = no duplicate, `code,main_code,note` = duplicate | manual |
 | `data/problems.md` | duplicate barcodes, schema errors | Action (also opened as issue) |
-| `config/types.json` | product type → OFF category tags | manual |
+| `config/types.json` | product type → OFF category tags, optional `max` (per-type limit, default `max_per_type`) | manual |
+| `config/include_codes.csv` | `code,type,note`: OFF barcode always imported into that type (ignores country, category, nutrient limits, duplicates, per-type limit) | manual |
 | `config/criteria.json` | countries, import limits, status thresholds | manual |
 | `config/schema.json` | column schema for all CSVs | manual |
 

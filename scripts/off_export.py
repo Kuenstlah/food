@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Extract a filtered product list from the Open Food Facts CSV export.
 
-Reads config/types.json + config/criteria.json, writes:
+Reads config/types.json (optional per-type "max" overrides import.max_per_type),
+config/criteria.json and config/include_codes.csv (code,type,note: always imported into that
+type, ignoring country, category, nutrient limits, duplicates and the per-type limit), writes:
   data/openfoodfacts.csv   products (schema.json "products" columns)
   data/type_report.csv     hits per type and per OFF category tag
   data/duplicates.md/.csv  near-duplicates removed before the per-type limit
@@ -142,10 +144,32 @@ def to_row(t, r):
     }
 
 
-def load_rows(src: Path, countries, all_tags):
+def load_includes(types, path=CFG / "include_codes.csv"):
+    """-> {code: type name}; non-barcode codes or unknown types stop the run."""
+    inc = {}
+    if not path.exists():
+        return inc
+    names = {t["typ"] for t in types}
+    with path.open(encoding="utf-8", newline="") as f:
+        for n, r in enumerate(csv.DictReader(f), 2):
+            code, typ = (r.get("code") or "").strip(), (r.get("type") or "").strip()
+            if not code:
+                continue
+            if not code.isdigit():
+                sys.exit(f"{path.name}:{n}: code must be a barcode: {code!r}")
+            if typ not in names:
+                sys.exit(f"{path.name}:{n}: unknown type {typ!r} (see config/types.json)")
+            inc[code] = typ
+    return inc
+
+
+def load_rows(src: Path, countries, all_tags, include=()):
     cols = ", ".join(f'"{c}"' for c in OFF_COLS)
     where = " OR ".join(f"countries_tags LIKE '%{c}%'" for c in countries)
     cats = " OR ".join(f"list_contains(string_split(categories_tags, ','), '{t}')" for t in sorted(all_tags))
+    match = f"({where}) AND ({cats})"
+    if include:  # digits only (load_includes) -> safe to inline
+        match = f"({match}) OR code IN ({', '.join(repr(c) for c in sorted(include))})"
     con = duckdb.connect()
     con.execute("PRAGMA threads=4")
     log("scanning export with DuckDB …")
@@ -154,7 +178,7 @@ def load_rows(src: Path, countries, all_tags):
             delim='\t', header=true, quote='', escape='', all_varchar=true,
             ignore_errors=true, null_padding=true, strict_mode=false,
             max_line_size=10000000)
-        WHERE ({where}) AND ({cats}) AND coalesce(product_name,'') <> ''
+        WHERE ({match}) AND coalesce(product_name,'') <> ''
     """
     cur = con.execute(q)
     names = [d[0] for d in cur.description]
@@ -179,7 +203,12 @@ def main():
         cache = Path(args.cache)
         cache.mkdir(parents=True, exist_ok=True)
         src = download(src, cache / Path(src).name)
-    rows = load_rows(Path(src), crit["countries"], {t for x in types for t in x["off"]})
+    include = load_includes(types)
+    rows = load_rows(Path(src), crit["countries"], {t for x in types for t in x["off"]}, include)
+    found = {r["code"] for r in rows}
+    missing_inc = sorted(set(include) - found)
+    if missing_inc:
+        log("include_codes not in OFF export (or without name):", ", ".join(missing_inc))
 
     for r in rows:
         r["_cats"] = set(tags(r["categories_tags"]))
@@ -212,19 +241,23 @@ def main():
 
     keep, force = dedupe.load_overrides()
     all_dups, by_code = {}, {}
-    seen, out, report = set(), [], []
+    inc_rows = {r["code"]: r for r in rows if r["code"] in include}
+    seen, out, report = set(inc_rows), [], []  # included products belong only to their configured type
     for t in types:
         want = set(t["off"])
         for tag in t["off"]:
             report.append({"type": t["typ"], "tag": tag,
-                           "products": sum(1 for r in rows if tag in r["_cats"])})
+                           "products": sum(1 for r in rows if tag in r["_cats"] and r["code"] not in include)})
+        forced = sorted((r for c, r in inc_rows.items() if include[c] == t["typ"]), key=lambda r: rank(r, t["kat"]))
         cand = [r for r in rows if r["_cats"] & want and r["code"] not in seen and in_limits(r)]
-        built = {r["code"]: to_row(t, r) for r in cand}
-        dups = dedupe.find(list(built.values()), keep, force)  # before the limit: duplicates take no slots
+        built = {r["code"]: to_row(t, r) for r in forced + cand}
+        # before the limit: duplicates take no slots; included products are never removed
+        dups = dedupe.find(list(built.values()), keep | {r["code"] for r in forced}, force)
         uniq = [r for r in cand if r["code"] not in dups]
         uniq.sort(key=lambda r: rank(r, t["kat"]))
-        pick = uniq[: imp["max_per_type"]]
+        pick = forced + uniq[: t.get("max", imp["max_per_type"])]
         picked = {r["code"] for r in pick}
+        report.append({"type": t["typ"], "tag": "*included*", "products": len(forced)})
         report.append({"type": t["typ"], "tag": "*selected*", "products": len(pick)})
         report.append({"type": t["typ"], "tag": "*duplicates*", "products": len(dups)})
         for r in pick:
@@ -235,7 +268,8 @@ def main():
             if m in picked:  # report only duplicates of products that made it into the list
                 all_dups[c] = (m, why)
                 by_code[c], by_code[m] = built[c], built[m]
-        log(f"{t['typ']:<38} candidates {len(cand):>5}  duplicates {len(dups):>4}  selected {len(pick):>3}")
+        log(f"{t['typ']:<38} candidates {len(cand):>5}  duplicates {len(dups):>4}  "
+            f"included {len(forced):>2}  selected {len(pick):>3}")
 
     keys = [c["key"] for c in schema["products"]]
     DATA.mkdir(exist_ok=True)

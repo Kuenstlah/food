@@ -69,7 +69,11 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   Verify hits in data/type_report.csv after the next Action run.
 - Rejected 2026-11-30: merge own products in Python (sheet must stay editable), status in Python
   (sheet flexibility), limit only on OK products.
-- Optimisation backlog (not decided): limit 200 (33 types have 100 OK products at cap; sheet
-  holds max 6×999 rows → needs more parts or per-type limit); tests in Action; duplicates own
-  vs OFF; ingredients cut to ~300 chars in sheet files; run summary issue; `include_codes`.
+- 2026-11-30: per-type `max` in types.json (200 for Skyr, Griech. Joghurt, Quark, Hüttenkäse,
+  Frischkäse, Mozzarella, Kochschinken, Wurstaufschnitt; Claude's pick, user may adjust). Sheet holds
+  max 6×999 rows (split_for_sheet fails above) → keep total < ~5.9k. `config/include_codes.csv`
+  (code,type,note) forces OFF barcodes into a type, outside the limit; included rows count as
+  `*included*` in type_report.
+- Optimisation backlog (not decided): tests in Action (pytest for dedupe/split/schema/includes);
+  duplicates own vs OFF; ingredients cut to ~300 chars in sheet files; run summary issue.
 - Usage estimate (% of Claude limits for import/updates) still owed.
