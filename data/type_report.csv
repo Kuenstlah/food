@@ -53,7 +53,7 @@ Naturjoghurt,*selected*,100
 Naturjoghurt,*duplicates*,6
 Griechischer Joghurt,en:greek-style-yogurts,317
 Griechischer Joghurt,*included*,0
-Griechischer Joghurt,*selected*,194
+Griechischer Joghurt,*selected*,182
 Griechischer Joghurt,*duplicates*,20
 Joghurtalternativen,en:non-dairy-yogurts,432
 Joghurtalternativen,*included*,0
@@ -65,7 +65,7 @@ Quark,*selected*,200
 Quark,*duplicates*,123
 Hüttenkäse,en:cottage-cheeses,158
 Hüttenkäse,*included*,0
-Hüttenkäse,*selected*,149
+Hüttenkäse,*selected*,140
 Hüttenkäse,*duplicates*,7
 Frischkäse,en:cream-cheeses,1317
 Frischkäse,*included*,0
@@ -82,7 +82,7 @@ Schnittkäse,*selected*,100
 Schnittkäse,*duplicates*,117
 Mousse,en:sweet-mousses,131
 Mousse,*included*,0
-Mousse,*selected*,36
+Mousse,*selected*,29
 Mousse,*duplicates*,1
 Pudding & Milchdesserts,en:puddings,852
 Pudding & Milchdesserts,en:dairy-desserts,5994
@@ -97,7 +97,6 @@ Kochschinken & Geflügelaufschnitt,*selected*,200
 Kochschinken & Geflügelaufschnitt,*duplicates*,63
 Wurstaufschnitt,en:sausages,3311
 Wurstaufschnitt,en:liver-sausages,8
-Wurstaufschnitt,en:liverwurst,0
 Wurstaufschnitt,*included*,0
 Wurstaufschnitt,*selected*,200
 Wurstaufschnitt,*duplicates*,177
@@ -113,7 +112,7 @@ Hackfleisch & Fleisch frisch,*selected*,100
 Hackfleisch & Fleisch frisch,*duplicates*,61
 Tofu,en:tofu,71
 Tofu,*included*,0
-Tofu,*selected*,71
+Tofu,*selected*,61
 Tofu,*duplicates*,0
 Fleischersatz,en:meat-analogues,2370
 Fleischersatz,*included*,0
@@ -158,11 +157,11 @@ TK-Fertiggerichte,*selected*,100
 TK-Fertiggerichte,*duplicates*,4
 Fruchtaufstriche,en:jams,1806
 Fruchtaufstriche,*included*,0
-Fruchtaufstriche,*selected*,100
+Fruchtaufstriche,*selected*,54
 Fruchtaufstriche,*duplicates*,0
 Schokolade,en:dark-chocolates,1307
 Schokolade,*included*,0
-Schokolade,*selected*,100
+Schokolade,*selected*,95
 Schokolade,*duplicates*,0
 Nussmus & Aufstriche,en:peanut-butters,655
 Nussmus & Aufstriche,en:spreads,10971
