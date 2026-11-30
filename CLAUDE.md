@@ -14,8 +14,12 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
 - `data/sheet/openfoodfacts_1..6.csv`: same data split for Google IMPORTDATA (size limit ~2 MB fails),
   without columns marked `"sheet": false` in schema.json (`off_categories`, ~1/3 of bytes). Same
   column set in OFF / Eigene / Repo-Eigene tabs and in `ownproducts.csv` (removed 2026-11-30).
-- Action runs the export when any file under `config/` was added/modified/removed in any commit
-  of the push (git diff before..sha), plus monthly / manual.
+- Action runs the export when any file under `config/` or `scripts/off_export.py` / `dedupe.py`
+  was added/modified/removed in any commit of the push (git diff before..sha), plus monthly / manual.
+- `tests/` (pytest, ~2 s, no download): dedupe rules, export end-to-end on synthetic OFF TSV in a
+  tmp repo copy (limits, per-type max, includes, ranking), split, config consistency incl. worst
+  case Σ max + includes ≤ sheet capacity. Runs first in the Action; failure = no data commit.
+  Run locally: `pip install duckdb pytest && python -m pytest -q tests`.
 - `data/ownproducts.csv`: own products (`M-xxx` ids or barcodes) + annotation rows for OFF barcodes
   (only own fields filled). 261 rows migrated from the old sheet: 11 annotations, 250 own products.
 - `data/recipes.csv`: empty so far.
@@ -74,6 +78,5 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   max 6×999 rows (split_for_sheet fails above) → keep total < ~5.9k. `config/include_codes.csv`
   (code,type,note) forces OFF barcodes into a type, outside the limit; included rows count as
   `*included*` in type_report.
-- Optimisation backlog (not decided): tests in Action (pytest for dedupe/split/schema/includes);
-  duplicates own vs OFF; ingredients cut to ~300 chars in sheet files; run summary issue.
+- Optimisation backlog (not decided): duplicates own vs OFF; ingredients cut to ~300 chars in sheet files; run summary issue.
 - Usage estimate (% of Claude limits for import/updates) still owed.

@@ -9,6 +9,8 @@ on:
       - "data/ownproducts.csv"
       - "data/recipes.csv"
       - "config/**"
+      - "scripts/**"
+      - "tests/**"
 
 permissions:
   contents: write
@@ -35,7 +37,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" != "push" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
             echo "config=true" >> "$GITHUB_OUTPUT"
-          elif git diff --name-only "$BEFORE" "$GITHUB_SHA" | grep -q '^config/'; then
+          elif git diff --name-only "$BEFORE" "$GITHUB_SHA" | grep -qE '^(config/|scripts/(off_export|dedupe)\.py$)'; then
             echo "config=true" >> "$GITHUB_OUTPUT"
           else
             echo "config=false" >> "$GITHUB_OUTPUT"
@@ -45,10 +47,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install duckdb==1.*
+      - run: pip install duckdb==1.* pytest==9.*
+
+      - name: Tests
+        # fail before any data is written or committed
+        run: python -m pytest -q tests
 
       - name: Extract from OFF export
-        # only on schedule / manual run / config change; own CSV edits just validate
+        # only on schedule / manual run / config or export-code change; own CSV edits just validate
         if: steps.changes.outputs.config == 'true'
         run: python scripts/off_export.py
 

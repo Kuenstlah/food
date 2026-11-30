@@ -36,7 +36,7 @@ WORD = r"[a-zäöüßéèàç]+"
 VARIANT_GROUPS = """
 zero zuckerfrei sugarfree suikervrij | light leicht lite | laktosefrei lactosevrij lactosefree | vegan
 peach pfirsich perzik | mango | lemon zitrone citroen | lime limette | orange sinaasappel
-apple apfel appel | cherry kirsche kers | strawberry erdbeer erdbeere aardbei
+apple apfel appel | cherry kirsch kirsche kers | strawberry erdbeer erdbeere aardbei
 raspberry himbeer himbeere framboos | vanilla vanille vaniglia | chocolate schoko schokolade chocolade choco
 caramel karamell | coconut kokos | banana banane | blueberry heidelbeer heidelbeere blaubeer
 green grün gruen groen | black schwarz | white weiß weiss | sparkling spritzig | hot scharf
