@@ -7,6 +7,7 @@ Always writes exactly PARTS files (unused parts = header only), so the sheet
 formula never changes. Fails if a part would exceed MAX_BYTES.
 """
 import csv
+import json
 import io
 import sys
 from pathlib import Path
@@ -16,7 +17,8 @@ SRC = ROOT / "data" / "openfoodfacts.csv"
 OUT = ROOT / "data" / "sheet"
 PARTS = 6
 MAX_BYTES = 700_000
-BLANK = ["off_categories"]
+SCHEMA = json.loads((Path(__file__).resolve().parent.parent / "config" / "schema.json").read_text(encoding="utf-8"))
+DROP = {c["key"] for c in SCHEMA["products"] if not c.get("sheet", True)}
 MAX_ROWS = 999          # sheet places part i at row 2 + (i-1)*1000 (build_sheet_template BLOCK)
 
 
@@ -33,12 +35,11 @@ def main():
         r = csv.reader(f)
         header = next(r)
         rows = list(r)
-    # raw OFF category tags: only needed for typing in off_export, hidden in the sheet,
-    # ~1/3 of the bytes -> blank them (column stays, so sheet columns don't shift)
-    for col in BLANK:
-        i = header.index(col)
-        for row in rows:
-            row[i] = ""
+    # columns marked "sheet": false in schema.json (raw OFF category tags, ~1/3 of the bytes)
+    # are only needed in off_export -> not in the sheet files
+    keep = [i for i, k in enumerate(header) if k not in DROP]
+    header = [header[i] for i in keep]
+    rows = [[row[i] for i in keep] for row in rows]
     sizes = [len(encode([], [row])) for row in rows]
     target = max(sum(sizes) // PARTS + 1, 1)
     parts, cur, cur_size = [], [], 0

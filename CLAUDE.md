@@ -12,7 +12,8 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   sugar ≤ 10 g, OK products ranked first. Built by `scripts/off_export.py` in the GitHub Action
   (monthly, manual dispatch, on `config/` change). ~4.5k products, ~2 min run.
 - `data/sheet/openfoodfacts_1..6.csv`: same data split for Google IMPORTDATA (size limit ~2 MB fails),
-  `off_categories` blanked (hidden in sheet, ~1/3 of bytes; column kept so positions don't shift).
+  without columns marked `"sheet": false` in schema.json (`off_categories`, ~1/3 of bytes). Same
+  column set in OFF / Eigene / Repo-Eigene tabs and in `ownproducts.csv` (removed 2026-11-30).
 - Action runs the export when any file under `config/` was added/modified/removed in any commit
   of the push (git diff before..sha), plus monthly / manual.
 - `data/ownproducts.csv`: own products (`M-xxx` ids or barcodes) + annotation rows for OFF barcodes

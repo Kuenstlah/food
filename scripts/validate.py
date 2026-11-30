@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 schema = json.loads((ROOT / "config" / "schema.json").read_text(encoding="utf-8"))
 prod_keys = [c["key"] for c in schema["products"]]
-own_keys = prod_keys + [c["key"] for c in schema["own_extra"]]
+# ownproducts.csv = sheet columns (products without "sheet": false) + own_extra
+own_keys = [c["key"] for c in schema["products"] if c.get("sheet", True)] + [c["key"] for c in schema["own_extra"]]
 recipe_keys = [c["key"] for c in schema["recipes"]]
 PRODUCT_DATA = [k for k in prod_keys if k not in ("code", "source")]
 

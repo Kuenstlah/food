@@ -17,10 +17,11 @@ from openpyxl.worksheet.datavalidation import DataValidation
 
 ROOT = Path(__file__).resolve().parent.parent
 S = json.loads((ROOT / "config" / "schema.json").read_text(encoding="utf-8"))
-OWN_COLS = S["products"] + S["own_extra"]                     # 38 columns A..AL
+SHEET_PRODUCTS = [c for c in S["products"] if c.get("sheet", True)]  # without raw OFF categories
+OWN_COLS = SHEET_PRODUCTS + S["own_extra"]                    # 37 columns A..AK
 IDX = {c["key"]: i + 1 for i, c in enumerate(OWN_COLS)}       # key -> column number
 NOWN = len(OWN_COLS)
-NOFF = len(S["products"])                                     # 30
+NOFF = len(SHEET_PRODUCTS)                                    # 29
 REC = S["recipes"]
 TYPES = json.loads((ROOT / "config" / "types.json").read_text(encoding="utf-8"))
 NTYP = len(TYPES)
@@ -118,7 +119,7 @@ imp = lambda f: (f'=LET(dI,IMPORTDATA("{BASE}{f}",",","en_US"),'
                  'IFNA(FILTER(dI,SEQUENCE(ROWS(dI))>1),""))')
 OFF_CELLS = {f"A{2 + (i - 1) * BLOCK}": imp(f"sheet/openfoodfacts_{i}.csv") for i in range(1, PARTS + 1)}
 IMPORTS = {  # tab -> ({cell: formula}, headers, last data row)
-    "OFF": (OFF_CELLS, [c["short"] for c in S["products"]], ROWS_OFF),
+    "OFF": (OFF_CELLS, [c["short"] for c in SHEET_PRODUCTS], ROWS_OFF),
     "Repo-Eigene": ({"A2": imp("ownproducts.csv")}, [c["short"] for c in OWN_COLS], ROWS_OWN),
     "Rezepte Repo": ({"A2": imp("recipes.csv")}, [c["short"] for c in REC], ROWS_REC),
 }

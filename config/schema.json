@@ -160,7 +160,8 @@
       "key": "off_categories",
       "de": "Kategorien OFF",
       "off": "categories_tags",
-      "short": "Kat. OFF"
+      "short": "Kat. OFF",
+      "sheet": false
     },
     {
       "key": "ingredients",
