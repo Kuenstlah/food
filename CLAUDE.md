@@ -56,15 +56,16 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   IMPORTDATA needs a one-time "Zugriff erlauben" per spreadsheet in a desktop browser (else #REF!).
 - LibreOffice lacks IMPORTDATA/MAKEARRAY/MAP.
 
-## Open (as of 2026-11-29)
+## Open (as of 2026-11-30)
 
-- Übersicht!A2 in the user's sheet: "FILTER keine Treffer" → IFNA version pushed; user must check
-  whether tabs OFF / Repo-Eigene show data (import problem?).
-- Testing: user considers Google Sheets connector with a separate Google account (connector has no
-  per-file scope), or a GitHub Action with a service account.
-- Country filter: Kriterien `Land` (default DE, empty = all; rows without country always shown).
-- Phase: own value wins, else default per type (`phase` in config/types.json, proposed by Claude
-  2026-11-30, user to correct) via hidden tab Listen F:G.
-- `include_codes` in criteria.json (always import given barcodes) – proposed, not built.
-- 12 OFF tags without hits (see `data/type_report.csv`), e.g. flavoured waters – fix mapping.
+- User's real sheet: re-import current `templates/Food.xlsx` (structure changed: no OFF categories
+  column, barcode link in A, Food.xlsx name); check imports after "Zugriff erlauben".
+- Test sheet: IMPORTDATA not yet allowed by user → import + overview speed with real data untested.
+  Test rows M-T1..M-T3 + 4056489108351 still in its tab Eigene.
+- Phase defaults per type in config/types.json: proposed by Claude, user to correct (unclear:
+  carbonated drinks, tofu).
+- Optimisation backlog (proposed 2026-11-30, not decided): merge own products/notes in Python
+  instead of sheet formula; status in Python; tests in Action; 12 OFF tags without hits
+  (data/type_report.csv); limit only on OK products; duplicates own vs OFF; ingredients cut to
+  ~300 chars in sheet files; run summary issue; `include_codes` in criteria.json.
 - Usage estimate (% of Claude limits for import/updates) still owed.
