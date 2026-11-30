@@ -44,6 +44,8 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   This was why only OFF part 1 showed (762 rows): IFERROR swallowed #NAME of DROP for parts 2–6.
 - One IMPORTDATA per cell: OFF part i at OFF!A{2+(i-1)*1000}; row 1 = German headers (same as edit
   tabs); marker "Ende Importbereich" below forces grid size.
+- HYPERLINK inside LET/MAP lost its link after import → Übersicht!A2 = own top-level
+  ARRAYFORMULA(HYPERLINK) over hidden raw "Code" column; main LET result starts in B2.
 - Claude cannot test Google formulas here; LibreOffice lacks IMPORTDATA/MAKEARRAY/MAP.
 
 ## Open (as of 2026-11-29)
