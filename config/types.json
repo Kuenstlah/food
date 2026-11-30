@@ -11,7 +11,7 @@
   "typ": "Milch laktosefrei / mager",
   "kat": "Getränke",
   "off": [
-   "en:lactose-free-milks",
+   "en:lactose-free-milk",
    "en:skimmed-milks"
   ],
   "phase": "Flüssig, Brei, Alltag"
@@ -20,7 +20,7 @@
   "typ": "Kefir & Buttermilch",
   "kat": "Getränke",
   "off": [
-   "en:kefirs",
+   "en:kefir",
    "en:buttermilks"
   ],
   "phase": "Flüssig, Brei, Alltag"
@@ -30,7 +30,8 @@
   "kat": "Getränke",
   "off": [
    "en:protein-drinks",
-   "en:milkshakes"
+   "en:milkshakes",
+   "en:protein-shakes"
   ],
   "phase": "Flüssig, Brei, Alltag"
  },
@@ -38,7 +39,7 @@
   "typ": "Wasser mit Geschmack",
   "kat": "Getränke",
   "off": [
-   "en:flavoured-waters"
+   "en:flavored-waters"
   ],
   "phase": "Flüssig, Brei, Alltag"
  },
@@ -150,7 +151,7 @@
   "typ": "Schnittkäse",
   "kat": "Milchprodukte",
   "off": [
-   "en:goudas",
+   "en:gouda",
    "en:sliced-cheeses"
   ],
   "phase": "Alltag"
@@ -176,10 +177,9 @@
   "typ": "Kochschinken & Geflügelaufschnitt",
   "kat": "Fleisch, Fisch, Ei",
   "off": [
-   "en:cooked-hams",
+   "en:white-hams",
    "en:poultry-hams",
-   "en:turkey-breasts",
-   "en:cold-cuts"
+   "en:turkey-breasts"
   ],
   "phase": "Alltag"
  },
@@ -189,7 +189,7 @@
   "off": [
    "en:sausages",
    "en:liver-sausages",
-   "en:liverwursts"
+   "en:liverwurst"
   ],
   "phase": "Alltag"
  },
@@ -206,9 +206,7 @@
   "typ": "Hackfleisch & Fleisch frisch",
   "kat": "Fleisch, Fisch, Ei",
   "off": [
-   "en:minced-meats",
    "en:ground-meats",
-   "en:minced-beef",
    "en:poultries"
   ],
   "phase": "Alltag"
@@ -241,7 +239,7 @@
   "typ": "Passierte Tomaten",
   "kat": "Gemüse",
   "off": [
-   "en:sieved-tomatoes",
+   "en:strained-tomatoes",
    "en:tomato-passata",
    "en:tomato-purees"
   ],
@@ -276,7 +274,8 @@
   "kat": "Brot & Beilagen",
   "off": [
    "en:mashed-potatoes",
-   "en:croquettes"
+   "en:croquettes",
+   "en:frozen-potato-croquettes"
   ],
   "phase": "Alltag"
  },
@@ -343,7 +342,7 @@
   "kat": "Snacks",
   "off": [
    "en:puffed-rice-cakes",
-   "en:pretzels"
+   "en:pretzel"
   ],
   "phase": "Alltag"
  },
@@ -390,7 +389,8 @@
   "off": [
    "en:teas",
    "en:tea-bags",
-   "en:herbal-teas"
+   "en:herbal-teas",
+   "en:teas-in-tea-bags"
   ],
   "phase": "Flüssig, Brei, Alltag"
  },
@@ -398,8 +398,7 @@
   "typ": "Dressings",
   "kat": "Saucen & Dressings",
   "off": [
-   "en:salad-dressings",
-   "en:dressings"
+   "en:salad-dressings"
   ],
   "phase": "Alltag"
  },

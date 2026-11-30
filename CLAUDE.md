@@ -64,8 +64,12 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   Test rows M-T1..M-T3 + 4056489108351 still in its tab Eigene.
 - Phase defaults per type in config/types.json: proposed by Claude, user to correct (unclear:
   carbonated drinks, tofu).
-- Optimisation backlog (proposed 2026-11-30, not decided): merge own products/notes in Python
-  instead of sheet formula; status in Python; tests in Action; 12 OFF tags without hits
-  (data/type_report.csv); limit only on OK products; duplicates own vs OFF; ingredients cut to
-  ~300 chars in sheet files; run summary issue; `include_codes` in criteria.json.
+- 2026-11-30: dead OFF tags replaced by canonical taxonomy ids (OFF categories.txt on GitHub,
+  reachable from workspace; CSV tags are canonical, synonyms like `en:cooked-hams` never match).
+  Verify hits in data/type_report.csv after the next Action run.
+- Rejected 2026-11-30: merge own products in Python (sheet must stay editable), status in Python
+  (sheet flexibility), limit only on OK products.
+- Optimisation backlog (not decided): limit 200 (33 types have 100 OK products at cap; sheet
+  holds max 6×999 rows → needs more parts or per-type limit); tests in Action; duplicates own
+  vs OFF; ingredients cut to ~300 chars in sheet files; run summary issue; `include_codes`.
 - Usage estimate (% of Claude limits for import/updates) still owed.
