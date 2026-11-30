@@ -2,24 +2,25 @@ type,tag,products
 Pflanzendrinks,en:plant-based-milk-alternatives,1562
 Pflanzendrinks,*selected*,100
 Pflanzendrinks,*duplicates*,138
-Milch laktosefrei / mager,en:lactose-free-milks,0
+Milch laktosefrei / mager,en:lactose-free-milk,88
 Milch laktosefrei / mager,en:skimmed-milks,67
-Milch laktosefrei / mager,*selected*,51
-Milch laktosefrei / mager,*duplicates*,8
-Kefir & Buttermilch,en:kefirs,0
+Milch laktosefrei / mager,*selected*,100
+Milch laktosefrei / mager,*duplicates*,14
+Kefir & Buttermilch,en:kefir,188
 Kefir & Buttermilch,en:buttermilks,166
-Kefir & Buttermilch,*selected*,98
-Kefir & Buttermilch,*duplicates*,17
+Kefir & Buttermilch,*selected*,100
+Kefir & Buttermilch,*duplicates*,20
 Protein-Drinks,en:protein-drinks,2
 Protein-Drinks,en:milkshakes,29
-Protein-Drinks,*selected*,27
-Protein-Drinks,*duplicates*,0
-Wasser mit Geschmack,en:flavoured-waters,0
-Wasser mit Geschmack,*selected*,0
-Wasser mit Geschmack,*duplicates*,0
+Protein-Drinks,en:protein-shakes,226
+Protein-Drinks,*selected*,100
+Protein-Drinks,*duplicates*,6
+Wasser mit Geschmack,en:flavored-waters,321
+Wasser mit Geschmack,*selected*,100
+Wasser mit Geschmack,*duplicates*,15
 Eistee,en:iced-teas,662
 Eistee,*selected*,100
-Eistee,*duplicates*,73
+Eistee,*duplicates*,72
 Alkoholfreies Bier,en:non-alcoholic-beers,496
 Alkoholfreies Bier,*selected*,100
 Alkoholfreies Bier,*duplicates*,39
@@ -56,10 +57,10 @@ Frischkäse,*duplicates*,33
 Mozzarella,en:mozzarella,554
 Mozzarella,*selected*,100
 Mozzarella,*duplicates*,77
-Schnittkäse,en:goudas,0
+Schnittkäse,en:gouda,934
 Schnittkäse,en:sliced-cheeses,615
 Schnittkäse,*selected*,100
-Schnittkäse,*duplicates*,31
+Schnittkäse,*duplicates*,117
 Mousse,en:sweet-mousses,131
 Mousse,*selected*,36
 Mousse,*duplicates*,1
@@ -67,27 +68,24 @@ Pudding & Milchdesserts,en:puddings,852
 Pudding & Milchdesserts,en:dairy-desserts,5994
 Pudding & Milchdesserts,*selected*,100
 Pudding & Milchdesserts,*duplicates*,113
-Kochschinken & Geflügelaufschnitt,en:cooked-hams,0
+Kochschinken & Geflügelaufschnitt,en:white-hams,361
 Kochschinken & Geflügelaufschnitt,en:poultry-hams,253
 Kochschinken & Geflügelaufschnitt,en:turkey-breasts,14
-Kochschinken & Geflügelaufschnitt,en:cold-cuts,0
 Kochschinken & Geflügelaufschnitt,*selected*,100
-Kochschinken & Geflügelaufschnitt,*duplicates*,20
+Kochschinken & Geflügelaufschnitt,*duplicates*,63
 Wurstaufschnitt,en:sausages,3311
 Wurstaufschnitt,en:liver-sausages,8
-Wurstaufschnitt,en:liverwursts,0
+Wurstaufschnitt,en:liverwurst,0
 Wurstaufschnitt,*selected*,100
 Wurstaufschnitt,*duplicates*,177
 Thunfisch & Fischkonserven,en:tunas,794
 Thunfisch & Fischkonserven,en:canned-fishes,1196
 Thunfisch & Fischkonserven,*selected*,100
 Thunfisch & Fischkonserven,*duplicates*,70
-Hackfleisch & Fleisch frisch,en:minced-meats,0
 Hackfleisch & Fleisch frisch,en:ground-meats,61
-Hackfleisch & Fleisch frisch,en:minced-beef,0
 Hackfleisch & Fleisch frisch,en:poultries,2078
 Hackfleisch & Fleisch frisch,*selected*,100
-Hackfleisch & Fleisch frisch,*duplicates*,61
+Hackfleisch & Fleisch frisch,*duplicates*,64
 Tofu,en:tofu,71
 Tofu,*selected*,71
 Tofu,*duplicates*,0
@@ -96,12 +94,12 @@ Fleischersatz,*selected*,100
 Fleischersatz,*duplicates*,80
 Proteinpulver,en:protein-powders,1031
 Proteinpulver,*selected*,100
-Proteinpulver,*duplicates*,34
-Passierte Tomaten,en:sieved-tomatoes,0
+Proteinpulver,*duplicates*,33
+Passierte Tomaten,en:strained-tomatoes,240
 Passierte Tomaten,en:tomato-passata,2
 Passierte Tomaten,en:tomato-purees,134
-Passierte Tomaten,*selected*,91
-Passierte Tomaten,*duplicates*,4
+Passierte Tomaten,*selected*,100
+Passierte Tomaten,*duplicates*,28
 Brot,en:breads,5786
 Brot,*selected*,100
 Brot,*duplicates*,202
@@ -113,6 +111,7 @@ Pasta,*selected*,100
 Pasta,*duplicates*,286
 Kartoffelprodukte,en:mashed-potatoes,171
 Kartoffelprodukte,en:croquettes,1
+Kartoffelprodukte,en:frozen-potato-croquettes,1
 Kartoffelprodukte,*selected*,100
 Kartoffelprodukte,*duplicates*,7
 Kuchen & Gebäck,en:cakes,1935
@@ -139,9 +138,9 @@ Hummus,en:hummus,575
 Hummus,*selected*,100
 Hummus,*duplicates*,0
 Reiswaffeln & Salzgebäck,en:puffed-rice-cakes,349
-Reiswaffeln & Salzgebäck,en:pretzels,0
+Reiswaffeln & Salzgebäck,en:pretzel,86
 Reiswaffeln & Salzgebäck,*selected*,100
-Reiswaffeln & Salzgebäck,*duplicates*,9
+Reiswaffeln & Salzgebäck,*duplicates*,11
 Pizza,en:pizzas,1215
 Pizza,*selected*,100
 Pizza,*duplicates*,23
@@ -162,10 +161,10 @@ Kaffee,*duplicates*,63
 Tee,en:teas,2305
 Tee,en:tea-bags,216
 Tee,en:herbal-teas,1376
+Tee,en:teas-in-tea-bags,226
 Tee,*selected*,100
 Tee,*duplicates*,82
 Dressings,en:salad-dressings,574
-Dressings,en:dressings,0
 Dressings,*selected*,100
 Dressings,*duplicates*,20
 Bier,en:beers,1932
