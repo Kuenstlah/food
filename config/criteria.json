@@ -4,7 +4,8 @@
     "sugar_max_100g": 10,
     "fat_max_100g": null,
     "max_per_type": 100,
-    "keep_missing_nutrients": true
+    "keep_missing_sugar": false,
+    "keep_missing_fat": true
   },
   "status": {
     "sugar_ok_below": 4.5,

@@ -218,11 +218,10 @@ def main():
 
     def in_limits(r):
         s, f = r["_sugar"], r["_fat"]
-        if s is None or f is None:
-            if imp["keep_missing_nutrients"] and not (s is not None and s > imp["sugar_max_100g"]):
-                return True
-            if s is None:
-                return False
+        if s is None and not imp["keep_missing_sugar"]:
+            return False
+        if f is None and not imp["keep_missing_fat"]:
+            return False
         if imp["sugar_max_100g"] is not None and s is not None and s > imp["sugar_max_100g"]:
             return False
         if imp["fat_max_100g"] is not None and f is not None and f > imp["fat_max_100g"]:

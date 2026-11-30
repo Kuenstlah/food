@@ -1,110 +1,110 @@
 code,product_name,brands,type,category,sugars,fat,proteins,carbohydrates,fiber,saturated_fat,salt,energy_kcal,polyols,alcohol,sweeteners,lactose_free,allergens,traces,labels,nutriscore,nova,quantity,serving_size,stores,countries,ingredients,last_modified,source,note,phase,price,status_manual,omit_ok,available_at,portion_g,sugar_alcohols
-M-001,Alkoholfreies Bier 0.0,Heineken,,Getränke,1.3,,,,,,,,,,,,,,,,,,,,,,,Altbestand,Kohlensäure meiden,,,Raus,,"Markenware, div. Supermärkte",,Nein
-M-002,Hafer ohne Zucker,Alpro,,Getränke,0,1.5,0.2,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Barista-Sorten prüfen,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-003,Kokos ohne Zucker,Alpro,,Getränke,1.9,0.9,0.1,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-004,Soja-Drink ohne Zucker,Alpro,,Getränke,0,1.9,3.3,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Mit Calcium; für Kaffee,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-005,"LactoFree Laktosefreie Milch 1,5 %",Arla,,Getränke,2.6,1.5,3.4,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Gefiltert: ca. halber Milchzucker. Beste Milch für Grießbrei & Shakes. Normale laktosefreie Milch (Milsani, MinusL) hat 4,9 g!",Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-006,High Protein Chocolate Drink,Ehrmann,,Getränke,5.1,0.3,8,,,,,,,,"Acesulfam K, Sucralose",,,,,,,,,,,,,Altbestand,Zucker über Grenze,Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-007,Gemüsebrühe zubereitet,Maggi,,Getränke,0.3,0.1,0.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Sorten abweichend; Etikett prüfen,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-008,"Laktosefreie Milch 1,5 %",Hansano,,Getränke,2.6,1.5,3.4,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Gleiche Werte wie Arla LactoFree,Flüssig / Alltag,,,,unklar – prüfen,,Nein
-M-009,High Protein Drink Vanille,Milsani,,Getränke,5.2,0.2,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,"1,19 € / 330 ml",,,Aldi,,Prüfen
-M-010,"Kefir 1,5 %",Schwälbchen,,Getränke,4.1,1.5,3.4,,,,,,,,,Nein,,,,,,,,,,,,Altbestand,"Marken 3,8–5,5 g Zucker",,,Grenzfall,,"Markenware, div. Supermärkte",,Nein
-M-011,"Laktosefreie Milch 1,5 %",Milsani,,Getränke,4.9,1.5,,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Glukose/Galaktose zählen als Zucker,,,,,Aldi,,Nein
-M-012,"Magermilch 0,1 %",Weihenstephan,,Getränke,5,0.1,3.6,,,,,,,,,Nein,,,,,,,,,,,,Altbestand,"Vollmilch 4,7–4,8 g Zucker",,,,,"Markenware, div. Supermärkte",,Nein
-M-013,Müllermilch High Protein Vanille,Müller,,Getränke,5.7,1.6,6.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Prüfen
-M-014,Hafer ungesüßt,Oatly,,Getränke,4.1,0.5,1,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Hafer-Sorten 3–5,5 g",,,Grenzfall,,"Markenware, div. Supermärkte",,Nein
-M-015,Pils Original,Heineken,,Getränke,0,,,,,,,,,,,,,,,,,,,,,,,Altbestand,Alkohol + Kohlensäure nach Bypass meiden,,,Raus,,"Markenware, div. Supermärkte",,Nein
-M-016,Protein Milkshake Chocolate,Maxi Nutrition,,Getränke,3.4,1.2,7.6,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Laktose < 0,01 g; 25 g Eiweiß/Flasche",Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Prüfen
-M-017,Protein Milkshake Vanilla,Maxi Nutrition,,Getränke,3.9,0.4,7.6,,,,,,,,Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,"Fett <0,4 g; Quelle REWE-Shop","Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Prüfen
-M-018,Proteinwasser,Myprotein,,Getränke,0,0,3,,,,,,,,"Sucralose, Steviolglycoside",,,,,,,,,,,,,Altbestand,,"Flüssig (nach Freigabe), Alltag",,,,Online (Myprotein),,Nein
-M-019,"Protein Milch 0,9 %",Schwarzwaldmilch,,Getränke,5,0.9,7.5,,,,,,,,,Nein,,,,,,,,,,,,Altbestand,"Mit Milcheiweiß angereichert, Milchzucker unverändert 5 g",Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-020,Skyr-Drink natur,Arla,,Getränke,4.1,0.2,8.4,,,,,,,,,,,,,,,,,,,,,Altbestand,"8,4 g Eiweiß; ohne Zuckerzusatz","Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-021,Slush / Frozen Zero (gekauft),,,Getränke,,,,,,,,,,,Glycerin (E 422),,,,,,,,,,,,,Altbestand,Eiskalt,,,Raus,,"Kiosk, Kino u. a.",,Glycerin
-M-022,Slush selbst gemacht (aus Volvic Tee Zero),Ninja Slushi,,Getränke,0,0,0,,,,,,,,,,,,,,,,,,,,,Altbestand,"Sehr kalt, nur schluckweise",,,Grenzfall,,selbst gemacht,,Nein
-M-023,Protein Drink Vanille,Sportness (dm),,Getränke,4.8,0.5,7.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Zucker über Grenze,Flüssig / Alltag,,,,dm,,Prüfen
-M-024,Erbsen-Drink High Protein,vly,,Getränke,0,1.9,5,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Zuckerfrei, eiweißreich; REWE, dm, Rossmann. Ballaststoffe 2,3 g",Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-025,Essence Minze-Gurke,Volvic,,Getränke,0,0,0,,,,,,,,keine,,,,,,,,,,,,,Altbestand,,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-026,Tee Zitrone (normal),Volvic,,Getränke,3.9,0,,,,,,,,,,,,,,,,,,,,,,Altbestand,Wert = Kohlenhydrate; mit Zuckerzusatz,,,Grenzfall,,"Markenware, div. Supermärkte",,Nein
-M-027,Tee Zitrone Zero,Volvic,,Getränke,0,0,0,,,,,,,,"Acesulfam K, Sucralose",,,,,,,,,,,,,Altbestand,"Entscheidung B: ab Brei, in Maßen","Ab Brei, in Maßen",,,,"Markenware, div. Supermärkte",,Nein
-M-028,Touch Spritzig,Volvic,,Getränke,0,0,0,,,,,,,,,,,,,,,,,,,,,Altbestand,Kohlensäure,,,Raus,,"Markenware, div. Supermärkte",,Nein
-M-029,Protein Shake Milk Chocolate,Weider,,Getränke,2.5,1.4,8,,,,,,,,,,,,,,,,,,,,,Altbestand,Fertigshake; max. 100–150 ml je Mahlzeit,Flüssig / Alltag,,,,"Markenware, div. Supermärkte",330.0,Prüfen
+M-001,Alkoholfreies Bier 0.0,Heineken,Alkoholfreies Bier,Getränke,1.3,,,,,,,,,,,,,,,,,,,,,,,Altbestand,Kohlensäure meiden,,,Raus,,"Markenware, div. Supermärkte",,Nein
+M-002,Hafer ohne Zucker,Alpro,Pflanzendrinks,Getränke,0,1.5,0.2,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Barista-Sorten prüfen,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-003,Kokos ohne Zucker,Alpro,Pflanzendrinks,Getränke,1.9,0.9,0.1,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-004,Soja-Drink ohne Zucker,Alpro,Pflanzendrinks,Getränke,0,1.9,3.3,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Mit Calcium; für Kaffee,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-005,"LactoFree Laktosefreie Milch 1,5 %",Arla,Milch laktosefrei / mager,Getränke,2.6,1.5,3.4,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Gefiltert: ca. halber Milchzucker. Beste Milch für Grießbrei & Shakes. Normale laktosefreie Milch (Milsani, MinusL) hat 4,9 g!",Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-006,High Protein Chocolate Drink,Ehrmann,Protein-Drinks,Getränke,5.1,0.3,8,,,,,,,,"Acesulfam K, Sucralose",,,,,,,,,,,,,Altbestand,Zucker über Grenze,Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-007,Gemüsebrühe zubereitet,Maggi,Brühen & Fonds,Getränke,0.3,0.1,0.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Sorten abweichend; Etikett prüfen,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-008,"Laktosefreie Milch 1,5 %",Hansano,Milch laktosefrei / mager,Getränke,2.6,1.5,3.4,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Gleiche Werte wie Arla LactoFree,Flüssig / Alltag,,,,unklar – prüfen,,Nein
+M-009,High Protein Drink Vanille,Milsani,Protein-Drinks,Getränke,5.2,0.2,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,"1,19 € / 330 ml",,,Aldi,,Prüfen
+M-010,"Kefir 1,5 %",Schwälbchen,Kefir & Buttermilch,Getränke,4.1,1.5,3.4,,,,,,,,,Nein,,,,,,,,,,,,Altbestand,"Marken 3,8–5,5 g Zucker",,,Grenzfall,,"Markenware, div. Supermärkte",,Nein
+M-011,"Laktosefreie Milch 1,5 %",Milsani,Milch laktosefrei / mager,Getränke,4.9,1.5,,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Glukose/Galaktose zählen als Zucker,,,,,Aldi,,Nein
+M-012,"Magermilch 0,1 %",Weihenstephan,Milch laktosefrei / mager,Getränke,5,0.1,3.6,,,,,,,,,Nein,,,,,,,,,,,,Altbestand,"Vollmilch 4,7–4,8 g Zucker",,,,,"Markenware, div. Supermärkte",,Nein
+M-013,Müllermilch High Protein Vanille,Müller,Protein-Drinks,Getränke,5.7,1.6,6.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Prüfen
+M-014,Hafer ungesüßt,Oatly,Pflanzendrinks,Getränke,4.1,0.5,1,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Hafer-Sorten 3–5,5 g",,,Grenzfall,,"Markenware, div. Supermärkte",,Nein
+M-015,Pils Original,Heineken,Bier,Getränke,0,,,,,,,,,,,,,,,,,,,,,,,Altbestand,Alkohol + Kohlensäure nach Bypass meiden,,,Raus,,"Markenware, div. Supermärkte",,Nein
+M-016,Protein Milkshake Chocolate,Maxi Nutrition,Protein-Drinks,Getränke,3.4,1.2,7.6,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Laktose < 0,01 g; 25 g Eiweiß/Flasche",Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Prüfen
+M-017,Protein Milkshake Vanilla,Maxi Nutrition,Protein-Drinks,Getränke,3.9,0.4,7.6,,,,,,,,Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,"Fett <0,4 g; Quelle REWE-Shop","Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Prüfen
+M-018,Proteinwasser,Myprotein,Protein-Drinks,Getränke,0,0,3,,,,,,,,"Sucralose, Steviolglycoside",,,,,,,,,,,,,Altbestand,,"Flüssig (nach Freigabe), Alltag",,,,Online (Myprotein),,Nein
+M-019,"Protein Milch 0,9 %",Schwarzwaldmilch,Protein-Drinks,Getränke,5,0.9,7.5,,,,,,,,,Nein,,,,,,,,,,,,Altbestand,"Mit Milcheiweiß angereichert, Milchzucker unverändert 5 g",Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-020,Skyr-Drink natur,Arla,Protein-Drinks,Getränke,4.1,0.2,8.4,,,,,,,,,,,,,,,,,,,,,Altbestand,"8,4 g Eiweiß; ohne Zuckerzusatz","Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-021,Slush / Frozen Zero (gekauft),,Eistee,Getränke,,,,,,,,,,,Glycerin (E 422),,,,,,,,,,,,,Altbestand,Eiskalt,,,Raus,,"Kiosk, Kino u. a.",,Glycerin
+M-022,Slush selbst gemacht (aus Volvic Tee Zero),Ninja Slushi,Eistee,Getränke,0,0,0,,,,,,,,,,,,,,,,,,,,,Altbestand,"Sehr kalt, nur schluckweise",,,Grenzfall,,selbst gemacht,,Nein
+M-023,Protein Drink Vanille,Sportness (dm),Protein-Drinks,Getränke,4.8,0.5,7.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Zucker über Grenze,Flüssig / Alltag,,,,dm,,Prüfen
+M-024,Erbsen-Drink High Protein,vly,Pflanzendrinks,Getränke,0,1.9,5,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Zuckerfrei, eiweißreich; REWE, dm, Rossmann. Ballaststoffe 2,3 g",Flüssig / Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-025,Essence Minze-Gurke,Volvic,Wasser mit Geschmack,Getränke,0,0,0,,,,,,,,keine,,,,,,,,,,,,,Altbestand,,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-026,Tee Zitrone (normal),Volvic,Eistee,Getränke,3.9,0,,,,,,,,,,,,,,,,,,,,,,Altbestand,Wert = Kohlenhydrate; mit Zuckerzusatz,,,Grenzfall,,"Markenware, div. Supermärkte",,Nein
+M-027,Tee Zitrone Zero,Volvic,Eistee,Getränke,0,0,0,,,,,,,,"Acesulfam K, Sucralose",,,,,,,,,,,,,Altbestand,"Entscheidung B: ab Brei, in Maßen","Ab Brei, in Maßen",,,,"Markenware, div. Supermärkte",,Nein
+M-028,Touch Spritzig,Volvic,Wasser mit Geschmack,Getränke,0,0,0,,,,,,,,,,,,,,,,,,,,,Altbestand,Kohlensäure,,,Raus,,"Markenware, div. Supermärkte",,Nein
+M-029,Protein Shake Milk Chocolate,Weider,Protein-Drinks,Getränke,2.5,1.4,8,,,,,,,,,,,,,,,,,,,,,Altbestand,Fertigshake; max. 100–150 ml je Mahlzeit,Flüssig / Alltag,,,,"Markenware, div. Supermärkte",330.0,Prüfen
 M-030,Wein trocken (rot/weiß),,,Getränke,0.4,,,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Trocken = unter 4 g/l Restzucker; Alkohol meiden,,,Raus,,überall,,Nein
 M-031,Wodka / Spirituosen,,,Getränke,,,,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Alkohol meiden (schnelle Aufnahme, Suchtrisiko)",,,Raus,,überall,,Nein
-M-032,Broccoli-Rahm-Suppe,Jürgen Langbein,,Suppen & Brühen,1.2,3.4,1.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-033,Cream of Tomato Soup,Heinz,,Suppen & Brühen,5.1,2.3,0.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
-M-034,Geflügel-Fond,Lacroix,,Suppen & Brühen,0,0,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-035,Hühnerbrühe,Larco,,Suppen & Brühen,0.1,2.2,3.4,,,,,,,,,,,,,,,,,,,,,Altbestand,"Zucker <0,1 g; viel Salz (2,8 g); Quelle REWE-Shop","Flüssig, Brei, Alltag",,,,unklar – prüfen,,Nein
-M-036,"Hühnerbrühe Würfel, zubereitet",Alnatura,,Suppen & Brühen,0.5,0.5,0.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit,"Flüssig, Brei, Alltag",,,,"dm, Alnatura, Edeka u. a.",,Nein
-M-037,Spargel-Rahm-Suppe,Jürgen Langbein,,Suppen & Brühen,2.1,4.9,0.7,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-038,Tomaten-Cremesuppe,Erasco,,Suppen & Brühen,3.9,1.3,0.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Dose 390 ml; Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-039,Tomaten-Cremesuppe,ja! (REWE),,Suppen & Brühen,3.5,2.3,1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"REWE, Penny",,Nein
-M-040,Tomaten-Cremesuppe,REWE Beste Wahl,,Suppen & Brühen,3.7,2,1.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,REWE,,Nein
-M-041,Tomaten-Cremesuppe Pomo d'oro,Lacroix,,Suppen & Brühen,3.6,2.8,0.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-042,Tomatencremesuppe,Hofküche,,Suppen & Brühen,1.1,3.2,3.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Kühlregal; Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,unklar – prüfen,,Nein
-M-043,Tomatensuppe,REWE to go,,Suppen & Brühen,4.6,0.6,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-044,Quetschie Apfel & Erdbeere,Freche Freunde,,Gläschen & Quetschies,7,0.4,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm; Quetschies im Schnitt 11 g Zucker (test.de),,,,,"Markenware, div. Supermärkte",,Nein
-M-045,"Quetschie Apfel, Banane, Spinat, Gurke",Freche Freunde,,Gläschen & Quetschies,8,0.2,0.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,,,,,"Markenware, div. Supermärkte",,Nein
-M-046,Bio-Kalbfleischzubereitung mit Gemüse,Hipp,,Gläschen & Quetschies,0.3,2.7,4.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-047,Bunter Kartoffel-Auflauf (vegetarisch),Hipp,,Gläschen & Quetschies,2.7,3.1,2.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-048,Buttergemüse mit Süßkartoffeln (Glas),Hipp,,Gläschen & Quetschies,2.4,2.7,1.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Open Food Facts,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-049,Früh-Karotten mit Kartoffeln (Glas),Hipp,,Gläschen & Quetschies,3.8,1,0.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-050,Kinderteller Gemüse-Fleischpfanne,Hipp,,Gläschen & Quetschies,1.3,2.6,2.5,,,,,,,,,,,,,,,,,,,,,Altbestand,"Stückig (Kartoffelwürfel, Erbsen); Quelle dm",Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-051,Kürbis mit Kartoffeln (Glas),Hipp,,Gläschen & Quetschies,3.7,,1,,,,,,,,,,,,,,,,,,,,,Altbestand,Fettwert nicht gefunden; Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-052,"Menü Buttergemüse, Süßkartoffelpüree & Hühnchen",Hipp,,Gläschen & Quetschies,1.2,2.8,2.5,,,,,,,,,,,,,,,,,,,,,Altbestand,"Ab 12. Monat, feine Stücke; Quelle dm/REWE","Brei, Alltag","1,95 € / 250 g (dm)",,,"Markenware, div. Supermärkte",,Nein
+M-032,Broccoli-Rahm-Suppe,Jürgen Langbein,Suppen,Suppen & Brühen,1.2,3.4,1.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-033,Cream of Tomato Soup,Heinz,Suppen,Suppen & Brühen,5.1,2.3,0.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
+M-034,Geflügel-Fond,Lacroix,Brühen & Fonds,Suppen & Brühen,0,0,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-035,Hühnerbrühe,Larco,Brühen & Fonds,Suppen & Brühen,0.1,2.2,3.4,,,,,,,,,,,,,,,,,,,,,Altbestand,"Zucker <0,1 g; viel Salz (2,8 g); Quelle REWE-Shop","Flüssig, Brei, Alltag",,,,unklar – prüfen,,Nein
+M-036,"Hühnerbrühe Würfel, zubereitet",Alnatura,Brühen & Fonds,Suppen & Brühen,0.5,0.5,0.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit,"Flüssig, Brei, Alltag",,,,"dm, Alnatura, Edeka u. a.",,Nein
+M-037,Spargel-Rahm-Suppe,Jürgen Langbein,Suppen,Suppen & Brühen,2.1,4.9,0.7,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-038,Tomaten-Cremesuppe,Erasco,Suppen,Suppen & Brühen,3.9,1.3,0.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Dose 390 ml; Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-039,Tomaten-Cremesuppe,ja! (REWE),Suppen,Suppen & Brühen,3.5,2.3,1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"REWE, Penny",,Nein
+M-040,Tomaten-Cremesuppe,REWE Beste Wahl,Suppen,Suppen & Brühen,3.7,2,1.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,REWE,,Nein
+M-041,Tomaten-Cremesuppe Pomo d'oro,Lacroix,Suppen,Suppen & Brühen,3.6,2.8,0.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-042,Tomatencremesuppe,Hofküche,Suppen,Suppen & Brühen,1.1,3.2,3.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Kühlregal; Quelle REWE-Shop,"Flüssig, Brei, Alltag",,,,unklar – prüfen,,Nein
+M-043,Tomatensuppe,REWE to go,Suppen,Suppen & Brühen,4.6,0.6,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-044,Quetschie Apfel & Erdbeere,Freche Freunde,Babynahrung,Gläschen & Quetschies,7,0.4,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm; Quetschies im Schnitt 11 g Zucker (test.de),,,,,"Markenware, div. Supermärkte",,Nein
+M-045,"Quetschie Apfel, Banane, Spinat, Gurke",Freche Freunde,Babynahrung,Gläschen & Quetschies,8,0.2,0.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,,,,,"Markenware, div. Supermärkte",,Nein
+M-046,Bio-Kalbfleischzubereitung mit Gemüse,Hipp,Babynahrung,Gläschen & Quetschies,0.3,2.7,4.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-047,Bunter Kartoffel-Auflauf (vegetarisch),Hipp,Babynahrung,Gläschen & Quetschies,2.7,3.1,2.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-048,Buttergemüse mit Süßkartoffeln (Glas),Hipp,Babynahrung,Gläschen & Quetschies,2.4,2.7,1.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Open Food Facts,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-049,Früh-Karotten mit Kartoffeln (Glas),Hipp,Babynahrung,Gläschen & Quetschies,3.8,1,0.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-050,Kinderteller Gemüse-Fleischpfanne,Hipp,Babynahrung,Gläschen & Quetschies,1.3,2.6,2.5,,,,,,,,,,,,,,,,,,,,,Altbestand,"Stückig (Kartoffelwürfel, Erbsen); Quelle dm",Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-051,Kürbis mit Kartoffeln (Glas),Hipp,Babynahrung,Gläschen & Quetschies,3.7,,1,,,,,,,,,,,,,,,,,,,,,Altbestand,Fettwert nicht gefunden; Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-052,"Menü Buttergemüse, Süßkartoffelpüree & Hühnchen",Hipp,Babynahrung,Gläschen & Quetschies,1.2,2.8,2.5,,,,,,,,,,,,,,,,,,,,,Altbestand,"Ab 12. Monat, feine Stücke; Quelle dm/REWE","Brei, Alltag","1,95 € / 250 g (dm)",,,"Markenware, div. Supermärkte",,Nein
 4062300255142,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Fettwert nicht gefunden; Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-053,Pastinaken mit Kartoffeln (Glas),Hipp,,Gläschen & Quetschies,2.1,2.3,1.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-054,"Quetschie Früchtespaß (Mirabelle, Apfel, Pfirsich)",Hipp,,Gläschen & Quetschies,10.6,0.1,0.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,,,,,"Markenware, div. Supermärkte",,Nein
-M-055,Spinat mit Kartoffeln (Glas),Hipp,,Gläschen & Quetschies,2.3,2.1,2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-053,Pastinaken mit Kartoffeln (Glas),Hipp,Babynahrung,Gläschen & Quetschies,2.1,2.3,1.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-054,"Quetschie Früchtespaß (Mirabelle, Apfel, Pfirsich)",Hipp,Babynahrung,Gläschen & Quetschies,10.6,0.1,0.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,,,,,"Markenware, div. Supermärkte",,Nein
+M-055,Spinat mit Kartoffeln (Glas),Hipp,Babynahrung,Gläschen & Quetschies,2.3,2.1,2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
 5411188138099,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Zuckerfreier Ersatz für Joghurt in Shakes, Quarkcremes, gebundener Brühe",Flüssig (verdünnt) / Brei / Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-056,Frischkäse mit Skyr,Arla Buko,,Milchprodukte,3.6,9,10,,,,,,,,,,,,,,,,,,,,,Altbestand,"10 g Eiweiß, 9 g Fett: beste Buko-Wahl","Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-057,Frischkäse Gartenkräuter,Arla Buko,,Milchprodukte,3.3,17,7.3,,,,,,,,,,,,,,,,,,,,,Altbestand,"Der Sahnige: 3 g Zucker, 25 g Fett",,,,,"Markenware, div. Supermärkte",,Nein
-4002002989037,High Protein Mousse Vanille,Ehrmann,,Milchprodukte,4,1.8,10,,,,,,,,Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Prüfen
+M-056,Frischkäse mit Skyr,Arla Buko,Frischkäse,Milchprodukte,3.6,9,10,,,,,,,,,,,,,,,,,,,,,Altbestand,"10 g Eiweiß, 9 g Fett: beste Buko-Wahl","Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-057,Frischkäse Gartenkräuter,Arla Buko,Frischkäse,Milchprodukte,3.3,17,7.3,,,,,,,,,,,,,,,,,,,,,Altbestand,"Der Sahnige: 3 g Zucker, 25 g Fett",,,,,"Markenware, div. Supermärkte",,Nein
+4002002989037,High Protein Mousse Vanille,Ehrmann,Mousse,Milchprodukte,4,1.8,10,,,,,,,,Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Prüfen
 4002971296808,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Prüfen
-M-058,Frischkäse Halbfettstufe (20 % F.i.Tr.),,,Milchprodukte,,7.5,,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,"Zucker Etikett prüfen; Vollfett 13 g, Doppelrahm 21,5 g Fett",Alltag,,,,überall,,Nein
-M-059,Gouda light,Jeden Tag,,Milchprodukte,0.1,16,28,,,,,,,,,,,,,,,,,,,,,Altbestand,Zucker-Wert = KH (Obergrenze); Quelle fatsecret,,,,,unklar – prüfen,,Nein
+M-058,Frischkäse Halbfettstufe (20 % F.i.Tr.),,Frischkäse,Milchprodukte,,7.5,,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,"Zucker Etikett prüfen; Vollfett 13 g, Doppelrahm 21,5 g Fett",Alltag,,,,überall,,Nein
+M-059,Gouda light,Jeden Tag,Schnittkäse,Milchprodukte,0.1,16,28,,,,,,,,,,,,,,,,,,,,,Altbestand,Zucker-Wert = KH (Obergrenze); Quelle fatsecret,,,,,unklar – prüfen,,Nein
 4311501677230,,,,,,,,,,,,,,,,,,,,,,,,,,,,,KH 0 g lt. Quelle; Quelle fatsecret,Alltag,,,,"Edeka, Marktkauf",,Nein
 4061463915030,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Ohne Zuckerzusatz; 20 g Eiweiß je Becher. Knapp unter Grenze; ältere Angabe 4,2 g. Quelle fddb/CodeCheck/Open Food Facts",Brei / Alltag,"1,19 € (Aldi Nord, Aktion 09/2026)",,,Aldi,200.0,Nein
 4061463915016,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Ohne Zuckerzusatz. Aktuelle Angabe 4,7 g (ältere 4,2 g) → Etikett prüfen. Quelle fddb/Open Food Facts",Brei / Alltag,"1,19 € (Aldi Nord, Aktion 09/2026)",,,Aldi,,Nein
-M-060,Hüttenkäse,,,Milchprodukte,2.7,4.3,12.3,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,Zuckerwert = Kohlenhydrate; für Brei pürieren,"Brei, Alltag",,,,überall,,Nein
-M-061,Magerquark,,,Milchprodukte,4,0.3,13.5,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,Zuckerwert = Kohlenhydrate (Laktose),"Brei, Alltag",,,,überall,,Nein
-M-062,Käse-Snack Mini Light,Babybel,,Milchprodukte,0,12,25,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Zucker < 0,01 g; Quelle Aldi Süd/REWE",,"2,89 € / 120 g (Aldi)",,,"Markenware, div. Supermärkte",,Nein
-M-063,Mozzarella light,Aldi,,Milchprodukte,1,8.5,19,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit,"Brei (weich), Alltag",,,,Aldi,,Nein
-M-064,"Naturjoghurt 3,5 %",markenabhängig,,Milchprodukte,4.8,3.5,4.8,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,"Zucker 3,6–4,8 g je Marke",,,Grenzfall,,überall,,Nein
+M-060,Hüttenkäse,,Hüttenkäse,Milchprodukte,2.7,4.3,12.3,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,Zuckerwert = Kohlenhydrate; für Brei pürieren,"Brei, Alltag",,,,überall,,Nein
+M-061,Magerquark,,Quark,Milchprodukte,4,0.3,13.5,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,Zuckerwert = Kohlenhydrate (Laktose),"Brei, Alltag",,,,überall,,Nein
+M-062,Käse-Snack Mini Light,Babybel,Schnittkäse,Milchprodukte,0,12,25,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Zucker < 0,01 g; Quelle Aldi Süd/REWE",,"2,89 € / 120 g (Aldi)",,,"Markenware, div. Supermärkte",,Nein
+M-063,Mozzarella light,Aldi,Mozzarella,Milchprodukte,1,8.5,19,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit,"Brei (weich), Alltag",,,,Aldi,,Nein
+M-064,"Naturjoghurt 3,5 %",markenabhängig,Naturjoghurt,Milchprodukte,4.8,3.5,4.8,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,"Zucker 3,6–4,8 g je Marke",,,Grenzfall,,überall,,Nein
 4337256653725,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Quelle REWE-Shop,"Brei, Alltag",,,,REWE,,Prüfen
-M-065,Skyr natur laktosefrei,MinusL,,Milchprodukte,4,0.2,11,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,11 g Eiweiß,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-5201054016930,"Joghurt griechische Art 0,2 %",Fage,,Milchprodukte,3,0.2,10.3,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,"Nur Magermilch + Kulturen; Quelle REWE-Shop, Open Food Facts (EAN 5201054017517)",prüfen,,,,REWE,150.0,Nein
-M-066,"High Protein Natur Joghurt 0,1 %",Milbona,,Milchprodukte,3.2,0.1,10,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,"Naturjoghurt aus Magermilch; Fett 0,12 g; Quelle Open Food Facts (EAN 4335619039841)",prüfen,,,,Lidl,250.0,Nein
-M-067,High Protein Joghurt Stracciatella,Ehrmann,,Milchprodukte,4,1.5,10,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Knapp unter Grenze; Zucker/Eiweiß REWE-Shop, Fett codecheck",prüfen,,,,REWE,200.0,Prüfen
+M-065,Skyr natur laktosefrei,MinusL,Skyr,Milchprodukte,4,0.2,11,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,11 g Eiweiß,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+5201054016930,"Joghurt griechische Art 0,2 %",Fage,Griechischer Joghurt,Milchprodukte,3,0.2,10.3,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,"Nur Magermilch + Kulturen; Quelle REWE-Shop, Open Food Facts (EAN 5201054017517)",prüfen,,,,REWE,150.0,Nein
+M-066,"High Protein Natur Joghurt 0,1 %",Milbona,Naturjoghurt,Milchprodukte,3.2,0.1,10,,,,,,,,keine,Nein,,,,,,,,,,,,Altbestand,"Naturjoghurt aus Magermilch; Fett 0,12 g; Quelle Open Food Facts (EAN 4335619039841)",prüfen,,,,Lidl,250.0,Nein
+M-067,High Protein Joghurt Stracciatella,Ehrmann,Naturjoghurt,Milchprodukte,4,1.5,10,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Knapp unter Grenze; Zucker/Eiweiß REWE-Shop, Fett codecheck",prüfen,,,,REWE,200.0,Prüfen
 M-068,Eier,,,"Fleisch, Fisch, Ei",0.1,10.5,12.9,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,"Fett 9,3–11,2 g je Quelle; hart gekocht schlecht verträglich","Brei, Alltag",,,,überall,,Nein
-M-069,Hähnchenbrust / Kabeljau,,,"Fleisch, Fisch, Ei",0,2,17.5,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,"Hähnchen 2 g Fett/21 g Eiweiß; Kabeljau 0,6/17,5","Brei, Alltag",,,,überall,,Nein
-M-070,Kochschinken,REWE Bio,,"Fleisch, Fisch, Ei",1,3.5,19,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-071,Leberkäse,REWE Regional,,"Fleisch, Fisch, Ei",0.4,19,12,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-072,Leberwurst fein,Wilhelm Brandenburg,,"Fleisch, Fisch, Ei",1.2,29,13,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-073,Putenbrust Aufschnitt natur,Gutfried,,"Fleisch, Fisch, Ei",0.5,2,19,,,,,,,,,,,,,,,,,,,,,Altbestand,"Viel Salz (2,2 g); Quelle REWE-Shop",Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-074,Putenbrust mit Honig,Herta,,"Fleisch, Fisch, Ei",1.5,1.2,20,,,,,,,,,,,,,,,,,,,,,Altbestand,"Trotz Honig nur 1,5 g Zucker; Quelle REWE-Shop",Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-075,Putenschnitzel frisch,Wilhelm Brandenburg,,"Fleisch, Fisch, Ei",0.1,1.1,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-076,Rinderhackfleisch 5 % Fett,Wilhelm Brandenburg,,"Fleisch, Fisch, Ei",0,5,21,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-077,Rinderhackfleisch normal,ja!,,"Fleisch, Fisch, Ei",0,18,18,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"REWE, Penny",,Nein
-M-078,Roastbeef gebraten (Theke),REWE,,"Fleisch, Fisch, Ei",0.4,9.4,20.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-079,Roastbeef in Scheiben,Metten,,"Fleisch, Fisch, Ei",1,5,24.6,,,,,,,,,,,,,,,,,,,,,Altbestand,"Rotes Fleisch, faserig – spät testen; Quelle REWE-Shop",Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-080,Thunfisch im eigenen Saft,Nixe,,"Fleisch, Fisch, Ei",0,0.5,23.6,,,,,,,,,,,,,,,,,,,,,Altbestand,KH 0 g; Quelle fatsecret,"Brei (zerdrückt), Alltag",,,,Lidl,,Nein
-M-081,Bio Tofu,Aldi,,Protein & Tofu,0.5,11,22,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle wikifit,,,,,Aldi,,Nein
-M-082,Clear Whey Isolat Pulver,Myprotein,,Protein & Tofu,1,0.5,80,,,,,,,,"Sucralose, Acesulfam K",,,,,,,,,,,,,Altbestand,Pulver in Wasser,"Flüssig, Brei, Alltag",,,,Online (Myprotein),25.0,Nein
-M-083,Vegane Bratwurst,Greenforce,,Protein & Tofu,1.2,6,10,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-084,Like Bratwurst vegan,LikeMeat,,Protein & Tofu,0,7.8,13,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-085,Seidentofu,Alnatura,,Protein & Tofu,0.5,1.9,5.1,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Werte Alnatura,"Brei, Alltag",,,,"dm, Alnatura, Edeka u. a.",,Nein
-M-086,Tofu natur,Taifun,,Protein & Tofu,0.5,6.5,14,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Zucker < 0,5 g; Quelle REWE-Shop","Brei (zerdrückt), Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-087,Vegane Abenteuer Mortadella,Rügenwalder Mühle,,Protein & Tofu,0,8.6,2.7,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-088,Vegane Bratwurst,REWE Beste Wahl,,Protein & Tofu,0.5,15,5.5,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-089,Vegane Mühlen Bratwurst,Rügenwalder Mühle,,Protein & Tofu,0.6,12,8.2,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle Open Food Facts,,,,,"Markenware, div. Supermärkte",,Nein
-M-090,Veganer Hauchgenuss Typ Schinken,Rügenwalder Mühle,,Protein & Tofu,0.6,4.6,19,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-091,Veganer Schinken Spicker Mortadella,Rügenwalder Mühle,,Protein & Tofu,1.5,9,2.2,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Wenig Eiweiß; Quelle Aldi Süd,Alltag,"1,59 € / 80 g (Aldi)",,,"Markenware, div. Supermärkte",,Nein
-M-092,Vegetarischer Schinken Spicker Mortadella (Ei-Basis),Rügenwalder Mühle,,Protein & Tofu,1.5,14,8.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
+M-069,Hähnchenbrust / Kabeljau,,Hackfleisch & Fleisch frisch,"Fleisch, Fisch, Ei",0,2,17.5,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,"Hähnchen 2 g Fett/21 g Eiweiß; Kabeljau 0,6/17,5","Brei, Alltag",,,,überall,,Nein
+M-070,Kochschinken,REWE Bio,Kochschinken & Geflügelaufschnitt,"Fleisch, Fisch, Ei",1,3.5,19,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-071,Leberkäse,REWE Regional,Wurstaufschnitt,"Fleisch, Fisch, Ei",0.4,19,12,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-072,Leberwurst fein,Wilhelm Brandenburg,Wurstaufschnitt,"Fleisch, Fisch, Ei",1.2,29,13,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-073,Putenbrust Aufschnitt natur,Gutfried,Kochschinken & Geflügelaufschnitt,"Fleisch, Fisch, Ei",0.5,2,19,,,,,,,,,,,,,,,,,,,,,Altbestand,"Viel Salz (2,2 g); Quelle REWE-Shop",Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-074,Putenbrust mit Honig,Herta,Kochschinken & Geflügelaufschnitt,"Fleisch, Fisch, Ei",1.5,1.2,20,,,,,,,,,,,,,,,,,,,,,Altbestand,"Trotz Honig nur 1,5 g Zucker; Quelle REWE-Shop",Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-075,Putenschnitzel frisch,Wilhelm Brandenburg,Hackfleisch & Fleisch frisch,"Fleisch, Fisch, Ei",0.1,1.1,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-076,Rinderhackfleisch 5 % Fett,Wilhelm Brandenburg,Hackfleisch & Fleisch frisch,"Fleisch, Fisch, Ei",0,5,21,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-077,Rinderhackfleisch normal,ja!,Hackfleisch & Fleisch frisch,"Fleisch, Fisch, Ei",0,18,18,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"REWE, Penny",,Nein
+M-078,Roastbeef gebraten (Theke),REWE,Kochschinken & Geflügelaufschnitt,"Fleisch, Fisch, Ei",0.4,9.4,20.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-079,Roastbeef in Scheiben,Metten,Kochschinken & Geflügelaufschnitt,"Fleisch, Fisch, Ei",1,5,24.6,,,,,,,,,,,,,,,,,,,,,Altbestand,"Rotes Fleisch, faserig – spät testen; Quelle REWE-Shop",Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-080,Thunfisch im eigenen Saft,Nixe,Thunfisch & Fischkonserven,"Fleisch, Fisch, Ei",0,0.5,23.6,,,,,,,,,,,,,,,,,,,,,Altbestand,KH 0 g; Quelle fatsecret,"Brei (zerdrückt), Alltag",,,,Lidl,,Nein
+M-081,Bio Tofu,Aldi,Tofu,Protein & Tofu,0.5,11,22,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle wikifit,,,,,Aldi,,Nein
+M-082,Clear Whey Isolat Pulver,Myprotein,Proteinpulver,Protein & Tofu,1,0.5,80,,,,,,,,"Sucralose, Acesulfam K",,,,,,,,,,,,,Altbestand,Pulver in Wasser,"Flüssig, Brei, Alltag",,,,Online (Myprotein),25.0,Nein
+M-083,Vegane Bratwurst,Greenforce,Fleischersatz,Protein & Tofu,1.2,6,10,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-084,Like Bratwurst vegan,LikeMeat,Fleischersatz,Protein & Tofu,0,7.8,13,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-085,Seidentofu,Alnatura,Tofu,Protein & Tofu,0.5,1.9,5.1,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Werte Alnatura,"Brei, Alltag",,,,"dm, Alnatura, Edeka u. a.",,Nein
+M-086,Tofu natur,Taifun,Tofu,Protein & Tofu,0.5,6.5,14,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,"Zucker < 0,5 g; Quelle REWE-Shop","Brei (zerdrückt), Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-087,Vegane Abenteuer Mortadella,Rügenwalder Mühle,Fleischersatz,Protein & Tofu,0,8.6,2.7,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-088,Vegane Bratwurst,REWE Beste Wahl,Fleischersatz,Protein & Tofu,0.5,15,5.5,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-089,Vegane Mühlen Bratwurst,Rügenwalder Mühle,Fleischersatz,Protein & Tofu,0.6,12,8.2,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle Open Food Facts,,,,,"Markenware, div. Supermärkte",,Nein
+M-090,Veganer Hauchgenuss Typ Schinken,Rügenwalder Mühle,Fleischersatz,Protein & Tofu,0.6,4.6,19,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-091,Veganer Schinken Spicker Mortadella,Rügenwalder Mühle,Fleischersatz,Protein & Tofu,1.5,9,2.2,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Wenig Eiweiß; Quelle Aldi Süd,Alltag,"1,59 € / 80 g (Aldi)",,,"Markenware, div. Supermärkte",,Nein
+M-092,Vegetarischer Schinken Spicker Mortadella (Ei-Basis),Rügenwalder Mühle,Fleischersatz,Protein & Tofu,1.5,14,8.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
 M-093,Endivie,,,Gemüse,4.1,0.1,1.7,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,Zucker-Wert = Kohlenhydrate gesamt (Obergrenze); Quelle wissen.de,Alltag,,,,überall,,Nein
 M-094,"Grüne Bohnen, gekocht",,,Gemüse,4.4,0.3,1.6,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,Zucker-Wert = Kohlenhydrate gesamt (Obergrenze); Quelle Apotheken Umschau,"Brei (püriert), Alltag",,,,überall,,Nein
 M-095,"Karotte, Zwiebel, Paprika rot, Rote Bete",,,Gemüse,6,0.3,1,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,"Werte = Kohlenhydrate 6–7,2 g (diabinfo); junge Karotten bis 6 % Zucker",,,,,überall,,Nein
 M-096,Lauch / Porree,,,Gemüse,3.2,0.3,2.2,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,Zucker-Wert = Kohlenhydrate gesamt (Obergrenze); Quelle Spektrum,Alltag,,,,überall,,Nein
-M-097,Passierte Tomaten,Heinz,,Gemüse,4.7,0.1,1.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Über Grenze,,,,,"Markenware, div. Supermärkte",,Nein
+M-097,Passierte Tomaten,Heinz,Passierte Tomaten,Gemüse,4.7,0.1,1.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Über Grenze,,,,,"Markenware, div. Supermärkte",,Nein
 4063367283918,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Rapunzel 3,8 g Zucker",Alltag,,,,Kaufland,,Nein
 M-098,Rosenkohl,,,Gemüse,2.8,0.3,4.5,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,Frisch; blähend; Quelle Yazio,"Brei (püriert), Alltag",,,,überall,,Nein
 M-099,"Spargel, Tomate, Aubergine, Kohlrabi, Kürbis",,,Gemüse,3.9,0.2,0.8,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,"Zucker 3,2–3,9 g",Alltag,,,,überall,,Nein
@@ -134,108 +134,108 @@ M-122,Weintrauben,,,Obst,15,,,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,Quelle AOK,,
 M-123,Zitrone,,,Obst,3,0.3,1.1,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,"Limette: 1,7 g Zucker, 0,2 g Fett",Alltag,,,,überall,,Nein
 M-124,Rhabarber (gegart),,,Obst,1.1,0.1,0.6,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,"Nicht roh essen (Oxalsäure); sehr sauer → Verträglichkeit testen; Quelle Yazio, gesundheit.gv.at",prüfen,,,,überall,,Nein
 M-125,Cranberries frisch,,,Obst,3.8,0.1,0.4,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,Nur frisch! Getrocknet 59–71 g Zucker; Quelle Yazio,prüfen,,,,überall,,Nein
-M-126,Baguette,REWE Beste Wahl,,Brot & Beilagen,3.4,0.9,8.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-127,Balancebrot,REWE Beste Wahl,,Brot & Beilagen,2.7,8.1,7.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-128,Ciabatta-Brötchen,REWE Beste Wahl,,Brot & Beilagen,2,1.1,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-129,Kartoffeln gekocht,,,Brot & Beilagen,0.9,0.2,2.1,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,Viel Stärke; kleine Mengen,"Brei (Püree), Alltag",,,,überall,,Nein
-M-130,Kartoffelpüree fertig,Dornseifer,,Brot & Beilagen,0.4,7.3,1.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-131,"Kartoffelpüree Komplett, zubereitet",Pfanni,,Brot & Beilagen,0.8,1.1,1.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Mit entrahmter Milch; Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-132,Kroketten,ja!,,Brot & Beilagen,1.1,8,,,,,,,,,,,,,,,,,,,,,,Altbestand,Vorfrittiert; Quelle REWE-Shop,Alltag,,,,"REWE, Penny",,Nein
-M-133,Kroketten,McCain,,Brot & Beilagen,1,7,3,,,,,,,,,,,,,,,,,,,,,Altbestand,Vorfrittiert – Fett nach Zubereitung kann steigen; Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-134,Kroketten,Speisezeit,,Brot & Beilagen,3,9,3,,,,,,,,,,,,,,,,,,,,,Altbestand,Vorfrittiert; Quelle Aldi Süd,Alltag,,,,Aldi,,Nein
-M-135,Laugenbrezel,Entrup,,Brot & Beilagen,3,1.2,7.4,,,,,,,,,,,,,,,,,,,,,Altbestand,"Viel Salz (1,6 g); Quelle REWE-Shop",Alltag,,,,REWE (laut Produktname),,Nein
-M-136,Laugenbrötchen,Coppenrath & Wiese,,Brot & Beilagen,3.2,3.5,9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-137,Laugenstange,La Nouvelle,,Brot & Beilagen,3.4,4.4,8.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE (laut Produktname),,Nein
+M-126,Baguette,REWE Beste Wahl,Brötchen,Brot & Beilagen,3.4,0.9,8.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-127,Balancebrot,REWE Beste Wahl,Brot,Brot & Beilagen,2.7,8.1,7.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-128,Ciabatta-Brötchen,REWE Beste Wahl,Brötchen,Brot & Beilagen,2,1.1,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-129,Kartoffeln gekocht,,Kartoffelprodukte,Brot & Beilagen,0.9,0.2,2.1,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,Viel Stärke; kleine Mengen,"Brei (Püree), Alltag",,,,überall,,Nein
+M-130,Kartoffelpüree fertig,Dornseifer,Kartoffelprodukte,Brot & Beilagen,0.4,7.3,1.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-131,"Kartoffelpüree Komplett, zubereitet",Pfanni,Kartoffelprodukte,Brot & Beilagen,0.8,1.1,1.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Mit entrahmter Milch; Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-132,Kroketten,ja!,Kartoffelprodukte,Brot & Beilagen,1.1,8,,,,,,,,,,,,,,,,,,,,,,Altbestand,Vorfrittiert; Quelle REWE-Shop,Alltag,,,,"REWE, Penny",,Nein
+M-133,Kroketten,McCain,Kartoffelprodukte,Brot & Beilagen,1,7,3,,,,,,,,,,,,,,,,,,,,,Altbestand,Vorfrittiert – Fett nach Zubereitung kann steigen; Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-134,Kroketten,Speisezeit,Kartoffelprodukte,Brot & Beilagen,3,9,3,,,,,,,,,,,,,,,,,,,,,Altbestand,Vorfrittiert; Quelle Aldi Süd,Alltag,,,,Aldi,,Nein
+M-135,Laugenbrezel,Entrup,Brötchen,Brot & Beilagen,3,1.2,7.4,,,,,,,,,,,,,,,,,,,,,Altbestand,"Viel Salz (1,6 g); Quelle REWE-Shop",Alltag,,,,REWE (laut Produktname),,Nein
+M-136,Laugenbrötchen,Coppenrath & Wiese,Brötchen,Brot & Beilagen,3.2,3.5,9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-137,Laugenstange,La Nouvelle,Brötchen,Brot & Beilagen,3.4,4.4,8.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE (laut Produktname),,Nein
 M-138,"Reis, gekocht",,,Brot & Beilagen,0.1,0.3,2.7,,,,,,,,keine,Ja,,,,,,,,,,,,Altbestand,"Viel Stärke; quillt nach, kleine Mengen",Alltag,,,,überall,,Nein
-M-139,"Risoni / Orzo, trocken",Barilla,,Brot & Beilagen,3.5,2,12,,,,,,,,,,,,,,,,,,,,,Altbestand,Werte für Trockenware; Quelle wikifit,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-140,"Risoni aus Hülsenfrüchten, trocken",Barilla,,Brot & Beilagen,1.9,2.3,24.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Viel Eiweiß und Ballaststoffe; Quelle Open Food Facts,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-141,Roggenbrötchen,REWE Beste Wahl,,Brot & Beilagen,2.3,2,8.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-142,Roggenmischbrot,Glockenbrot,,Brot & Beilagen,2.5,1,6.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"REWE, Penny",,Nein
-M-143,Roggenvollkornbrot,REWE Bio,,Brot & Beilagen,3.4,1.2,5.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-144,Steinofenbaguette,REWE Beste Wahl,,Brot & Beilagen,4.7,1,7.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-145,Toast mit Roggen,REWE Beste Wahl,,Brot & Beilagen,4.2,2.4,8.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Knapp unter Grenze; Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-146,Urväter Schnitten,REWE Beste Wahl,,Brot & Beilagen,2,1.3,6.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-147,Vollkornbrot,Harry,,Brot & Beilagen,2.5,1.7,6.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Viel Stärke; kleine Mengen,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-148,Vollkornbrötchen,REWE Bio,,Brot & Beilagen,2,1.6,9.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-149,Vollkornbrötchen mit Saaten,REWE Beste Wahl,,Brot & Beilagen,2.2,5.3,9.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Kerne/Saaten später testen; Quelle REWE-Shop,Alltag,,,,REWE,,Nein
-M-150,Weizenbrötchen,REWE,,Brot & Beilagen,3.6,2.2,9.5,,,,,,,,,,,,,,,,,,,,,Altbestand,"Frisch weich – kann verklumpen, getoastet testen; Quelle REWE-Shop",Alltag,,,,REWE,,Nein
-M-151,Apfel-Streuselkuchen,REWE Beste Wahl,,Gebäck & Kuchen,19,18,3.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-152,Berliner,REWE,,Gebäck & Kuchen,17.9,11.9,6,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert; Quelle REWE-Shop,,,,,REWE,,Nein
-M-153,Bienenstich-Plunder,REWE,,Gebäck & Kuchen,13,17,6.2,,,,,,,,Isomalt,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Ja
-M-154,Butter-Marzipancroissant,Aryzta,,Gebäck & Kuchen,10.4,20.9,9.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE (laut Produktname),,Nein
-M-155,Buttercroissant,REWE,,Gebäck & Kuchen,3.3,25,8.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-156,Buttercroissants,REWE Beste Wahl,,Gebäck & Kuchen,5.1,20.5,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-157,Cinnamon Rolls,ja!,,Gebäck & Kuchen,15,16,,,,,,,,,"Polyole 1,9 g (Art prüfen)",,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"REWE, Penny",,Ja
-M-158,Donut bunt,REWE,,Gebäck & Kuchen,13,32,6.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert; Quelle REWE-Shop,,,,,REWE,,Nein
-M-159,Franzbrötchen,REWE,,Gebäck & Kuchen,15,19,5.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-160,Französische Schokobrötchen,Meine Kuchenwelt,,Gebäck & Kuchen,12.1,21,7.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,"1,99 € / 360 g (Aldi)",,,Aldi,,Nein
-M-161,Käsekuchen,REWE Beste Wahl,,Gebäck & Kuchen,21,18,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-162,Laugen-Buttercroissant,Entrup,,Gebäck & Kuchen,3.8,18.6,7.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE (laut Produktname),,Nein
-M-163,Marmorkuchen Rührkuchen,REWE Beste Wahl,,Gebäck & Kuchen,31,23,5.5,,,,,,,,Polyole 5 g (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Ja
-M-164,Mini Donuts,REWE Beste Wahl,,Gebäck & Kuchen,13.3,23.7,5.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-165,Muffins Schoko-Stracciatella,Meine Kuchenwelt,,Gebäck & Kuchen,26,19,6.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,"1,99 € / 360 g (Aldi)",,,Aldi,,Nein
-M-166,Pudding-Streuselkuchen,REWE Beste Wahl,,Gebäck & Kuchen,22,19,4.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-167,Sahneschnitten Schwarzwälder Kirsch,Meine Kuchenwelt,,Gebäck & Kuchen,22,17,3.8,,,,,,,,,,,,,,,,,,,,,Altbestand,TK-Torte; Quelle Aldi Süd,,"3,49 € / 450 g (Aldi)",,,Aldi,,Nein
-M-168,Schinken-Käse-Croissant,REWE,,Gebäck & Kuchen,4.2,17.7,13.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-169,Schokobrötchen Hefe,Glockenbrot,,Gebäck & Kuchen,18.7,13.6,7.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"REWE, Penny",,Nein
-M-170,Schokobrötchen Plunder,REWE,,Gebäck & Kuchen,11.9,18.8,7.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-171,Schokokrapfen,REWE,,Gebäck & Kuchen,19.7,19.4,6,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert; Quelle REWE-Shop,,,,,REWE,,Nein
-M-172,Schwarzwälder Kirsch Torte (Cafeteria),Coppenrath & Wiese,,Gebäck & Kuchen,22.8,17,3.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-173,Streuseltaler Pflaume,REWE,,Gebäck & Kuchen,10,7.8,4.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-174,Zimtschnecke,Hiestand,,Gebäck & Kuchen,21,17,5.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE (laut Produktname),,Nein
-M-175,Zupfkuchen,REWE Beste Wahl,,Gebäck & Kuchen,19,12.1,5.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-176,10 Mini Frühlingsrollen,REWE Beste Wahl,,Fertiggerichte (TK),8.3,5.9,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-177,Bratkartoffel-Hähnchenpfanne,Frosta,,Fertiggerichte (TK),2.1,3.5,4.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,Alltag,"4,79 € / 500 g (Aldi)",,,"Markenware, div. Supermärkte",,Nein
-M-178,Gemüse Pfanne Style Asia Curry,Frosta,,Fertiggerichte (TK),4.3,2.4,2,,,,,,,,,,,,,,,,,,,,,Altbestand,Knapp unter Grenze; Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-179,High Protein Hähnchen Asia Style,Frosta,,Fertiggerichte (TK),1.7,5.5,12.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-180,Hähnchen mit Reis süß-sauer,Frosta,,Fertiggerichte (TK),4.8,,4.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
+M-139,"Risoni / Orzo, trocken",Barilla,Pasta,Brot & Beilagen,3.5,2,12,,,,,,,,,,,,,,,,,,,,,Altbestand,Werte für Trockenware; Quelle wikifit,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-140,"Risoni aus Hülsenfrüchten, trocken",Barilla,Pasta,Brot & Beilagen,1.9,2.3,24.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Viel Eiweiß und Ballaststoffe; Quelle Open Food Facts,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-141,Roggenbrötchen,REWE Beste Wahl,Brötchen,Brot & Beilagen,2.3,2,8.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-142,Roggenmischbrot,Glockenbrot,Brot,Brot & Beilagen,2.5,1,6.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"REWE, Penny",,Nein
+M-143,Roggenvollkornbrot,REWE Bio,Brot,Brot & Beilagen,3.4,1.2,5.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-144,Steinofenbaguette,REWE Beste Wahl,Brötchen,Brot & Beilagen,4.7,1,7.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-145,Toast mit Roggen,REWE Beste Wahl,Brot,Brot & Beilagen,4.2,2.4,8.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Knapp unter Grenze; Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-146,Urväter Schnitten,REWE Beste Wahl,Brot,Brot & Beilagen,2,1.3,6.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-147,Vollkornbrot,Harry,Brot,Brot & Beilagen,2.5,1.7,6.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Viel Stärke; kleine Mengen,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-148,Vollkornbrötchen,REWE Bio,Brötchen,Brot & Beilagen,2,1.6,9.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-149,Vollkornbrötchen mit Saaten,REWE Beste Wahl,Brötchen,Brot & Beilagen,2.2,5.3,9.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Kerne/Saaten später testen; Quelle REWE-Shop,Alltag,,,,REWE,,Nein
+M-150,Weizenbrötchen,REWE,Brötchen,Brot & Beilagen,3.6,2.2,9.5,,,,,,,,,,,,,,,,,,,,,Altbestand,"Frisch weich – kann verklumpen, getoastet testen; Quelle REWE-Shop",Alltag,,,,REWE,,Nein
+M-151,Apfel-Streuselkuchen,REWE Beste Wahl,Kuchen & Gebäck,Gebäck & Kuchen,19,18,3.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-152,Berliner,REWE,Kuchen & Gebäck,Gebäck & Kuchen,17.9,11.9,6,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert; Quelle REWE-Shop,,,,,REWE,,Nein
+M-153,Bienenstich-Plunder,REWE,Kuchen & Gebäck,Gebäck & Kuchen,13,17,6.2,,,,,,,,Isomalt,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Ja
+M-154,Butter-Marzipancroissant,Aryzta,Kuchen & Gebäck,Gebäck & Kuchen,10.4,20.9,9.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE (laut Produktname),,Nein
+M-155,Buttercroissant,REWE,Kuchen & Gebäck,Gebäck & Kuchen,3.3,25,8.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-156,Buttercroissants,REWE Beste Wahl,Kuchen & Gebäck,Gebäck & Kuchen,5.1,20.5,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-157,Cinnamon Rolls,ja!,Kuchen & Gebäck,Gebäck & Kuchen,15,16,,,,,,,,,"Polyole 1,9 g (Art prüfen)",,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"REWE, Penny",,Ja
+M-158,Donut bunt,REWE,Kuchen & Gebäck,Gebäck & Kuchen,13,32,6.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert; Quelle REWE-Shop,,,,,REWE,,Nein
+M-159,Franzbrötchen,REWE,Kuchen & Gebäck,Gebäck & Kuchen,15,19,5.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-160,Französische Schokobrötchen,Meine Kuchenwelt,Kuchen & Gebäck,Gebäck & Kuchen,12.1,21,7.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,"1,99 € / 360 g (Aldi)",,,Aldi,,Nein
+M-161,Käsekuchen,REWE Beste Wahl,Kuchen & Gebäck,Gebäck & Kuchen,21,18,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-162,Laugen-Buttercroissant,Entrup,Kuchen & Gebäck,Gebäck & Kuchen,3.8,18.6,7.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE (laut Produktname),,Nein
+M-163,Marmorkuchen Rührkuchen,REWE Beste Wahl,Kuchen & Gebäck,Gebäck & Kuchen,31,23,5.5,,,,,,,,Polyole 5 g (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Ja
+M-164,Mini Donuts,REWE Beste Wahl,Kuchen & Gebäck,Gebäck & Kuchen,13.3,23.7,5.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-165,Muffins Schoko-Stracciatella,Meine Kuchenwelt,Kuchen & Gebäck,Gebäck & Kuchen,26,19,6.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,"1,99 € / 360 g (Aldi)",,,Aldi,,Nein
+M-166,Pudding-Streuselkuchen,REWE Beste Wahl,Kuchen & Gebäck,Gebäck & Kuchen,22,19,4.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-167,Sahneschnitten Schwarzwälder Kirsch,Meine Kuchenwelt,Kuchen & Gebäck,Gebäck & Kuchen,22,17,3.8,,,,,,,,,,,,,,,,,,,,,Altbestand,TK-Torte; Quelle Aldi Süd,,"3,49 € / 450 g (Aldi)",,,Aldi,,Nein
+M-168,Schinken-Käse-Croissant,REWE,Kuchen & Gebäck,Gebäck & Kuchen,4.2,17.7,13.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-169,Schokobrötchen Hefe,Glockenbrot,Kuchen & Gebäck,Gebäck & Kuchen,18.7,13.6,7.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"REWE, Penny",,Nein
+M-170,Schokobrötchen Plunder,REWE,Kuchen & Gebäck,Gebäck & Kuchen,11.9,18.8,7.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-171,Schokokrapfen,REWE,Kuchen & Gebäck,Gebäck & Kuchen,19.7,19.4,6,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert; Quelle REWE-Shop,,,,,REWE,,Nein
+M-172,Schwarzwälder Kirsch Torte (Cafeteria),Coppenrath & Wiese,Kuchen & Gebäck,Gebäck & Kuchen,22.8,17,3.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-173,Streuseltaler Pflaume,REWE,Kuchen & Gebäck,Gebäck & Kuchen,10,7.8,4.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-174,Zimtschnecke,Hiestand,Kuchen & Gebäck,Gebäck & Kuchen,21,17,5.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE (laut Produktname),,Nein
+M-175,Zupfkuchen,REWE Beste Wahl,Kuchen & Gebäck,Gebäck & Kuchen,19,12.1,5.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-176,10 Mini Frühlingsrollen,REWE Beste Wahl,TK-Fertiggerichte,Fertiggerichte (TK),8.3,5.9,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-177,Bratkartoffel-Hähnchenpfanne,Frosta,TK-Fertiggerichte,Fertiggerichte (TK),2.1,3.5,4.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,Alltag,"4,79 € / 500 g (Aldi)",,,"Markenware, div. Supermärkte",,Nein
+M-178,Gemüse Pfanne Style Asia Curry,Frosta,TK-Fertiggerichte,Fertiggerichte (TK),4.3,2.4,2,,,,,,,,,,,,,,,,,,,,,Altbestand,Knapp unter Grenze; Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-179,High Protein Hähnchen Asia Style,Frosta,TK-Fertiggerichte,Fertiggerichte (TK),1.7,5.5,12.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-180,Hähnchen mit Reis süß-sauer,Frosta,TK-Fertiggerichte,Fertiggerichte (TK),4.8,,4.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
 4008366001347,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Enthält verarbeitete Ananas (erlaubt); Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
-M-181,Hühnerfrikassee,Frosta,,Fertiggerichte (TK),1.2,7.9,6.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-182,Rotes Curry mit Hähnchen und Reis,Frosta,,Fertiggerichte (TK),2.5,4.1,5.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-183,Spätzle-Pfanne,Frosta,,Fertiggerichte (TK),1.7,3.4,6.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
-M-184,Frühlingsrollen mit Hähnchen,ja!,,Fertiggerichte (TK),2.5,5.8,,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert; Quelle REWE-Shop,,,,,"REWE, Penny",,Nein
-M-185,Frühlingsrollen vegetarisch,Asia Green Garden,,Fertiggerichte (TK),2.5,6.9,4.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert – Verträglichkeit testen; Quelle Aldi Süd,,"2,99 € / 400 g (Aldi)",,,Aldi,,Nein
-M-186,Mini-Frühlingsrollen vegetarisch,Asia Green Garden,,Fertiggerichte (TK),1.7,13,2.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,,,,Aldi,,Nein
-M-187,High Protein Pudding Haselnuss,Ehrmann,,Süßes & Aufstriche,4.5,1.8,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Prüfen
-M-188,High Protein Pudding Schoko,Ehrmann,,Süßes & Aufstriche,4,1.5,10,,,,,,,,"Acesulfam K (E 950), Sucralose",,,,,,,,,,,,,Altbestand,,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
-M-189,High Protein Pudding Vanille,Ehrmann,,Süßes & Aufstriche,4,1.5,10,,,,,,,,Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Prüfen
-M-190,Erdnussbutter Creamy,REWE Bio,,Süßes & Aufstriche,4.5,51.1,24.7,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-191,Götterspeise mit Süßstoff,,,Süßes & Aufstriche,,0,1.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Zucker Etikett prüfen,"Brei, Alltag",,,,selbst gemacht / Supermarkt,,Prüfen
+M-181,Hühnerfrikassee,Frosta,TK-Fertiggerichte,Fertiggerichte (TK),1.2,7.9,6.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-182,Rotes Curry mit Hähnchen und Reis,Frosta,TK-Fertiggerichte,Fertiggerichte (TK),2.5,4.1,5.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-183,Spätzle-Pfanne,Frosta,TK-Fertiggerichte,Fertiggerichte (TK),1.7,3.4,6.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,Alltag,,,,"Markenware, div. Supermärkte",,Nein
+M-184,Frühlingsrollen mit Hähnchen,ja!,TK-Fertiggerichte,Fertiggerichte (TK),2.5,5.8,,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert; Quelle REWE-Shop,,,,,"REWE, Penny",,Nein
+M-185,Frühlingsrollen vegetarisch,Asia Green Garden,TK-Fertiggerichte,Fertiggerichte (TK),2.5,6.9,4.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Frittiert – Verträglichkeit testen; Quelle Aldi Süd,,"2,99 € / 400 g (Aldi)",,,Aldi,,Nein
+M-186,Mini-Frühlingsrollen vegetarisch,Asia Green Garden,TK-Fertiggerichte,Fertiggerichte (TK),1.7,13,2.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,,,,Aldi,,Nein
+M-187,High Protein Pudding Haselnuss,Ehrmann,Pudding & Milchdesserts,Süßes & Aufstriche,4.5,1.8,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Prüfen
+M-188,High Protein Pudding Schoko,Ehrmann,Pudding & Milchdesserts,Süßes & Aufstriche,4,1.5,10,,,,,,,,"Acesulfam K (E 950), Sucralose",,,,,,,,,,,,,Altbestand,,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Nein
+M-189,High Protein Pudding Vanille,Ehrmann,Pudding & Milchdesserts,Süßes & Aufstriche,4,1.5,10,,,,,,,,Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Brei, Alltag",,,,"Markenware, div. Supermärkte",,Prüfen
+M-190,Erdnussbutter Creamy,REWE Bio,Nussmus & Aufstriche,Süßes & Aufstriche,4.5,51.1,24.7,,,,,,,,,Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-191,Götterspeise mit Süßstoff,,Pudding & Milchdesserts,Süßes & Aufstriche,,0,1.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Zucker Etikett prüfen,"Brei, Alltag",,,,selbst gemacht / Supermarkt,,Prüfen
 M-192,Honig,,,Süßes & Aufstriche,72.7,0,0.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Fast reiner Zucker,,,,,überall,,Nein
-M-193,Excellence 85 % Edelbitter mild,Lindt,,Süßes & Aufstriche,14,55,8.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
-M-194,Excellence 90 % Edelbitter mild,Lindt,,Süßes & Aufstriche,7,55,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
-M-195,Excellence Vollmilch,Lindt,,Süßes & Aufstriche,50,37,6.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
-M-196,High Protein Grießpudding Zimt,Milsani,,Süßes & Aufstriche,4.7,1.5,7.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,,,,Aldi,,Prüfen
-M-197,High Protein Pudding Schoko,Milsani,,Süßes & Aufstriche,4.8,1.6,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,"0,89 € / 200 g",,,Aldi,,Prüfen
-M-198,High Protein Pudding Vanille,Milsani,,Süßes & Aufstriche,4.9,1.5,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit,,,,,Aldi,,Prüfen
-M-199,Nutella,Ferrero,,Süßes & Aufstriche,56.3,30.9,6.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
-M-200,Proteineis: 400 g Skyr + 30 g Clear Whey,Ninja Creami,,Süßes & Aufstriche,3.8,0.2,15.8,,,,,,,,"Sucralose, Acesulfam K (aus Clear Whey)",,,,,,,,,,,,,Altbestand,Berechnet aus Skyr MinusL + Myprotein Clear Whey; langsam essen,Alltag,,,,selbst gemacht,,Nein
-M-201,High Protein Pudding Haselnuss,REWE Beste Wahl,,Süßes & Aufstriche,4.5,1.5,,,,,,,,,Zucker + Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Prüfen
-M-202,High Protein Pudding Schoko,REWE Beste Wahl,,Süßes & Aufstriche,4.2,1.5,,,,,,,,,Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Brei, Alltag",,,,REWE,,Prüfen
-M-203,Schokolade Erdbeer-Joghurt,Ritter Sport,,Süßes & Aufstriche,49,37,7.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
-M-204,Schokolade Joghurt,Ritter Sport,,Süßes & Aufstriche,48,40,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Rossmann,,,,,"Markenware, div. Supermärkte",,Nein
-M-205,Extra Erdbeere Zero,Schwartau,,Süßes & Aufstriche,3.2,0.2,,,,,,,,,Polyole (Art prüfen),,,,,,,,,,,,,Altbestand,Hinweis „kann abführend wirken“,,,,,"Markenware, div. Supermärkte",,Ja
+M-193,Excellence 85 % Edelbitter mild,Lindt,Schokolade,Süßes & Aufstriche,14,55,8.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
+M-194,Excellence 90 % Edelbitter mild,Lindt,Schokolade,Süßes & Aufstriche,7,55,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
+M-195,Excellence Vollmilch,Lindt,Schokolade,Süßes & Aufstriche,50,37,6.4,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
+M-196,High Protein Grießpudding Zimt,Milsani,Pudding & Milchdesserts,Süßes & Aufstriche,4.7,1.5,7.6,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,,,,Aldi,,Prüfen
+M-197,High Protein Pudding Schoko,Milsani,Pudding & Milchdesserts,Süßes & Aufstriche,4.8,1.6,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Aldi Süd,,"0,89 € / 200 g",,,Aldi,,Prüfen
+M-198,High Protein Pudding Vanille,Milsani,Pudding & Milchdesserts,Süßes & Aufstriche,4.9,1.5,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit,,,,,Aldi,,Prüfen
+M-199,Nutella,Ferrero,Nussmus & Aufstriche,Süßes & Aufstriche,56.3,30.9,6.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
+M-200,Proteineis: 400 g Skyr + 30 g Clear Whey,Ninja Creami,Speiseeis,Süßes & Aufstriche,3.8,0.2,15.8,,,,,,,,"Sucralose, Acesulfam K (aus Clear Whey)",,,,,,,,,,,,,Altbestand,Berechnet aus Skyr MinusL + Myprotein Clear Whey; langsam essen,Alltag,,,,selbst gemacht,,Nein
+M-201,High Protein Pudding Haselnuss,REWE Beste Wahl,Pudding & Milchdesserts,Süßes & Aufstriche,4.5,1.5,,,,,,,,,Zucker + Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Prüfen
+M-202,High Protein Pudding Schoko,REWE Beste Wahl,Pudding & Milchdesserts,Süßes & Aufstriche,4.2,1.5,,,,,,,,,Süßungsmittel (Art prüfen),,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,"Brei, Alltag",,,,REWE,,Prüfen
+M-203,Schokolade Erdbeer-Joghurt,Ritter Sport,Schokolade,Süßes & Aufstriche,49,37,7.2,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
+M-204,Schokolade Joghurt,Ritter Sport,Schokolade,Süßes & Aufstriche,48,40,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Rossmann,,,,,"Markenware, div. Supermärkte",,Nein
+M-205,Extra Erdbeere Zero,Schwartau,Fruchtaufstriche,Süßes & Aufstriche,3.2,0.2,,,,,,,,,Polyole (Art prüfen),,,,,,,,,,,,,Altbestand,Hinweis „kann abführend wirken“,,,,,"Markenware, div. Supermärkte",,Ja
 M-206,Sirup Gold (Honig-Alternative),Sukrin,,Süßes & Aufstriche,2,,,,,,,,,,Ballaststoffsirup,,,,,,,,,,,,,Altbestand,Lt. Händler < 2 % Zucker; Fett nicht angegeben,,"10,19 € / 450 g (Shop Apotheke)",,,"Markenware, div. Supermärkte",,Prüfen
-M-207,Veganer Aufstrich Typ Leberwurst,REWE Beste Wahl,,Süßes & Aufstriche,1.3,20.9,7.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
-M-208,Vollmilchschokolade Knusper,Choceur,,Süßes & Aufstriche,48,33,7.5,,,,,,,,,,,,,,,,,,,,,Altbestand,"Chips: 0,6 g Zucker, 34 g Fett",,,,,Aldi,,Nein
+M-207,Veganer Aufstrich Typ Leberwurst,REWE Beste Wahl,Nussmus & Aufstriche,Süßes & Aufstriche,1.3,20.9,7.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,REWE,,Nein
+M-208,Vollmilchschokolade Knusper,Choceur,Schokolade,Süßes & Aufstriche,48,33,7.5,,,,,,,,,,,,,,,,,,,,,Altbestand,"Chips: 0,6 g Zucker, 34 g Fett",,,,,Aldi,,Nein
 4260248063908,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Markenware, div. Supermärkte",,Ja
-M-209,Zero-Schokolade bitter,No Sugarsugar,,Süßes & Aufstriche,0.5,47,6.2,,,,,,,,Erythrit 29 g,,,,,,,,,,,,,Altbestand,,,,,,"Markenware, div. Supermärkte",,Ja
-M-210,Fruchtaufstrich Himbeere,ahead,,Süßes & Aufstriche,3.5,0,1.3,,,,,,,,"Erythrit, Xylit, Steviolglykoside",Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,prüfen,,,,REWE,,Ja
-M-211,Fruchtaufstrich Erdbeere,Xucker,,Süßes & Aufstriche,3.7,0.5,0.6,,,,,,,,Xylit 25 g,Ja,,,,,,,,,,,,Altbestand,"Fett < 0,5 g; Quelle dm",prüfen,,,,dm,,Ja
+M-209,Zero-Schokolade bitter,No Sugarsugar,Schokolade,Süßes & Aufstriche,0.5,47,6.2,,,,,,,,Erythrit 29 g,,,,,,,,,,,,,Altbestand,,,,,,"Markenware, div. Supermärkte",,Ja
+M-210,Fruchtaufstrich Himbeere,ahead,Fruchtaufstriche,Süßes & Aufstriche,3.5,0,1.3,,,,,,,,"Erythrit, Xylit, Steviolglykoside",Ja,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,prüfen,,,,REWE,,Ja
+M-211,Fruchtaufstrich Erdbeere,Xucker,Fruchtaufstriche,Süßes & Aufstriche,3.7,0.5,0.6,,,,,,,,Xylit 25 g,Ja,,,,,,,,,,,,Altbestand,"Fett < 0,5 g; Quelle dm",prüfen,,,,dm,,Ja
 4011800843014,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Zutaten nicht geprüft; Schwartau Zero Himbeere/Schwarzkirsche enthalten Maltitsirup → bis Klärung Grenzfall; Quelle REWE-Shop,prüfen,,Grenzfall,,REWE,,Prüfen
-M-212,Proteinriegel Coco Choco,Barebells,,Snacks,3.5,20,29,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Prüfen
-M-213,Riegel free Weiße Schokolade,Corny,,Snacks,2.3,9.5,5.8,,,,,,,,"Maltit 33,5 g",,,,,,,,,,,,,Altbestand,Quelle codecheck,,,,,"Markenware, div. Supermärkte",,Ja
-M-214,Riegel Haferkraft Zero Apfel,Corny,,Snacks,,9.8,6.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Zuckerwert nicht gefunden; Quelle fatsecret,,,,,"Markenware, div. Supermärkte",,Prüfen
-M-215,Erdnuss Protein Riegel,Aldi Sports,,Snacks,3.3,34.1,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Open Food Facts,,,,,Aldi,,Prüfen
-M-216,Designer Bar Dark Cookie White Chocolate,ESN,,Snacks,4,19,30,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,,,,,"Online, dm u. a.",,Prüfen
-M-217,Proteinriegel Dark Chocolate Salted Almond,ESN,,Snacks,0.6,20.5,31.1,,,,,,,,Sucralose,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Online, dm u. a.",,Prüfen
+M-212,Proteinriegel Coco Choco,Barebells,Proteinriegel,Snacks,3.5,20,29,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Prüfen
+M-213,Riegel free Weiße Schokolade,Corny,Proteinriegel,Snacks,2.3,9.5,5.8,,,,,,,,"Maltit 33,5 g",,,,,,,,,,,,,Altbestand,Quelle codecheck,,,,,"Markenware, div. Supermärkte",,Ja
+M-214,Riegel Haferkraft Zero Apfel,Corny,Proteinriegel,Snacks,,9.8,6.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Zuckerwert nicht gefunden; Quelle fatsecret,,,,,"Markenware, div. Supermärkte",,Prüfen
+M-215,Erdnuss Protein Riegel,Aldi Sports,Proteinriegel,Snacks,3.3,34.1,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle Open Food Facts,,,,,Aldi,,Prüfen
+M-216,Designer Bar Dark Cookie White Chocolate,ESN,Proteinriegel,Snacks,4,19,30,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,,,,,"Online, dm u. a.",,Prüfen
+M-217,Proteinriegel Dark Chocolate Salted Almond,ESN,Proteinriegel,Snacks,0.6,20.5,31.1,,,,,,,,Sucralose,,,,,,,,,,,,,Altbestand,Quelle REWE-Shop,,,,,"Online, dm u. a.",,Prüfen
 M-218,Gebrannte Mandeln,Niederegger,,Snacks,58,23,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Andere Marken 43–66 g Zucker; Quelle REWE-Shop,,,,,"Markenware, div. Supermärkte",,Nein
 M-219,Guacamole,,,Snacks,3,12.7,1.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Sorten 11–18 g Fett,,,,,überall,,Nein
-M-220,Hummus Natur,dmBio,,Snacks,0.6,22,3.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,,,,,dm,,Nein
-M-221,Hummus Natur,Wonnemeyer,,Snacks,2.2,22,7.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit; Preis test.de,,"0,99 € / 200 g",,,Aldi,,Nein
-M-222,Reiswaffeln Honig,REWE Bio,,Snacks,19,2.2,6.9,,,,,,,,,,,,,,,,,,,,,Altbestand,16–19 g Zucker,,,,,REWE,,Nein
-M-223,Reiswaffeln natur,Alnatura,,Snacks,0.8,2.7,7,,,,,,,,,,,,,,,,,,,,,Altbestand,"Viel Stärke, trocken; kleine Mengen",Alltag,,,,"dm, Alnatura, Edeka u. a.",,Nein
-M-224,Salzstangen,ja!,,Snacks,2.4,3.5,13,,,,,,,,,,,,,,,,,,,,,Altbestand,"Trocken, viel Salz und Stärke",Alltag,,,,"REWE, Penny",,Nein
+M-220,Hummus Natur,dmBio,Hummus,Snacks,0.6,22,3.8,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle dm,,,,,dm,,Nein
+M-221,Hummus Natur,Wonnemeyer,Hummus,Snacks,2.2,22,7.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle wikifit; Preis test.de,,"0,99 € / 200 g",,,Aldi,,Nein
+M-222,Reiswaffeln Honig,REWE Bio,Reiswaffeln & Salzgebäck,Snacks,19,2.2,6.9,,,,,,,,,,,,,,,,,,,,,Altbestand,16–19 g Zucker,,,,,REWE,,Nein
+M-223,Reiswaffeln natur,Alnatura,Reiswaffeln & Salzgebäck,Snacks,0.8,2.7,7,,,,,,,,,,,,,,,,,,,,,Altbestand,"Viel Stärke, trocken; kleine Mengen",Alltag,,,,"dm, Alnatura, Edeka u. a.",,Nein
+M-224,Salzstangen,ja!,Reiswaffeln & Salzgebäck,Snacks,2.4,3.5,13,,,,,,,,,,,,,,,,,,,,,Altbestand,"Trocken, viel Salz und Stärke",Alltag,,,,"REWE, Penny",,Nein
 M-225,Big Burrito Chicken BBQ,Wonnemeyer,,Restaurant & Fast Food,6.4,4.6,8.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Bowl ohne Käse/Sauerrahm: keine Zuckerangabe gefunden,,,,,Aldi,,Nein
 M-226,California Roll (Durchschnitt),,,Restaurant & Fast Food,5,,,,,,,,,,,,,,,,,,,,,,,Altbestand,Quelle fatsecret,,,,,Restaurant/Lieferdienst,,Nein
 M-227,"Curry Takeaway (Korma, Tikka Masala u. a.)",Restaurant,,Restaurant & Fast Food,,13,19,,,,,,,,,,,,,,,,,,,,,Altbestand,Schnitt aus 50 Proben; Zucker nicht angegeben,,,Grenzfall,,Restaurant/Lieferdienst,,Nein
@@ -246,17 +246,17 @@ M-231,Sashimi Thunfisch,Restaurant,,Restaurant & Fast Food,0,0.8,23,,,,,,,,,,,,,
 M-232,Sushi Maki/Nigiri Mix,Hieber,,Restaurant & Fast Food,3.9,5,7.6,,,,,,,,,,,,,,,,,,,,,Altbestand,"Sushireis mit Zucker, klebt; Gemüse-Sushi 7 g Zucker",,,Grenzfall,,"Hieber (Edeka, Baden)",,Nein
 M-233,Sushi Mix (Durchschnitt),,,Restaurant & Fast Food,6.3,,,,,,,,,,,,,,,,,,,,,,,Altbestand,Sushireis mit Zucker gewürzt; Quelle fatsecret,,,,,Restaurant/Lieferdienst,,Nein
 M-234,Tandoori Chicken,Restaurant,,Restaurant & Fast Food,2.1,4.8,29.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Ohne Sahnesoße,Alltag,,,,Restaurant/Lieferdienst,,Nein
-M-235,Pizza Big City Salami & Ham,Wagner,,Pizza,3.1,8.3,9.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-236,Pizza Funghi Pizzeria,Pizz'ah,,Pizza,3.7,8,8.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,Aldi,,Nein
-M-237,Pizza Funghi Ristorante,Dr. Oetker,,Pizza,2.3,11,7.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-238,Pizza Margherita,Alfredo,,Pizza,4.8,4.8,9.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,Lidl,,Nein
-M-239,Pizza Margherita Die Backfrische,Wagner,,Pizza,1.2,6.4,10.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; kleine Portion,,,,,"Markenware, div. Supermärkte",,Nein
-M-240,Pizza Margherita Al Forno,dennree,,Pizza,2.7,6.9,9.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,Bio-Fachhandel (denns),,Nein
-M-241,Pizza Prosciutto e Funghi,Gustavo Gusto,,Pizza,4.7,7,10.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-242,Pizza Prosciutto Pizzeria,Pizz'ah,,Pizza,4.1,7.2,10.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,Aldi,,Nein
-M-243,Pizza Prosciutto Ristorante,Dr. Oetker,,Pizza,2.7,10,9.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-244,Pizza Salame Ristorante,Dr. Oetker,,Pizza,3,13,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-245,Pizza Salami Premium,Ditsch,,Pizza,3.2,10.8,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-246,Pizza Tonno Ristorante,Dr. Oetker,,Pizza,3.1,10,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-247,Pizza Tonno Suprema,Dr. Oetker,,Pizza,3.7,6.7,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
-M-248,Pizza Tonno To go,REWE,,Pizza,4,8.9,8.7,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,REWE,,Nein
+M-235,Pizza Big City Salami & Ham,Wagner,Pizza,Pizza,3.1,8.3,9.1,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-236,Pizza Funghi Pizzeria,Pizz'ah,Pizza,Pizza,3.7,8,8.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,Aldi,,Nein
+M-237,Pizza Funghi Ristorante,Dr. Oetker,Pizza,Pizza,2.3,11,7.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-238,Pizza Margherita,Alfredo,Pizza,Pizza,4.8,4.8,9.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,Lidl,,Nein
+M-239,Pizza Margherita Die Backfrische,Wagner,Pizza,Pizza,1.2,6.4,10.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; kleine Portion,,,,,"Markenware, div. Supermärkte",,Nein
+M-240,Pizza Margherita Al Forno,dennree,Pizza,Pizza,2.7,6.9,9.3,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,Bio-Fachhandel (denns),,Nein
+M-241,Pizza Prosciutto e Funghi,Gustavo Gusto,Pizza,Pizza,4.7,7,10.5,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-242,Pizza Prosciutto Pizzeria,Pizz'ah,Pizza,Pizza,4.1,7.2,10.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,Aldi,,Nein
+M-243,Pizza Prosciutto Ristorante,Dr. Oetker,Pizza,Pizza,2.7,10,9.9,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-244,Pizza Salame Ristorante,Dr. Oetker,Pizza,Pizza,3,13,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-245,Pizza Salami Premium,Ditsch,Pizza,Pizza,3.2,10.8,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-246,Pizza Tonno Ristorante,Dr. Oetker,Pizza,Pizza,3.1,10,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-247,Pizza Tonno Suprema,Dr. Oetker,Pizza,Pizza,3.7,6.7,10,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,"Markenware, div. Supermärkte",,Nein
+M-248,Pizza Tonno To go,REWE,Pizza,Pizza,4,8.9,8.7,,,,,,,,,,,,,,,,,,,,,Altbestand,Teig quillt; Werte laut REWE/Aldi/wikifit,,,,,REWE,,Nein

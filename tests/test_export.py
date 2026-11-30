@@ -76,6 +76,19 @@ def test_included_product_only_in_its_type(repo):
     assert codes(repo, "Skyr") == [] and codes(repo, "Quark") == ["100"]
 
 
+def test_missing_sugar_dropped_missing_fat_kept(repo):
+    rows = [off_row("100", "Skyr a", "en:skyrs", sugar=None),
+            off_row("101", "Skyr b", "en:skyrs", fat=None)]
+    assert export(repo, rows, "102,Skyr,x\n").returncode == 0
+    assert codes(repo, "Skyr") == ["101"]
+
+
+def test_include_without_sugar_kept(repo):
+    rows = [off_row("100", "Skyr a", "en:skyrs", sugar=None)]
+    assert export(repo, rows, "100,Skyr,x\n").returncode == 0
+    assert codes(repo, "Skyr") == ["100"]
+
+
 @pytest.mark.parametrize("line,msg", [("abc,Quark,x", "barcode"), ("123,Nope,x", "unknown type")])
 def test_invalid_includes_fail(repo, line, msg):
     p = export(repo, [off_row("100", "Skyr", "en:skyrs")], line + "\n")

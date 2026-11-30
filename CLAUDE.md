@@ -9,7 +9,8 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
 - Source of truth = this repo. Google Sheet = view + manual notes. Old Claude Sheet artifact
   "Zuckerarme Produktliste" (claude.ai/artifact/KAtHSwNCpV6jRnE8ckzujG) is legacy, migrated.
 - `data/openfoodfacts.csv`: extract from the OFF CSV export (DuckDB), DE + NL, per type max 100,
-  sugar ≤ 10 g, OK products ranked first. Built by `scripts/off_export.py` in the GitHub Action
+  sugar ≤ 10 g (products without sugar value dropped, missing fat kept: criteria.json
+  keep_missing_*), OK products ranked first. Built by `scripts/off_export.py` in the GitHub Action
   (monthly, manual dispatch, on `config/` change). ~4.5k products, ~2 min run.
 - `data/sheet/openfoodfacts_1..6.csv`: same data split for Google IMPORTDATA (size limit ~2 MB fails),
   without columns marked `"sheet": false` in schema.json (`off_categories`, ~1/3 of bytes). Same
@@ -22,6 +23,8 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   Run locally: `pip install duckdb pytest && python -m pytest -q tests`.
 - `data/ownproducts.csv`: own products (`M-xxx` ids or barcodes) + annotation rows for OFF barcodes
   (only own fields filled). 261 rows migrated from the old sheet: 11 annotations, 250 own products.
+  `type` filled 2026-11-30 by name rules for 200 own products (Claude's proposal, user reviews);
+  50 stay empty (fresh fruit/veg, eggs, alcohol, restaurant, honey, rice: no matching type).
 - `data/recipes.csv`: empty so far.
 - `scripts/dedupe.py` (used by off_export, per type, before the max-100 limit): near-duplicates =
   same brand+type, nutrients ±0.5 g/±5 kcal, name ratio ≥ 0.75, same variant words (synonyms,
@@ -68,9 +71,10 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   Test rows M-T1..M-T3 + 4056489108351 still in its tab Eigene.
 - Phase defaults per type in config/types.json: proposed by Claude, user to correct (unclear:
   carbonated drinks, tofu).
-- 2026-11-30: dead OFF tags replaced by canonical taxonomy ids (OFF categories.txt on GitHub,
-  reachable from workspace; CSV tags are canonical, synonyms like `en:cooked-hams` never match).
-  Verify hits in data/type_report.csv after the next Action run.
+- OFF tags must be canonical taxonomy ids (OFF categories.txt on GitHub, reachable from workspace;
+  synonyms like `en:cooked-hams` never match). Verified 2026-11-30 via type_report.
+- Own products also in OFF (12 candidates found 2026-11-30, brand + name ≥ 0.75 + same variants):
+  user to confirm; confirmed → barcode into include_codes.csv, own row becomes annotation row.
 - Rejected 2026-11-30: merge own products in Python (sheet must stay editable), status in Python
   (sheet flexibility), limit only on OK products.
 - 2026-11-30: per-type `max` in types.json (200 for Skyr, Griech. Joghurt, Quark, Hüttenkäse,

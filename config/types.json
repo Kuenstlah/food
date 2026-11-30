@@ -195,8 +195,7 @@
   "kat": "Fleisch, Fisch, Ei",
   "off": [
    "en:sausages",
-   "en:liver-sausages",
-   "en:liverwurst"
+   "en:liver-sausages"
   ],
   "phase": "Alltag",
   "max": 200
