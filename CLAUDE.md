@@ -50,7 +50,11 @@ Commit messages: no Claude attribution lines (no `Co-Authored-By: Claude`, no `C
   tabs); marker "Ende Importbereich" below forces grid size.
 - HYPERLINK inside LET/MAP lost its link after import → Übersicht!A2 = own top-level
   ARRAYFORMULA(HYPERLINK) over hidden raw "Code" column; main LET result starts in B2.
-- Claude cannot test Google formulas here; LibreOffice lacks IMPORTDATA/MAKEARRAY/MAP.
+- Testing via Google Sheets connector (test account, sheet "Food" 1oc_-Ydq-RKvk78FEs4jq3Udzb4K5EyEBoSGeHE0ze4c,
+  no create/Drive tool): API formulas need locale syntax (de_DE: `;`), English function names.
+  Tested 2026-11-30 OK with Eigene test rows: status, country filter, phase fallback, notes, hyperlink.
+  IMPORTDATA needs a one-time "Zugriff erlauben" per spreadsheet in a desktop browser (else #REF!).
+- LibreOffice lacks IMPORTDATA/MAKEARRAY/MAP.
 
 ## Open (as of 2026-11-29)
 
