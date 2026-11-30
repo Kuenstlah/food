@@ -24,6 +24,22 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history (small repo) to diff all commits of a push
+
+      - name: Detect config changes
+        id: changes
+        # all commits of the push, added/modified/removed files; unknown base (new branch) = changed
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" != "push" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "config=true" >> "$GITHUB_OUTPUT"
+          elif git diff --name-only "$BEFORE" "$GITHUB_SHA" | grep -q '^config/'; then
+            echo "config=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "config=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
         with:
@@ -33,7 +49,7 @@ jobs:
 
       - name: Extract from OFF export
         # only on schedule / manual run / config change; own CSV edits just validate
-        if: github.event_name != 'push' || contains(join(github.event.head_commit.modified, ','), 'config/')
+        if: steps.changes.outputs.config == 'true'
         run: python scripts/off_export.py
 
       - name: Split for Google Sheets

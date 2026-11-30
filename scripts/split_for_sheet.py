@@ -16,6 +16,7 @@ SRC = ROOT / "data" / "openfoodfacts.csv"
 OUT = ROOT / "data" / "sheet"
 PARTS = 6
 MAX_BYTES = 700_000
+BLANK = ["off_categories"]
 MAX_ROWS = 999          # sheet places part i at row 2 + (i-1)*1000 (build_sheet_template BLOCK)
 
 
@@ -32,6 +33,12 @@ def main():
         r = csv.reader(f)
         header = next(r)
         rows = list(r)
+    # raw OFF category tags: only needed for typing in off_export, hidden in the sheet,
+    # ~1/3 of the bytes -> blank them (column stays, so sheet columns don't shift)
+    for col in BLANK:
+        i = header.index(col)
+        for row in rows:
+            row[i] = ""
     sizes = [len(encode([], [row])) for row in rows]
     target = max(sum(sizes) // PARTS + 1, 1)
     parts, cur, cur_size = [], [], 0
