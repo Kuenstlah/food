@@ -51,9 +51,9 @@ Naturjoghurt,en:plain-yogurts,168
 Naturjoghurt,*included*,0
 Naturjoghurt,*selected*,100
 Naturjoghurt,*duplicates*,6
-Griechischer Joghurt,en:greek-style-yogurts,317
+Griechischer Joghurt,en:greek-style-yogurts,318
 Griechischer Joghurt,*included*,0
-Griechischer Joghurt,*selected*,182
+Griechischer Joghurt,*selected*,183
 Griechischer Joghurt,*duplicates*,20
 Joghurtalternativen,en:non-dairy-yogurts,432
 Joghurtalternativen,*included*,0
@@ -67,7 +67,7 @@ Hüttenkäse,en:cottage-cheeses,158
 Hüttenkäse,*included*,0
 Hüttenkäse,*selected*,140
 Hüttenkäse,*duplicates*,7
-Frischkäse,en:cream-cheeses,1317
+Frischkäse,en:cream-cheeses,1318
 Frischkäse,*included*,0
 Frischkäse,*selected*,200
 Frischkäse,*duplicates*,32
@@ -85,7 +85,7 @@ Mousse,*included*,0
 Mousse,*selected*,29
 Mousse,*duplicates*,1
 Pudding & Milchdesserts,en:puddings,852
-Pudding & Milchdesserts,en:dairy-desserts,5994
+Pudding & Milchdesserts,en:dairy-desserts,5997
 Pudding & Milchdesserts,*included*,0
 Pudding & Milchdesserts,*selected*,100
 Pudding & Milchdesserts,*duplicates*,104
@@ -95,7 +95,7 @@ Kochschinken & Geflügelaufschnitt,en:turkey-breasts,14
 Kochschinken & Geflügelaufschnitt,*included*,0
 Kochschinken & Geflügelaufschnitt,*selected*,200
 Kochschinken & Geflügelaufschnitt,*duplicates*,63
-Wurstaufschnitt,en:sausages,3311
+Wurstaufschnitt,en:sausages,3312
 Wurstaufschnitt,en:liver-sausages,8
 Wurstaufschnitt,*included*,0
 Wurstaufschnitt,*selected*,200
@@ -106,7 +106,7 @@ Thunfisch & Fischkonserven,*included*,0
 Thunfisch & Fischkonserven,*selected*,100
 Thunfisch & Fischkonserven,*duplicates*,70
 Hackfleisch & Fleisch frisch,en:ground-meats,61
-Hackfleisch & Fleisch frisch,en:poultries,2078
+Hackfleisch & Fleisch frisch,en:poultries,2079
 Hackfleisch & Fleisch frisch,*included*,0
 Hackfleisch & Fleisch frisch,*selected*,100
 Hackfleisch & Fleisch frisch,*duplicates*,61
@@ -128,10 +128,10 @@ Passierte Tomaten,en:tomato-purees,134
 Passierte Tomaten,*included*,0
 Passierte Tomaten,*selected*,100
 Passierte Tomaten,*duplicates*,28
-Brot,en:breads,5786
+Brot,en:breads,5790
 Brot,*included*,0
 Brot,*selected*,100
-Brot,*duplicates*,202
+Brot,*duplicates*,203
 Brötchen,en:bread-rolls,645
 Brötchen,*included*,0
 Brötchen,*selected*,100
@@ -146,12 +146,12 @@ Kartoffelprodukte,en:frozen-potato-croquettes,1
 Kartoffelprodukte,*included*,0
 Kartoffelprodukte,*selected*,100
 Kartoffelprodukte,*duplicates*,7
-Kuchen & Gebäck,en:cakes,1935
+Kuchen & Gebäck,en:cakes,1936
 Kuchen & Gebäck,en:viennoiseries,487
 Kuchen & Gebäck,*included*,0
 Kuchen & Gebäck,*selected*,100
 Kuchen & Gebäck,*duplicates*,2
-TK-Fertiggerichte,en:frozen-ready-made-meals,324
+TK-Fertiggerichte,en:frozen-ready-made-meals,322
 TK-Fertiggerichte,*included*,0
 TK-Fertiggerichte,*selected*,100
 TK-Fertiggerichte,*duplicates*,4
@@ -159,12 +159,12 @@ Fruchtaufstriche,en:jams,1806
 Fruchtaufstriche,*included*,0
 Fruchtaufstriche,*selected*,54
 Fruchtaufstriche,*duplicates*,0
-Schokolade,en:dark-chocolates,1307
+Schokolade,en:dark-chocolates,1308
 Schokolade,*included*,0
 Schokolade,*selected*,95
 Schokolade,*duplicates*,0
-Nussmus & Aufstriche,en:peanut-butters,655
-Nussmus & Aufstriche,en:spreads,10971
+Nussmus & Aufstriche,en:peanut-butters,657
+Nussmus & Aufstriche,en:spreads,10976
 Nussmus & Aufstriche,*included*,0
 Nussmus & Aufstriche,*selected*,100
 Nussmus & Aufstriche,*duplicates*,386
@@ -190,8 +190,8 @@ Ketchup,en:tomato-ketchup,100
 Ketchup,*included*,0
 Ketchup,*selected*,100
 Ketchup,*duplicates*,12
-Speiseeis,en:ice-creams,2327
-Speiseeis,en:ice-creams-and-sorbets,2848
+Speiseeis,en:ice-creams,2328
+Speiseeis,en:ice-creams-and-sorbets,2849
 Speiseeis,*included*,0
 Speiseeis,*selected*,100
 Speiseeis,*duplicates*,0
@@ -202,10 +202,10 @@ Kaffee,en:ground-coffees,123
 Kaffee,*included*,0
 Kaffee,*selected*,100
 Kaffee,*duplicates*,63
-Tee,en:teas,2305
-Tee,en:tea-bags,216
+Tee,en:teas,2306
+Tee,en:tea-bags,215
 Tee,en:herbal-teas,1376
-Tee,en:teas-in-tea-bags,226
+Tee,en:teas-in-tea-bags,227
 Tee,*included*,0
 Tee,*selected*,100
 Tee,*duplicates*,82
